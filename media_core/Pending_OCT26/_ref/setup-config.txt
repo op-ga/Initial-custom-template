@@ -1,0 +1,7 @@
+python -m pip install reportlab
+
+>>`Using python -m pip guarantees it installs into the exact Python version VS Code is using.`
+
+
+__!
+use `Python: Select Interpreter` (Ctrl + Shift + P) to overwrite it with the right one

@@ -1,0 +1,32 @@
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.DS_Store
+
+# media_core: Ignore generated panel slices & 4K/HD upscales (keep raw storyboards if desired, or ignore all heavy media)
+media_core/Pending_OCT26/*.jpg
+media_core/Pending_OCT26/*.png
+media_core/Pending_OCT26/_Content_Source/*
+media_core/Pending_OCT26/_Done_Masters/
+media_core/Pending_OCT26/*_Panels/
+media_core/Pending_OCT26/**/_4K/
+
+# ebook perimeter: Ignore rendered PDFs & cropped temp banners
+ebook/configs/*
+ebook/output/*
+!ebook/output/.gitkeep
+ebook/.temp_banners/
+
+# vbook perimeter: Ignore rendered video books & temp renders
+vbook/output/*
+!vbook/output/.gitkeep
+vbook/temp/
+
+# video perimeter: Ignore rendered 4K masters & temp renders
+video/output/*
+!video/output/.gitkeep
+video/temp/

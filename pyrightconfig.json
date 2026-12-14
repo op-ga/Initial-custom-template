@@ -1,0 +1,10 @@
+{
+  "extraPaths": [
+    "media_core",
+    "ebook"
+  ],
+  "exclude": ["**/Pending_OCT26/**"],
+  "reportAttributeAccessIssue": "none",
+  "reportIncompatibleMethodOverride": "none",
+  "reportOptionalMemberAccess": "warning"
+}

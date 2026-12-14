@@ -1,0 +1,22 @@
+{
+  "name": "Python 3.11 Ebook & 4K Panel Pipeline",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "files.watcherExclude": {
+          "**/Pending_OCT26/**": true,
+          "**/.git/objects/**": true
+        },
+        "python.analysis.exclude": [
+          "**/Pending_OCT26/**"
+        ]
+      }
+    }
+  }
+}
