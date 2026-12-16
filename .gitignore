@@ -15,6 +15,11 @@ media_core/Pending_OCT26/_Done_Masters/
 media_core/Pending_OCT26/*_Panels/
 media_core/Pending_OCT26/**/_4K/
 
+# epub perimeter: Ignore rendered PDFs & cropped temp banners
+epub/configs/*
+epub/output/*
+epub/.temp_banners/
+
 # ebook perimeter: Ignore rendered PDFs & cropped temp banners
 ebook/configs/*
 ebook/output/*
