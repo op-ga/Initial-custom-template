@@ -41,6 +41,7 @@ from assets import (
     register_fonts,
     safe,
 )
+from config import DEFAULT_DEVICE, VALID_DEVICES, get_device_profile
 from components import (
     BookmarkAnchor,
     DarkModeCanvas,
@@ -219,46 +220,47 @@ def group_tales_by_collection(
 # ==================================================
 # STORY & NAVIGATION RENDERERS
 # ==================================================
-def build_story_styles(base_styles):
+def build_story_styles(base_styles, profile=None):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     return {
         "body": ParagraphStyle(
             "Body",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body"],
-            fontSize=9.5,
-            leading=13.5,
+            fontSize=p.fs(9.5),
+            leading=p.fs(13.5, minimum=8.5),
             textColor=TEXT_WHITE,
         ),
         "body_compact": ParagraphStyle(
             "BodyCompact",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body"],
-            fontSize=8.5,
-            leading=11.5,
+            fontSize=p.fs(8.5),
+            leading=p.fs(11.5, minimum=8.0),
             textColor=TEXT_WHITE,
         ),
         "quote": ParagraphStyle(
             "Quote",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body_italic"],
-            fontSize=10,
-            leading=14,
+            fontSize=p.fs(10),
+            leading=p.fs(14, minimum=9.0),
             textColor=TEXT_WHITE,
         ),
         "splash_quote": ParagraphStyle(
             "SplashQuote",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body_italic"],
-            fontSize=11,
-            leading=16,
+            fontSize=p.fs(11),
+            leading=p.fs(16, minimum=9.5),
             textColor=TEXT_WHITE,
         ),
         "splash_footer": ParagraphStyle(
             "SplashFooter",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["mono_bold"],
-            fontSize=8.5,
-            leading=11,
+            fontSize=p.fs(8.5),
+            leading=p.fs(11, minimum=8.0),
             textColor=TEXT_MUTED,
             alignment=1,
         ),
@@ -266,71 +268,71 @@ def build_story_styles(base_styles):
             "TerminalBadge",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["mono_bold"],
-            fontSize=10,
+            fontSize=p.fs(10),
             textColor=NEON_PINK,
         ),
         "chat": ParagraphStyle(
             "Chat",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body"],
-            fontSize=9,
-            leading=12,
+            fontSize=p.fs(9),
+            leading=p.fs(12, minimum=8.0),
             textColor=TEXT_WHITE,
         ),
         "chat_compact": ParagraphStyle(
             "ChatCompact",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body"],
-            fontSize=8.5,
-            leading=11,
+            fontSize=p.fs(8.5),
+            leading=p.fs(11, minimum=8.0),
             textColor=TEXT_WHITE,
         ),
         "nav_kicker": ParagraphStyle(
             "NavKicker",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["mono_bold"],
-            fontSize=9,
-            leading=12,
+            fontSize=p.fs(9),
+            leading=p.fs(12, minimum=8.0),
             textColor=TEXT_MUTED,
         ),
         "nav_title": ParagraphStyle(
             "NavTitle",
             parent=base_styles["Heading1"],
             fontName=FONT_MAP["body_bold"],
-            fontSize=24,
-            leading=28,
+            fontSize=p.fs(24, minimum=14.0),
+            leading=p.fs(28, minimum=16.0),
             textColor=TEXT_WHITE,
         ),
         "nav_subtitle": ParagraphStyle(
             "NavSubtitle",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["mono_bold"],
-            fontSize=10,
-            leading=14,
+            fontSize=p.fs(10),
+            leading=p.fs(14, minimum=9.0),
             textColor=TEXT_MUTED,
         ),
         "nav_card_body": ParagraphStyle(
             "NavCardBody",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body"],
-            fontSize=10.5,
-            leading=15,
+            fontSize=p.fs(10.5),
+            leading=p.fs(15, minimum=9.5),
             textColor=TEXT_WHITE,
         ),
         "nav_row": ParagraphStyle(
             "NavRow",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body"],
-            fontSize=10,
-            leading=13.5,
+            fontSize=p.fs(10),
+            leading=p.fs(13.5, minimum=8.5),
             textColor=TEXT_WHITE,
         ),
         "nav_row_compact": ParagraphStyle(
             "NavRowCompact",
             parent=base_styles["Normal"],
             fontName=FONT_MAP["body"],
-            fontSize=9,
-            leading=12,
+            fontSize=p.fs(9),
+            leading=p.fs(12, minimum=8.0),
             textColor=TEXT_WHITE,
         ),
     }
@@ -347,36 +349,38 @@ def render_cover_page(
     accent_hex="#EC4899",
     accent_color=NEON_PINK,
     showcase_path=None,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     if showcase_path:
-        story_list.append(Spacer(1, 8))
-        story_list.append(Image(showcase_path, width=doc.width, height=245))
-        story_list.append(Spacer(1, 18))
+        story_list.append(Spacer(1, p.sp(8)))
+        story_list.append(Image(showcase_path, width=doc.width, height=p.cover_showcase_height))
+        story_list.append(Spacer(1, p.sp(18)))
         active_title_style = ParagraphStyle(
             "CoverTitleShowcase",
             parent=title_style,
-            fontSize=28,
-            leading=34,
+            fontSize=p.fs(28, minimum=16.0),
+            leading=p.fs(34, minimum=19.0),
         )
     else:
         kicker_style = ParagraphStyle(
             "CoverKicker",
             parent=body_style,
             fontName=FONT_MAP["mono_bold"],
-            fontSize=9.5,
-            leading=12,
+            fontSize=p.fs(9.5),
+            leading=p.fs(12, minimum=8.0),
             textColor=colors.HexColor(accent_hex),
             alignment=1,
         )
-        story_list.append(Spacer(1, 96))
+        story_list.append(Spacer(1, p.cover_no_banner_spacer))
         story_list.append(Paragraph("ANTHOLOGY EDITION", kicker_style))
-        story_list.append(Spacer(1, 12))
+        story_list.append(Spacer(1, p.sp(12)))
         active_title_style = title_style
 
     story_list.append(Paragraph(safe(meta["title"]), active_title_style))
-    story_list.append(Spacer(1, 12))
+    story_list.append(Spacer(1, p.sp(12)))
     story_list.append(Paragraph(safe(meta["subtitle"]), subtitle_style))
-    story_list.append(Spacer(1, 26 if showcase_path else 34))
+    story_list.append(Spacer(1, p.sp(26 if showcase_path else 34)))
     card_para = Paragraph(
         f'<font name="{FONT_MAP["mono_bold"]}" color="{primary_hex}">'
         f"<b>{safe(meta['volume'])}</b></font><br/><br/>"
@@ -388,7 +392,8 @@ def render_cover_page(
             card_para,
             border_color=accent_color,
             glow_color=accent_color,
-            width=420,
+            width=round(doc.width * p.cover_card_ratio, 2),
+            profile=p,
         )
     )
     author = (meta.get("author") or "").strip()
@@ -397,12 +402,12 @@ def render_cover_page(
             "CoverAuthor",
             parent=body_style,
             fontName=FONT_MAP["mono_bold"],
-            fontSize=10,
-            leading=14,
+            fontSize=p.fs(10),
+            leading=p.fs(14, minimum=9.0),
             textColor=TEXT_WHITE,
             alignment=1,
         )
-        story_list.append(Spacer(1, 24 if showcase_path else 30))
+        story_list.append(Spacer(1, p.sp(24 if showcase_path else 30)))
         story_list.append(
             Paragraph(
                 f"BY {safe(author.upper())}",
@@ -430,8 +435,10 @@ def render_archive_home_page(
     meta,
     primary_hex="#06B6D4",
     license_note="",
+    profile=None,
 ):
     """Level 1 Hub Page: Master navigation across all archive collections."""
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     primary_color = colors.HexColor(primary_hex)
     collection_count = len(collections)
     count_label = (
@@ -455,20 +462,20 @@ def render_archive_home_page(
             story_styles["nav_kicker"],
         )
     )
-    story_list.append(Spacer(1, 6))
+    story_list.append(Spacer(1, p.sp(6)))
     story_list.append(header_para)
-    story_list.append(Spacer(1, 6))
+    story_list.append(Spacer(1, p.sp(6)))
     story_list.append(
         Paragraph(
             f"{safe(count_label)}",
             story_styles["nav_subtitle"],
         )
     )
-    story_list.append(Spacer(1, 14))
-    story_list.append(build_divider(doc, primary_color, height=4))
-    story_list.append(Spacer(1, 22))
-    card_gap = 18 if collection_count <= 3 else 12
-    v_pad = 20 if collection_count <= 3 else 14
+    story_list.append(Spacer(1, p.sp(14)))
+    story_list.append(build_divider(doc, primary_color, height=p.sp(4, minimum=2)))
+    story_list.append(Spacer(1, p.sp(22)))
+    card_gap = p.sp(18 if collection_count <= 3 else 12)
+    v_pad = p.pad(20 if collection_count <= 3 else 14, minimum=8)
     for col in collections:
         col_section_hex = col.get("section_hex") or col["accent_hex"]
         col_action_hex = col["accent_hex"]
@@ -477,10 +484,10 @@ def render_archive_home_page(
         tale_count = len(col["tales"])
         tale_word = "Story" if tale_count == 1 else "Stories"
         left_html = (
-            f'<font name="{FONT_MAP["mono_bold"]}" size="8.5" color="{col_section_hex}">'
+            f'<font name="{FONT_MAP["mono_bold"]}" size="{p.fs(8.5)}" color="{col_section_hex}">'
             f'ARCHIVE NODE {col["node_num"]:02d}</font><br/>'
-            f'<font size="14"><b>{safe(col["name"].upper())}</b></font><br/>'
-            f'<font size="9.5" color="#94A3B8">{tale_count} {tale_word}</font>'
+            f'<font size="{p.fs(14, minimum=10.5)}"><b>{safe(col["name"].upper())}</b></font><br/>'
+            f'<font size="{p.fs(9.5)}" color="#94A3B8">{tale_count} {tale_word}</font>'
         )
         right_html = f'<font color="{col_action_hex}">OPEN NODE &gt;</font>'
         left_para = Paragraph(left_html, story_styles["nav_card_body"])
@@ -498,13 +505,14 @@ def render_archive_home_page(
             doc,
             accent_color=col_accent,
             v_pad=v_pad,
+            profile=p,
         )
         story_list.append(InternalLinkFlowable(card_table, node_anchor))
         story_list.append(Spacer(1, card_gap))
     total_stories = sum(len(c["tales"]) for c in collections)
-    story_list.append(Spacer(1, 10))
+    story_list.append(Spacer(1, p.sp(10)))
     story_list.append(build_divider(doc, primary_color, height=2))
-    story_list.append(Spacer(1, 8))
+    story_list.append(Spacer(1, p.sp(8)))
     story_list.append(
         Paragraph(
             f'<font color="{primary_hex}">SYSTEM ARCHIVE</font> // {collection_count} NODES · {total_stories} STORIES INDEXED',
@@ -512,24 +520,24 @@ def render_archive_home_page(
         )
     )
     colophon_parts = [
-        p
-        for p in (
+        item
+        for item in (
             _format_attribution(meta),
             (meta.get("volume") or "").strip(),
             (meta.get("imprint") or "").strip(),
             (license_note or "").strip(),
         )
-        if p
+        if item
     ]
     if colophon_parts:
         colophon_style = ParagraphStyle(
             "ArchiveColophon",
             parent=story_styles["splash_footer"],
-            fontSize=7.5,
-            leading=10,
+            fontSize=p.fs(7.5, minimum=6.0),
+            leading=p.fs(10, minimum=7.5),
             textColor=TEXT_MUTED,
         )
-        story_list.append(Spacer(1, 4))
+        story_list.append(Spacer(1, p.sp(4)))
         story_list.append(
             Paragraph(safe(" · ".join(colophon_parts).upper()), colophon_style)
         )
@@ -542,8 +550,10 @@ def render_collection_index_page(
     collection,
     total_collections,
     story_styles,
+    profile=None,
 ):
     """Level 2 Child Navigation: Localized index before each collection."""
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     node_num = collection["node_num"]
     node_anchor = collection["bookmark"]
     col_name = collection["name"]
@@ -573,26 +583,26 @@ def render_collection_index_page(
         ARCHIVE_HOME_BOOKMARK,
     )
     story_list.append(build_nav_breadcrumb_row(nav_left, nav_right, doc))
-    story_list.append(Spacer(1, 10))
+    story_list.append(Spacer(1, p.sp(10)))
 
     hero_html = (
-        f'<font name="{FONT_MAP["mono_bold"]}" size="8.5" color="{col_section_hex}">'
+        f'<font name="{FONT_MAP["mono_bold"]}" size="{p.fs(8.5)}" color="{col_section_hex}">'
         f"ARCHIVE NODE {node_num:02d}</font><br/>"
-        f'<font size="18"><b>{safe(col_name.upper())}</b></font><br/>'
-        f'<font name="{FONT_MAP["mono_bold"]}" size="9" color="#94A3B8">{safe(detected_label)}</font>'
+        f'<font size="{p.fs(18, minimum=12.0)}"><b>{safe(col_name.upper())}</b></font><br/>'
+        f'<font name="{FONT_MAP["mono_bold"]}" size="{p.fs(9)}" color="#94A3B8">{safe(detected_label)}</font>'
     )
     hero_para = Paragraph(hero_html, story_styles["nav_card_body"])
-    hero_card = build_hero_card(hero_para, doc, border_color=col_section)
+    hero_card = build_hero_card(hero_para, doc, border_color=col_section, profile=p)
     hero_card._bookmark = node_anchor
     hero_card._bookmark_title = f"Node {node_num:02d} — {col_name}"
     
     story_list.append(hero_card)
-    story_list.append(Spacer(1, 16))
+    story_list.append(Spacer(1, p.sp(16)))
     compact_rows = tale_count > 12
     row_style = (
         story_styles["nav_row_compact"] if compact_rows else story_styles["nav_row"]
     )
-    v_pad = 6 if compact_rows else 8
+    v_pad = p.pad(6 if compact_rows else 8, minimum=4)
     for local_idx, tale in enumerate(col_tales):
         story_anchor = tale["id"]
         num_para = Paragraph(
@@ -620,11 +630,12 @@ def render_collection_index_page(
             row_index=local_idx,
             total_rows=tale_count,
             v_pad=v_pad,
+            profile=p,
         )
         story_list.append(InternalLinkFlowable(row_table, story_anchor))
-    story_list.append(Spacer(1, 14))
+    story_list.append(Spacer(1, p.sp(14)))
     story_list.append(build_divider(doc, col_primary, height=2))
-    story_list.append(Spacer(1, 6))
+    story_list.append(Spacer(1, p.sp(6)))
     footer_para = Paragraph(
         f'<font color="{col_section_hex}">ARCHIVE NODE {node_num:02d}</font> // RETURN TO ARCHIVE HOME',
         story_styles["splash_footer"],
@@ -641,28 +652,37 @@ def _resolve_badge_text(tale, assets):
 
 
 def _build_hero_block(
-    tale, doc, banner, assets, story_styles, primary_color, accent_hex, title_size=20
+    tale,
+    doc,
+    banner,
+    assets,
+    story_styles,
+    primary_color,
+    accent_hex,
+    title_size=20,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     bookmark = tale["id"]
     raw_title = str(tale["title"])
     badge_text = _resolve_badge_text(tale, assets)
     primary_hex = assets.get("theme_primary") or "#06B6D4"
 
     hero_html = (
-        f'<font name="{FONT_MAP["mono_bold"]}" size="8.5" color="{primary_hex}">'
+        f'<font name="{FONT_MAP["mono_bold"]}" size="{p.fs(8.5)}" color="{primary_hex}">'
         f"{safe(badge_text)}</font><br/><br/>"
-        f'<font size="{title_size}"><b>{safe(raw_title)}</b></font><br/><br/>'
-        f'<font size="9.5" color="#94A3B8">{safe(tale["subtitle"])}</font>'
+        f'<font size="{p.fs(title_size, minimum=13.0)}"><b>{safe(raw_title)}</b></font><br/><br/>'
+        f'<font size="{p.fs(9.5)}" color="#94A3B8">{safe(tale["subtitle"])}</font>'
     )
 
     hero_para = Paragraph(hero_html, story_styles["body"])
-    hero_card = build_hero_card(hero_para, doc, border_color=primary_color)
+    hero_card = build_hero_card(hero_para, doc, border_color=primary_color, profile=p)
     hero_card._bookmark = bookmark
     hero_card._bookmark_title = raw_title
     
     if banner:
         if assets.get("overlay_style") == "floating":
-            hero_block = KeepTogether([banner, Spacer(1, -35), hero_card])
+            hero_block = KeepTogether([banner, Spacer(1, p.hero_overlay_overlap), hero_card])
         else:
             hero_block = KeepTogether([banner, hero_card])
         hero_block._bookmark = bookmark
@@ -681,7 +701,9 @@ def _build_terminal_flowables(
     accent_hex,
     tight=False,
     ultra_compact=False,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     dialogue = tale.get("character_dialogue") or []
     if not dialogue:
         return []
@@ -689,10 +711,10 @@ def _build_terminal_flowables(
     chat_style = (
         story_styles["chat_compact"] if ultra_compact else story_styles["chat"]
     )
-    v_pad = 7 if ultra_compact else (10 if tight else 14)
-    gap_after_div = 8 if tight else 12
-    gap_after_hdr = 6 if tight else 10
-    gap_between = 4 if ultra_compact else (5 if tight else 6)
+    v_pad = p.pad(7 if ultra_compact else (10 if tight else 14), minimum=4)
+    gap_after_div = p.sp(8 if tight else 12)
+    gap_after_hdr = p.sp(6 if tight else 10)
+    gap_between = p.sp(4 if ultra_compact else (5 if tight else 6))
 
     divider = build_divider(doc, primary_color)
     terminal_para = Paragraph(
@@ -700,7 +722,7 @@ def _build_terminal_flowables(
         story_styles["terminal_badge"],
     )
     terminal_header = build_terminal_header(
-        terminal_para, doc, border_color=primary_color
+        terminal_para, doc, border_color=primary_color, profile=p
     )
 
     bubbles = []
@@ -720,10 +742,11 @@ def _build_terminal_flowables(
                 doc,
                 align=("left" if n % 2 == 0 else "right"),
                 v_pad=v_pad,
+                profile=p,
             )
         )
     out = [
-        Spacer(1, 4 if tight else 6),
+        Spacer(1, p.sp(4 if tight else 6)),
         KeepTogether(
             [
                 divider,
@@ -758,7 +781,9 @@ def _build_story_footer_flowable(
     primary_hex,
     story_styles,
     node_context=None,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     if not node_context:
         return Paragraph(
             f"STORY {idx + 1:02d} // {total_tales:02d}",
@@ -785,7 +810,13 @@ def _build_story_footer_flowable(
     )
     return build_story_footer_bar(
         [home_cell, sep_cell_1, node_cell, sep_cell_2, count_cell],
-        col_widths=[86, 16, 54, 16, 78],
+        col_widths=[
+            p.pad(86, minimum=58),
+            p.pad(16, minimum=10),
+            p.pad(54, minimum=38),
+            p.pad(16, minimum=10),
+            p.pad(78, minimum=52),
+        ],
     )
 
 
@@ -806,16 +837,18 @@ def _render_classic_story(
     primary_hex,
     accent_hex,
     node_context=None,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     hero_flowable, _ = _build_hero_block(
-        tale, doc, banner, assets, story_styles, primary_color, accent_hex, title_size=20
+        tale, doc, banner, assets, story_styles, primary_color, accent_hex, title_size=20, profile=p
     )
     story_list.append(hero_flowable)
-    story_list.append(Spacer(1, 14))
+    story_list.append(Spacer(1, p.sp(14)))
     if tale.get("quote"):
         quote_para = Paragraph(f'"{safe(tale["quote"])}"', story_styles["quote"])
-        story_list.append(build_quote_card(quote_para, doc, border_color=accent_color))
-        story_list.append(Spacer(1, 14))
+        story_list.append(build_quote_card(quote_para, doc, border_color=accent_color, profile=p))
+        story_list.append(Spacer(1, p.sp(14)))
     for sec in tale["sections"]:
         scene_html = (
             f'<font color="{primary_hex}"><b>{safe(sec["heading"])}</b></font>'
@@ -823,21 +856,21 @@ def _render_classic_story(
             f'{safe(sec["text"])}'
         )
         scene_para = Paragraph(scene_html, story_styles["body"])
-        story_list.append(build_scene_card(scene_para, doc))
-        story_list.append(Spacer(1, 10))
+        story_list.append(build_scene_card(scene_para, doc, v_pad=p.pad(16), h_pad=p.pad(20), profile=p))
+        story_list.append(Spacer(1, p.sp(10)))
     story_list.extend(
         _build_terminal_flowables(
-            tale, doc, story_styles, primary_color, accent_color, primary_hex, accent_hex
+            tale, doc, story_styles, primary_color, accent_color, primary_hex, accent_hex, profile=p
         )
     )
     if idx < total_tales - 1:
-        story_list.append(Spacer(1, 12))
-        story_list.append(build_divider(doc, accent_color, height=6))
+        story_list.append(Spacer(1, p.sp(12)))
+        story_list.append(build_divider(doc, accent_color, height=p.sp(6, minimum=3)))
     if node_context:
-        story_list.append(Spacer(1, 6))
+        story_list.append(Spacer(1, p.sp(6)))
         story_list.append(
             _build_story_footer_flowable(
-                idx, total_tales, primary_hex, story_styles, node_context
+                idx, total_tales, primary_hex, story_styles, node_context, profile=p
             )
         )
     story_list.append(PageBreak())
@@ -860,27 +893,29 @@ def _render_page_a_splash(
     primary_hex,
     accent_hex,
     node_context=None,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     hero_flowable, no_banner = _build_hero_block(
-        tale, doc, banner, assets, story_styles, primary_color, accent_hex, title_size=22
+        tale, doc, banner, assets, story_styles, primary_color, accent_hex, title_size=22, profile=p
     )
     hero_flowable._suppress_hud = True
     if hasattr(hero_flowable, "_content"):
         for child in hero_flowable._content:
             child._suppress_hud = True
     if no_banner:
-        story_list.append(Spacer(1, 110))
+        story_list.append(Spacer(1, p.splash_no_banner_spacer))
     story_list.append(hero_flowable)
-    story_list.append(Spacer(1, 22))
+    story_list.append(Spacer(1, p.sp(22)))
     if tale.get("quote"):
         quote_para = Paragraph(f'"{safe(tale["quote"])}"', story_styles["splash_quote"])
-        story_list.append(build_pull_quote_card(quote_para, doc, border_color=accent_color))
-        story_list.append(Spacer(1, 24))
+        story_list.append(build_pull_quote_card(quote_para, doc, border_color=accent_color, profile=p))
+        story_list.append(Spacer(1, p.sp(24)))
     story_list.append(build_divider(doc, accent_color, height=2))
-    story_list.append(Spacer(1, 8))
+    story_list.append(Spacer(1, p.sp(8)))
     story_list.append(
         _build_story_footer_flowable(
-            idx, total_tales, primary_hex, story_styles, node_context
+            idx, total_tales, primary_hex, story_styles, node_context, profile=p
         )
     )
     story_list.append(PageBreak())
@@ -897,10 +932,13 @@ def _build_page_b_stack(
     primary_hex,
     accent_hex,
     ultra_compact=False,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     body_style = story_styles["body_compact"] if ultra_compact else story_styles["body"]
-    v_pad = 8 if ultra_compact else 11
-    scene_gap = 5 if ultra_compact else 7
+    v_pad = p.pad(8 if ultra_compact else 11, minimum=5)
+    h_pad = p.pad(20, minimum=10)
+    scene_gap = p.sp(5 if ultra_compact else 7)
     items = []
     for sec in tale["sections"]:
         scene_html = (
@@ -909,10 +947,10 @@ def _build_page_b_stack(
             f'{safe(sec["text"])}'
         )
         scene_para = Paragraph(scene_html, body_style)
-        items.append(build_scene_card(scene_para, doc, v_pad=v_pad))
+        items.append(build_scene_card(scene_para, doc, v_pad=v_pad, h_pad=h_pad, profile=p))
         items.append(Spacer(1, scene_gap))
     if not ultra_compact:
-        items.append(Spacer(1, 3))
+        items.append(Spacer(1, p.sp(3)))
     items.extend(
         _build_terminal_flowables(
             tale,
@@ -924,10 +962,11 @@ def _build_page_b_stack(
             accent_hex,
             tight=True,
             ultra_compact=ultra_compact,
+            profile=p,
         )
     )
-    items.append(Spacer(1, 6 if ultra_compact else 10))
-    items.append(build_divider(doc, accent_color, height=6))
+    items.append(Spacer(1, p.sp(6 if ultra_compact else 10)))
+    items.append(build_divider(doc, accent_color, height=p.sp(6, minimum=3)))
     return items
 
 
@@ -942,11 +981,14 @@ def _build_page_b_grid(
     primary_hex,
     accent_hex,
     ultra_compact=False,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     body_style = story_styles["body_compact"] if ultra_compact else story_styles["body"]
-    v_pad = 9 if ultra_compact else 12
-    row_gap = 7 if ultra_compact else 10
-    gutter = 10
+    v_pad = p.pad(9 if ultra_compact else 12, minimum=5)
+    row_gap = p.sp(7 if ultra_compact else 10)
+    gutter = p.pad(10, minimum=6)
+    cols = p.grid_columns
     col_w = (doc.width - gutter) / 2.0
 
     def make_card(sec, width=col_w, h_pad=14):
@@ -960,19 +1002,25 @@ def _build_page_b_grid(
             doc,
             col_width=width,
             v_pad=v_pad,
-            h_pad=h_pad,
+            h_pad=p.pad(h_pad, minimum=8),
+            profile=p,
         )
 
     items = []
     sections = tale["sections"]
-    for i in range(0, len(sections), 2):
-        if i + 1 < len(sections):
-            left_card = make_card(sections[i])
-            right_card = make_card(sections[i + 1])
-            items.append(build_scene_grid_row(left_card, right_card, doc, gutter=gutter))
-        else:
-            items.append(make_card(sections[i], width=doc.width, h_pad=20))
-        items.append(Spacer(1, row_gap))
+    if cols <= 1:
+        for sec in sections:
+            items.append(make_card(sec, width=doc.width, h_pad=20))
+            items.append(Spacer(1, row_gap))
+    else:
+        for i in range(0, len(sections), 2):
+            if i + 1 < len(sections):
+                left_card = make_card(sections[i])
+                right_card = make_card(sections[i + 1])
+                items.append(build_scene_grid_row(left_card, right_card, doc, gutter=gutter))
+            else:
+                items.append(make_card(sections[i], width=doc.width, h_pad=20))
+            items.append(Spacer(1, row_gap))
     items.extend(
         _build_terminal_flowables(
             tale,
@@ -984,10 +1032,11 @@ def _build_page_b_grid(
             accent_hex,
             tight=True,
             ultra_compact=ultra_compact,
+            profile=p,
         )
     )
-    items.append(Spacer(1, 8 if ultra_compact else 12))
-    items.append(build_divider(doc, accent_color, height=6))
+    items.append(Spacer(1, p.sp(8 if ultra_compact else 12)))
+    items.append(build_divider(doc, accent_color, height=p.sp(6, minimum=3)))
     return items
 
 
@@ -1002,11 +1051,13 @@ def render_story_tale(
     story_styles=None,
     layout_override=None,
     node_context=None,
+    profile=None,
 ):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     if story_styles is None:
-        story_styles = build_story_styles(styles)
+        story_styles = build_story_styles(styles, p)
     banner = build_story_banner(
-        tale["id"], doc, prefix=prefix, layout_override=layout_override
+        tale["id"], doc, prefix=prefix, layout_override=layout_override, profile=p
     )
     assets = get_story_assets(
         tale["id"], prefix=prefix, layout_override=layout_override
@@ -1031,6 +1082,7 @@ def render_story_tale(
             primary_hex,
             accent_hex,
             node_context=node_context,
+            profile=p,
         )
         return
     # Refreshed Page A (shared by spread_a and spread_b)
@@ -1048,6 +1100,7 @@ def render_story_tale(
         primary_hex,
         accent_hex,
         node_context=node_context,
+        profile=p,
     )
     # Page B (Option A or Option B + auto-fit safety valve)
     builder = _build_page_b_grid if layout_mode == "spread_b" else _build_page_b_stack
@@ -1062,6 +1115,7 @@ def render_story_tale(
         primary_hex,
         accent_hex,
         ultra_compact=False,
+        profile=p,
     )
     if _measure_flowables_height(page_b_items, doc) > doc.height - 4:
         page_b_items = builder(
@@ -1075,6 +1129,7 @@ def render_story_tale(
             primary_hex,
             accent_hex,
             ultra_compact=True,
+            profile=p,
         )
     story_list.extend(page_b_items)
     if idx < total_tales - 1:
@@ -1093,6 +1148,7 @@ def create_ebook(
     cover_seed=None,
     cover_refresh=False,
     license_note=None,
+    device=DEFAULT_DEVICE,
 ):
     register_fonts()
     if not prefix:
@@ -1132,31 +1188,34 @@ def create_ebook(
         if author_name
         else (meta.get("hud_title") or meta["title"])
     )
+    profile = get_device_profile(device)
     if not output_filename:
-        output_filename = meta.get("output_filename") or f"{prefix.strip('[]')}.pdf"
+        base_name = meta.get("output_filename") or f"{prefix.strip('[]')}.pdf"
+    else:
+        base_name = output_filename
+    output_filename = profile.resolve_output_filename(base_name)
     os.makedirs(OUTPUT_EBOOK_DIR, exist_ok=True)
     output_pdf_path = os.path.join(OUTPUT_EBOOK_DIR, output_filename)
-    MOBILE_EBOOK = (9.25 * inch, 12 * inch)
     doc = EbookDoc(
         output_pdf_path,
-        pagesize=letter,
-        leftMargin=36,
-        rightMargin=36,
-        topMargin=54,
-        bottomMargin=54,
+        pagesize=profile.pagesize,
+        leftMargin=profile.left_margin,
+        rightMargin=profile.right_margin,
+        topMargin=profile.top_margin,
+        bottomMargin=profile.bottom_margin,
         title=meta.get("title") or "",
         author=author_name or None,
         subject=pdf_subject or None,
         creator=pdf_creator or None,
     )
     styles = getSampleStyleSheet()
-    story_styles = build_story_styles(styles)
+    story_styles = build_story_styles(styles, profile)
     title_style = ParagraphStyle(
         "CoverTitle",
         parent=styles["Heading1"],
         fontName=FONT_MAP["body_bold"],
-        fontSize=34,
-        leading=40,
+        fontSize=profile.fs(34, minimum=18.0),
+        leading=profile.fs(40, minimum=22.0),
         textColor=TEXT_WHITE,
         alignment=1,
     )
@@ -1164,8 +1223,8 @@ def create_ebook(
         "CoverSub",
         parent=styles["Normal"],
         fontName=FONT_MAP["body"],
-        fontSize=14,
-        leading=18,
+        fontSize=profile.fs(14, minimum=9.5),
+        leading=profile.fs(18, minimum=12.0),
         textColor=anthology_primary,
         alignment=1,
     )
@@ -1176,6 +1235,7 @@ def create_ebook(
         style_override=cover_style_override,
         cover_seed=cover_seed,
         cover_refresh=cover_refresh,
+        profile=profile,
     )
     collections = group_tales_by_collection(
         tales,
@@ -1198,6 +1258,7 @@ def create_ebook(
         accent_hex=accent_hex,
         accent_color=anthology_accent,
         showcase_path=showcase_path,
+        profile=profile,
     )
     # 2. Render Archive Home (Level 1 Hub)
     render_archive_home_page(
@@ -1208,6 +1269,7 @@ def create_ebook(
         meta,
         primary_hex=primary_hex,
         license_note=effective_license,
+        profile=profile,
     )
     # 3. Render Collection Index (Level 2) + Stories (Level 3)
     total_tales = len(tales)
@@ -1220,6 +1282,7 @@ def create_ebook(
             col,
             total_collections=total_collections,
             story_styles=story_styles,
+            profile=profile,
         )
         col_total = len(col["tales"])
         for local_idx, tale in enumerate(col["tales"]):
@@ -1241,6 +1304,7 @@ def create_ebook(
                 story_styles=story_styles,
                 layout_override=layout_override,
                 node_context=node_context,
+                profile=profile,
             )
             global_idx += 1
     hud_title = meta["hud_title"]
@@ -1258,6 +1322,7 @@ def create_ebook(
                 author=author_name,
                 attribution=attribution_label.upper(),
                 license_note=effective_license,
+                device_profile=profile,
                 **kwargs,
             ),
             onFirstPage=lambda canv, d: draw_cover_bg(
@@ -1277,6 +1342,7 @@ def process_all_anthologies(
     cover_seed=None,
     cover_refresh=False,
     license_note=None,
+    device=DEFAULT_DEVICE,
 ):
     prefixes = discover_anthology_prefixes()
     if not prefixes:
@@ -1292,6 +1358,7 @@ def process_all_anthologies(
             cover_seed=cover_seed,
             cover_refresh=cover_refresh,
             license_note=license_note,
+            device=device,
         )
 
 
@@ -1336,6 +1403,12 @@ def parse_args():
         help="Optional edition or buyer license attribution stamped in PDF metadata, Archive Home, and page HUD.",
     )
     parser.add_argument(
+        "--device",
+        choices=(*VALID_DEVICES, "all"),
+        default=DEFAULT_DEVICE,
+        help=f"Target device layout profile ({', '.join(VALID_DEVICES)}, or all).",
+    )
+    parser.add_argument(
         "--list",
         action="store_true",
         help="List discovered anthology prefixes and exit.",
@@ -1348,23 +1421,28 @@ if __name__ == "__main__":
     if args.list:
         for p in discover_anthology_prefixes():
             print(p)
-    elif args.prefix:
-        create_ebook(
-            prefix=args.prefix,
-            output_filename=args.output,
-            layout_override=args.layout,
-            cover_override=args.cover,
-            cover_style_override=args.cover_style,
-            cover_seed=args.cover_seed,
-            cover_refresh=args.cover_refresh,
-            license_note=args.license_note,
-        )
     else:
-        process_all_anthologies(
-            layout_override=args.layout,
-            cover_override=args.cover,
-            cover_style_override=args.cover_style,
-            cover_seed=args.cover_seed,
-            cover_refresh=args.cover_refresh,
-            license_note=args.license_note,
-        )
+        target_devices = VALID_DEVICES if args.device == "all" else (args.device,)
+        for dev in target_devices:
+            if args.prefix:
+                create_ebook(
+                    prefix=args.prefix,
+                    output_filename=args.output,
+                    layout_override=args.layout,
+                    cover_override=args.cover,
+                    cover_style_override=args.cover_style,
+                    cover_seed=args.cover_seed,
+                    cover_refresh=args.cover_refresh,
+                    license_note=args.license_note,
+                    device=dev,
+                )
+            else:
+                process_all_anthologies(
+                    layout_override=args.layout,
+                    cover_override=args.cover,
+                    cover_style_override=args.cover_style,
+                    cover_seed=args.cover_seed,
+                    cover_refresh=args.cover_refresh,
+                    license_note=args.license_note,
+                    device=dev,
+                )

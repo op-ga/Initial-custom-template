@@ -823,11 +823,12 @@ def create_banner_crop(
     return banner_file
 
 
-def build_story_banner(story_id, doc, prefix=None, layout_override=None):
+def build_story_banner(story_id, doc, prefix=None, layout_override=None, profile=None):
     assets = get_story_assets(
         story_id, prefix=prefix, layout_override=layout_override
     )
     hero_image = select_hero_image(story_id, prefix=prefix)
+    scale = profile.spacing_scale if profile is not None else 1.0
 
     if not hero_image:
         return None
@@ -855,11 +856,13 @@ def build_story_banner(story_id, doc, prefix=None, layout_override=None):
             print(f"Warning: Adaptive theme extraction failed for '{story_id}': {ex}")
 
     if assets["layout_mode"] == "classic":
-        banner_height = assets["hero_height"]
-        crop_height = 500
+        banner_height = round(assets["hero_height"] * scale, 2)
     else:
-        banner_height = assets.get("splash_height") or max(assets["hero_height"], 270)
-        crop_height = max(320, int(1600 * (banner_height / doc.width)))
+        base_splash = assets.get("splash_height") or max(assets["hero_height"], 270)
+        banner_height = round(base_splash * scale, 2)
+
+    # Match crop aspect ratio directly to the rendered doc.width / banner_height
+    crop_height = max(240, int(1600 * (banner_height / max(1.0, doc.width))))
 
     banner_path = create_banner_crop(
         hero_image,
@@ -1016,6 +1019,7 @@ def build_cover_visual(
     style_override=None,
     cover_seed=None,
     cover_refresh=False,
+    profile=None,
 ):
     """
     Returns (showcase_image_path, backdrop_image_path).
@@ -1063,7 +1067,12 @@ def build_cover_visual(
     out_file = os.path.join(TEMP_BANNER_DIR, f"cover_{uuid.uuid4().hex}.jpg")
 
     if cover_style == "backdrop":
-        width, height = 1224, 1584
+        if profile is not None:
+            width = 1224
+            height = max(1224, int(round(width * (profile.page_height / profile.page_width))))
+        else:
+            width, height = 1224, 1584
+
         if is_mosaic:
             img = _compose_mosaic_image(panel_paths, width, height, grid_2x2=True)
         else:

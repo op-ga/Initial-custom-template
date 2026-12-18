@@ -23,6 +23,7 @@ from assets import (
     TEXT_WHITE,
     safe,
 )
+from config import DEFAULT_DEVICE, get_device_profile
 
 SURFACE_SUBTLE = colors.HexColor("#162033")
 BORDER_SUBTLE = colors.HexColor("#334155")
@@ -124,56 +125,71 @@ class RoundedTable(Table):
         super().draw()
 
 
-def build_cover_card(card_para, border_color=NEON_PINK, glow_color=None, width=420):
+def build_cover_card(
+    card_para, border_color=NEON_PINK, glow_color=None, width=420, profile=None
+):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     cover_card = RoundedTable(
         [[card_para]],
         colWidths=[width],
-        radius=18,
+        radius=p.pad(18, minimum=10),
         fill_color=CARD_BG,
         border_color=border_color,
         glow_color=glow_color or border_color,
         border_width=2,
     )
+    h_pad = p.pad(26, minimum=12)
+    v_pad = p.pad(20, minimum=10)
     cover_card.setStyle(
         TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
             ("ALIGN", (0, 0), (-1, -1), "CENTER"),
-            ("LEFTPADDING", (0, 0), (-1, -1), 26),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 26),
-            ("TOPPADDING", (0, 0), (-1, -1), 20),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 20),
+            ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
+            ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
+            ("TOPPADDING", (0, 0), (-1, -1), v_pad),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
         ])
     )
     return cover_card
 
 
-def build_hero_card(hero_para, doc, border_color=NEON_CYAN, glow_color=None):
+def build_hero_card(hero_para, doc, border_color=NEON_CYAN, glow_color=None, profile=None):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     hero_card = RoundedTable(
         [[hero_para]],
-        colWidths=[doc.width * 0.92],
-        radius=18,
+        colWidths=[doc.width * (0.96 if p.name == "mobile" else 0.92)],
+        radius=p.pad(18, minimum=10),
         fill_color=CARD_BG,
         border_color=border_color,
         glow_color=glow_color or border_color,
         border_width=2,
     )
+    h_pad = p.pad(28, minimum=14)
+    v_pad = p.pad(24, minimum=12)
     hero_card.setStyle(
         TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
-            ("LEFTPADDING", (0, 0), (-1, -1), 28),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 28),
-            ("TOPPADDING", (0, 0), (-1, -1), 24),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 24),
+            ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
+            ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
+            ("TOPPADDING", (0, 0), (-1, -1), v_pad),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
         ])
     )
     return hero_card
 
 
-def build_archive_node_card(left_para, right_para, doc, accent_color, v_pad=20):
+def build_archive_node_card(
+    left_para, right_para, doc, accent_color, v_pad=20, profile=None
+):
     """Archive Home card featuring a colored left node bar and section outline."""
+    p = profile or get_device_profile(DEFAULT_DEVICE)
+    bar_w = p.pad(8, minimum=5)
+    action_w = p.pad(110, minimum=72)
+    left_pad = p.pad(18, minimum=10)
+    right_pad = p.pad(18, minimum=10)
     card_table = Table(
         [["", left_para, right_para]],
-        colWidths=[8, doc.width - 118, 110],
+        colWidths=[bar_w, doc.width - bar_w - action_w, action_w],
     )
     card_table.setStyle(
         TableStyle([
@@ -183,10 +199,10 @@ def build_archive_node_card(left_para, right_para, doc, accent_color, v_pad=20):
             ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
             ("LEFTPADDING", (0, 0), (0, 0), 0),
             ("RIGHTPADDING", (0, 0), (0, 0), 0),
-            ("LEFTPADDING", (1, 0), (1, 0), 18),
-            ("RIGHTPADDING", (1, 0), (1, 0), 10),
-            ("LEFTPADDING", (2, 0), (2, 0), 8),
-            ("RIGHTPADDING", (2, 0), (2, 0), 18),
+            ("LEFTPADDING", (1, 0), (1, 0), left_pad),
+            ("RIGHTPADDING", (1, 0), (1, 0), p.pad(10, minimum=6)),
+            ("LEFTPADDING", (2, 0), (2, 0), p.pad(8, minimum=4)),
+            ("RIGHTPADDING", (2, 0), (2, 0), right_pad),
             ("TOPPADDING", (1, 0), (2, 0), v_pad),
             ("BOTTOMPADDING", (1, 0), (2, 0), v_pad),
         ])
@@ -202,12 +218,16 @@ def build_collection_index_row(
     row_index,
     total_rows,
     v_pad=8,
+    profile=None,
 ):
     """Localized Collection Index story row with alternating dark-mode shading."""
+    p = profile or get_device_profile(DEFAULT_DEVICE)
+    num_w = p.pad(42, minimum=28)
+    act_w = p.pad(72, minimum=50)
     row_bg = SURFACE_SUBTLE if row_index % 2 == 1 else CARD_BG
     row_table = Table(
         [[num_para, title_para, action_para]],
-        colWidths=[42, doc.width - 114, 72],
+        colWidths=[num_w, doc.width - num_w - act_w, act_w],
     )
     row_styles = [
         ("BACKGROUND", (0, 0), (-1, -1), row_bg),
@@ -216,11 +236,11 @@ def build_collection_index_row(
         ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
         ("TOPPADDING", (0, 0), (-1, -1), v_pad),
         ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
-        ("LEFTPADDING", (0, 0), (0, -1), 10),
-        ("RIGHTPADDING", (0, 0), (0, -1), 6),
-        ("LEFTPADDING", (1, 0), (1, -1), 8),
-        ("RIGHTPADDING", (1, 0), (1, -1), 8),
-        ("RIGHTPADDING", (2, 0), (2, -1), 14),
+        ("LEFTPADDING", (0, 0), (0, -1), p.pad(10, minimum=6)),
+        ("RIGHTPADDING", (0, 0), (0, -1), p.pad(6, minimum=3)),
+        ("LEFTPADDING", (1, 0), (1, -1), p.pad(8, minimum=4)),
+        ("RIGHTPADDING", (1, 0), (1, -1), p.pad(8, minimum=4)),
+        ("RIGHTPADDING", (2, 0), (2, -1), p.pad(14, minimum=8)),
     ]
     if row_index == 0:
         row_styles.append(("LINEABOVE", (0, 0), (-1, 0), 1.0, BORDER_SUBTLE))
@@ -264,55 +284,64 @@ def build_story_footer_bar(cells, col_widths):
     return tbl
 
 
-def build_quote_card(quote_para, doc, border_color=NEON_PINK, glow_color=None):
+def build_quote_card(quote_para, doc, border_color=NEON_PINK, glow_color=None, profile=None):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     quote_card = RoundedTable(
         [[quote_para]],
         colWidths=[doc.width],
-        radius=16,
+        radius=p.pad(16, minimum=10),
         fill_color=CARD_BG,
         border_color=border_color,
         glow_color=glow_color or border_color,
         border_width=2,
     )
+    h_pad = p.pad(24, minimum=12)
+    v_pad = p.pad(20, minimum=10)
     quote_card.setStyle(
         TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
-            ("LEFTPADDING", (0, 0), (-1, -1), 24),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 24),
-            ("TOPPADDING", (0, 0), (-1, -1), 20),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 20),
+            ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
+            ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
+            ("TOPPADDING", (0, 0), (-1, -1), v_pad),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
         ])
     )
     return quote_card
 
 
-def build_pull_quote_card(quote_para, doc, border_color=NEON_PINK, glow_color=None):
+def build_pull_quote_card(
+    quote_para, doc, border_color=NEON_PINK, glow_color=None, profile=None
+):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     quote_card = RoundedTable(
         [[quote_para]],
         colWidths=[doc.width],
-        radius=18,
+        radius=p.pad(18, minimum=10),
         fill_color=CARD_BG,
         border_color=border_color,
         glow_color=glow_color or border_color,
         border_width=2,
     )
+    h_pad = p.pad(28, minimum=14)
+    v_pad = p.pad(24, minimum=12)
     quote_card.setStyle(
         TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
-            ("LEFTPADDING", (0, 0), (-1, -1), 28),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 28),
-            ("TOPPADDING", (0, 0), (-1, -1), 24),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 24),
+            ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
+            ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
+            ("TOPPADDING", (0, 0), (-1, -1), v_pad),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
         ])
     )
     return quote_card
 
 
-def build_scene_card(scene_para, doc, col_width=None, v_pad=16, h_pad=20):
+def build_scene_card(scene_para, doc, col_width=None, v_pad=16, h_pad=20, profile=None):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     scene_card = RoundedTable(
         [[scene_para]],
         colWidths=[col_width or doc.width],
-        radius=14,
+        radius=p.pad(14, minimum=8),
         fill_color=CARD_BG,
         border_color=colors.HexColor("#475569"),
         glow_color=colors.HexColor("#334155"),
@@ -393,50 +422,57 @@ def build_scene_grid_row(left_card, right_card, doc, gutter=10):
     return row_tbl
 
 
-def build_terminal_header(header_para, doc, border_color=NEON_CYAN, glow_color=None):
+def build_terminal_header(
+    header_para, doc, border_color=NEON_CYAN, glow_color=None, profile=None
+):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
     terminal_card = RoundedTable(
         [[header_para]],
         colWidths=[doc.width],
-        radius=14,
+        radius=p.pad(14, minimum=8),
         fill_color=CARD_BG,
         border_color=border_color,
         glow_color=glow_color or border_color,
         border_width=2,
     )
+    h_pad = p.pad(16, minimum=10)
+    v_pad = p.pad(10, minimum=6)
     terminal_card.setStyle(
         TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
-            ("LEFTPADDING", (0, 0), (-1, -1), 16),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 16),
-            ("TOPPADDING", (0, 0), (-1, -1), 10),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
+            ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
+            ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
+            ("TOPPADDING", (0, 0), (-1, -1), v_pad),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
         ])
     )
     return terminal_card
 
 
-def build_chat_bubble(bubble_para, bubble_color, doc, align="left", v_pad=14):
-    bubble_width = doc.width * 0.72
+def build_chat_bubble(bubble_para, bubble_color, doc, align="left", v_pad=14, profile=None):
+    p = profile or get_device_profile(DEFAULT_DEVICE)
+    bubble_width = doc.width * p.bubble_width_ratio
     bubble = RoundedTable(
         [[bubble_para]],
         colWidths=[bubble_width],
-        radius=16,
+        radius=p.pad(16, minimum=10),
         fill_color=CARD_BG,
         border_color=bubble_color,
         glow_color=bubble_color,
         border_width=2,
     )
+    h_pad = p.pad(18, minimum=10)
     bubble.setStyle(
         TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
-            ("LEFTPADDING", (0, 0), (-1, -1), 18),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 18),
+            ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
+            ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
             ("TOPPADDING", (0, 0), (-1, -1), v_pad),
             ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
         ])
     )
 
-    gap_width = doc.width * 0.28
+    gap_width = doc.width * (1.0 - p.bubble_width_ratio)
     if align == "right":
         wrapper = Table([["", bubble]], colWidths=[gap_width, bubble_width])
     else:
@@ -509,9 +545,11 @@ class DarkModeCanvas(canvas.Canvas):
         author="",
         attribution="",
         license_note="",
+        device_profile=None,
         **kwargs,
     ):
         super().__init__(*args, **kwargs)
+        self.profile = device_profile or get_device_profile(DEFAULT_DEVICE)
         self.book_title = book_title or self.__class__.book_title
         self.hud_color = hud_color
         self.cover_accent = cover_accent
@@ -682,8 +720,9 @@ class DarkModeCanvas(canvas.Canvas):
             self._in_save_replay = False
 
     def draw_cover_frame(self, width, height):
-        m = 24
-        bracket = 18
+        p = self.profile
+        m = p.pad(24, minimum=12)
+        bracket = p.pad(18, minimum=10)
 
         # Subtle inset border
         self.setStrokeColor(CARD_BG)
@@ -709,58 +748,67 @@ class DarkModeCanvas(canvas.Canvas):
         self.line(m, m, m, m + bracket)
 
         # Top cover metadata
-        self.setFont(FONT_MAP["mono_bold"], 8)
+        self.setFont(FONT_MAP["mono_bold"], p.fs(8, minimum=6.0))
         self.setFillColor(self.hud_color)
-        self.drawString(m + 12, height - m - 14, f"ARCHIVE // {self.cover_volume}")
+        inset = p.pad(12, minimum=6)
+        self.drawString(m + inset, height - m - p.sp(14, minimum=9), f"ARCHIVE // {self.cover_volume}")
         if self.total_tales > 0:
             self.setFillColor(TEXT_MUTED)
             self.drawRightString(
-                width - m - 12, height - m - 14, f"{self.total_tales:02d} TALES"
+                width - m - inset, height - m - p.sp(14, minimum=9), f"{self.total_tales:02d} TALES"
             )
 
         # Bottom cover metadata
-        self.setFont(FONT_MAP["mono_bold"], 7.5)
+        self.setFont(FONT_MAP["mono_bold"], p.fs(7.5, minimum=5.8))
         self.setFillColor(TEXT_MUTED)
-        self.drawString(m + 12, m + 10, f"SYS.EDITION // {self.book_title}")
+        self.drawString(m + inset, m + p.sp(10, minimum=6), f"SYS.EDITION // {self.book_title}")
         self.setFillColor(self.cover_accent)
-        self.drawRightString(width - m - 12, m + 10, "DARK-MODE ANTHOLOGY")
+        self.drawRightString(width - m - inset, m + p.sp(10, minimum=6), "DARK-MODE ANTHOLOGY")
 
     def draw_background_and_hud(self, total_pages):
         width, height = self._pagesize
+        p = self.profile
+        lm = p.left_margin
+        rm = p.right_margin
+        top_line_y = height - p.top_margin + p.sp(14, minimum=8)
+        top_text_y = top_line_y + p.sp(8, minimum=4)
+        bot_line_y = p.bottom_margin - p.sp(6, minimum=4)
+        bot_text_y = bot_line_y - p.sp(16, minimum=10)
         self.saveState()
 
         if self._pageNumber == 1:
             self.draw_cover_frame(width, height)
         elif self._pageNumber not in getattr(self, "_suppressed_pages", ()):
-            self.setFont(FONT_MAP["mono_bold"], 8)
+            self.setFont(FONT_MAP["mono_bold"], p.fs(8, minimum=6.0))
             self.setFillColor(self.hud_color)
-            self.drawString(36, height - 32, f"SYS.HUD // {self.book_title}")
+            self.drawString(lm, top_text_y, f"SYS.HUD // {self.book_title}")
 
             if self.attribution:
-                self.setFont(FONT_MAP["mono_bold"], 7.5)
+                self.setFont(FONT_MAP["mono_bold"], p.fs(7.5, minimum=5.8))
                 self.setFillColor(TEXT_MUTED)
-                self.drawRightString(width - 36, height - 32, self.attribution)
+                self.drawRightString(width - rm, top_text_y, self.attribution)
 
             bottom_left = self.license_note or (
                 f"ARCHIVE // {self.cover_volume}" if self.cover_volume else ""
             )
             if bottom_left:
-                if len(bottom_left) > 58:
-                    bottom_left = f"{bottom_left[:55].rstrip()}..."
-                self.setFont(FONT_MAP["mono_bold"], 7.5)
+                max_chars = 30 if p.name == "mobile" else (44 if p.name == "tablet" else 58)
+                if len(bottom_left) > max_chars:
+                    bottom_left = f"{bottom_left[:max_chars - 3].rstrip()}..."
+                self.setFont(FONT_MAP["mono_bold"], p.fs(7.5, minimum=5.8))
                 self.setFillColor(TEXT_MUTED)
-                self.drawString(36, 32, bottom_left.upper())
+                self.drawString(lm, bot_text_y, bottom_left.upper())
 
-            self.setFont(FONT_MAP["mono_bold"], 8)
+            self.setFont(FONT_MAP["mono_bold"], p.fs(8, minimum=6.0))
             self.setFillColor(TEXT_MUTED)
             self.drawRightString(
-                width - 36, 32, f"PAGE {self._pageNumber} OF {total_pages}"
+                width - rm, bot_text_y, f"PAGE {self._pageNumber} OF {total_pages}"
             )
 
             self.setStrokeColor(CARD_BG)
             self.setLineWidth(1)
-            self.line(36, height - 40, width - 36, height - 40)
-            self.line(36, 48, width - 36, 48)
+            self.line(lm, top_line_y, width - rm, top_line_y)
+            self.line(lm, bot_line_y, width - rm, bot_line_y)
 
         self.restoreState()
 
