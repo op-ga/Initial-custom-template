@@ -668,18 +668,41 @@ def _build_hero_block(
     badge_text = _resolve_badge_text(tale, assets)
     primary_hex = assets.get("theme_primary") or "#06B6D4"
 
-    hero_html = (
-        f'<font name="{FONT_MAP["mono_bold"]}" size="{p.fs(8.5)}" color="{primary_hex}">'
-        f"{safe(badge_text)}</font><br/><br/>"
-        f'<font size="{p.fs(title_size, minimum=13.0)}"><b>{safe(raw_title)}</b></font><br/><br/>'
-        f'<font size="{p.fs(9.5)}" color="#94A3B8">{safe(tale["subtitle"])}</font>'
+    badge_style = ParagraphStyle(
+        "HeroBadge",
+        parent=story_styles["body"],
+        fontName=FONT_MAP["mono_bold"],
+        fontSize=p.fs(8.5),
+        leading=p.fs(11.0, minimum=8.0),
+        textColor=colors.HexColor(primary_hex),
+    )
+    scaled_title_size = p.fs(title_size, minimum=13.0)
+    title_style = ParagraphStyle(
+        "HeroTitle",
+        parent=story_styles["body"],
+        fontName=FONT_MAP["body_bold"],
+        fontSize=scaled_title_size,
+        leading=round(scaled_title_size * 1.22, 2),
+        textColor=TEXT_WHITE,
+    )
+    subtitle_style = ParagraphStyle(
+        "HeroSubtitle",
+        parent=story_styles["body"],
+        fontName=FONT_MAP["body"],
+        fontSize=p.fs(9.5),
+        leading=p.fs(13.0, minimum=8.5),
+        textColor=TEXT_MUTED,
     )
 
-    hero_para = Paragraph(hero_html, story_styles["body"])
-    hero_card = build_hero_card(hero_para, doc, border_color=primary_color, profile=p)
+    hero_items = [
+        Paragraph(safe(badge_text), badge_style),
+        Paragraph(safe(raw_title), title_style),
+        Paragraph(safe(tale["subtitle"]), subtitle_style),
+    ]
+    hero_card = build_hero_card(hero_items, doc, border_color=primary_color, profile=p)
     hero_card._bookmark = bookmark
     hero_card._bookmark_title = raw_title
-    
+
     if banner:
         if assets.get("overlay_style") == "floating":
             hero_block = KeepTogether([banner, Spacer(1, p.hero_overlay_overlap), hero_card])
@@ -701,22 +724,23 @@ def _build_terminal_flowables(
     accent_hex,
     tight=False,
     ultra_compact=False,
+    micro=False,
     profile=None,
 ):
     p = profile or get_device_profile(DEFAULT_DEVICE)
     dialogue = tale.get("character_dialogue") or []
     if not dialogue:
         return []
-        
-    chat_style = (
-        story_styles["chat_compact"] if ultra_compact else story_styles["chat"]
-    )
-    v_pad = p.pad(7 if ultra_compact else (10 if tight else 14), minimum=4)
-    gap_after_div = p.sp(8 if tight else 12)
-    gap_after_hdr = p.sp(6 if tight else 10)
-    gap_between = p.sp(4 if ultra_compact else (5 if tight else 6))
 
-    divider = build_divider(doc, primary_color)
+    chat_style = (
+        story_styles["chat_compact"] if (ultra_compact or micro) else story_styles["chat"]
+    )
+    v_pad = p.pad(5 if micro else (7 if ultra_compact else (10 if tight else 14)), minimum=3.5)
+    gap_after_div = p.sp(5 if micro else (8 if tight else 12))
+    gap_after_hdr = p.sp(4 if micro else (6 if tight else 10))
+    gap_between = p.sp(3 if micro else (4 if ultra_compact else (5 if tight else 6)))
+
+    divider = build_divider(doc, primary_color, height=(3 if micro else 4))
     terminal_para = Paragraph(
         f'<font color="{accent_hex}"><b>TERMINAL LOG //</b></font>',
         story_styles["terminal_badge"],
@@ -729,9 +753,10 @@ def _build_terminal_flowables(
     for n, line in enumerate(dialogue):
         bubble_color = accent_color if n % 2 == 0 else primary_color
         bubble_color_hex = accent_hex if n % 2 == 0 else primary_hex
+        sep = "<br/>" if micro else "<br/><br/>"
         bubble_html = (
             f'<font name="{FONT_MAP["mono_bold"]}" color="{bubble_color_hex}">'
-            f'<b>{safe(line["speaker"])}</b></font><br/><br/>'
+            f'<b>{safe(line["speaker"])}</b></font>{sep}'
             f'{safe(line["text"])}'
         )
         bubble_para = Paragraph(bubble_html, chat_style)
@@ -746,7 +771,7 @@ def _build_terminal_flowables(
             )
         )
     out = [
-        Spacer(1, p.sp(4 if tight else 6)),
+        Spacer(1, p.sp(2 if micro else (4 if tight else 6))),
         KeepTogether(
             [
                 divider,
@@ -756,11 +781,10 @@ def _build_terminal_flowables(
                 bubbles[0],
             ]
         ),
-        Spacer(1, gap_between),
     ]
     for bubble in bubbles[1:]:
-        out.append(bubble)
         out.append(Spacer(1, gap_between))
+        out.append(bubble)
     return out
 
 
@@ -782,8 +806,10 @@ def _build_story_footer_flowable(
     story_styles,
     node_context=None,
     profile=None,
+    doc_width=None,
 ):
     p = profile or get_device_profile(DEFAULT_DEVICE)
+    total_w = doc_width or p.content_width
     if not node_context:
         return Paragraph(
             f"STORY {idx + 1:02d} // {total_tales:02d}",
@@ -793,30 +819,27 @@ def _build_story_footer_flowable(
     col_total = node_context["collection_total"]
     node_num = node_context["node_num"]
     node_anchor = node_context["bookmark"]
-    footer_style = story_styles["splash_footer"]
+    base = story_styles["splash_footer"]
+
+    left_style = ParagraphStyle("FooterLeft", parent=base, alignment=0)
+    center_style = ParagraphStyle("FooterCenter", parent=base, alignment=1)
+    right_style = ParagraphStyle("FooterRight", parent=base, alignment=2)
+
     home_cell = InternalLinkFlowable(
-        Paragraph("ARCHIVE HOME", footer_style),
+        Paragraph("ARCHIVE HOME //", left_style),
         ARCHIVE_HOME_BOOKMARK,
     )
-    sep_cell_1 = Paragraph("//", footer_style)
     node_cell = InternalLinkFlowable(
-        Paragraph(f'<font color="{primary_hex}">NODE {node_num:02d}</font>', footer_style),
+        Paragraph(f'<font color="{primary_hex}">NODE {node_num:02d}</font> //', center_style),
         node_anchor,
     )
-    sep_cell_2 = Paragraph("//", footer_style)
     count_cell = Paragraph(
         f'<font color="{primary_hex}">STORY {local_idx + 1:02d}</font> / {col_total:02d}',
-        footer_style,
+        right_style,
     )
     return build_story_footer_bar(
-        [home_cell, sep_cell_1, node_cell, sep_cell_2, count_cell],
-        col_widths=[
-            p.pad(86, minimum=58),
-            p.pad(16, minimum=10),
-            p.pad(54, minimum=38),
-            p.pad(16, minimum=10),
-            p.pad(78, minimum=52),
-        ],
+        [home_cell, node_cell, count_cell],
+        col_widths=[total_w * 0.38, total_w * 0.28, total_w * 0.34],
     )
 
 
@@ -870,7 +893,7 @@ def _render_classic_story(
         story_list.append(Spacer(1, p.sp(6)))
         story_list.append(
             _build_story_footer_flowable(
-                idx, total_tales, primary_hex, story_styles, node_context, profile=p
+                idx, total_tales, primary_hex, story_styles, node_context, profile=p, doc_width=doc.width
             )
         )
     story_list.append(PageBreak())
@@ -915,7 +938,7 @@ def _render_page_a_splash(
     story_list.append(Spacer(1, p.sp(8)))
     story_list.append(
         _build_story_footer_flowable(
-            idx, total_tales, primary_hex, story_styles, node_context, profile=p
+            idx, total_tales, primary_hex, story_styles, node_context, profile=p, doc_width=doc.width
         )
     )
     story_list.append(PageBreak())
@@ -932,24 +955,26 @@ def _build_page_b_stack(
     primary_hex,
     accent_hex,
     ultra_compact=False,
+    micro=False,
     profile=None,
 ):
     p = profile or get_device_profile(DEFAULT_DEVICE)
-    body_style = story_styles["body_compact"] if ultra_compact else story_styles["body"]
-    v_pad = p.pad(8 if ultra_compact else 11, minimum=5)
-    h_pad = p.pad(20, minimum=10)
-    scene_gap = p.sp(5 if ultra_compact else 7)
+    body_style = story_styles["body_compact"] if (ultra_compact or micro) else story_styles["body"]
+    v_pad = p.pad(5 if micro else (8 if ultra_compact else 11), minimum=4)
+    h_pad = p.pad(14 if micro else 20, minimum=8)
+    scene_gap = p.sp(3 if micro else (5 if ultra_compact else 7))
+    sep = "<br/>" if micro else "<br/><br/>"
     items = []
     for sec in tale["sections"]:
         scene_html = (
             f'<font color="{primary_hex}"><b>{safe(sec["heading"])}</b></font>'
-            f"<br/><br/>"
+            f"{sep}"
             f'{safe(sec["text"])}'
         )
         scene_para = Paragraph(scene_html, body_style)
         items.append(build_scene_card(scene_para, doc, v_pad=v_pad, h_pad=h_pad, profile=p))
         items.append(Spacer(1, scene_gap))
-    if not ultra_compact:
+    if not (ultra_compact or micro):
         items.append(Spacer(1, p.sp(3)))
     items.extend(
         _build_terminal_flowables(
@@ -962,11 +987,12 @@ def _build_page_b_stack(
             accent_hex,
             tight=True,
             ultra_compact=ultra_compact,
+            micro=micro,
             profile=p,
         )
     )
-    items.append(Spacer(1, p.sp(6 if ultra_compact else 10)))
-    items.append(build_divider(doc, accent_color, height=p.sp(6, minimum=3)))
+    items.append(Spacer(1, p.sp(4 if micro else (6 if ultra_compact else 10))))
+    items.append(build_divider(doc, accent_color, height=p.sp(4 if micro else 6, minimum=2)))
     return items
 
 
@@ -981,20 +1007,22 @@ def _build_page_b_grid(
     primary_hex,
     accent_hex,
     ultra_compact=False,
+    micro=False,
     profile=None,
 ):
     p = profile or get_device_profile(DEFAULT_DEVICE)
-    body_style = story_styles["body_compact"] if ultra_compact else story_styles["body"]
-    v_pad = p.pad(9 if ultra_compact else 12, minimum=5)
-    row_gap = p.sp(7 if ultra_compact else 10)
+    body_style = story_styles["body_compact"] if (ultra_compact or micro) else story_styles["body"]
+    v_pad = p.pad(5 if micro else (9 if ultra_compact else 12), minimum=4)
+    row_gap = p.sp(3 if micro else (7 if ultra_compact else 10))
     gutter = p.pad(10, minimum=6)
     cols = p.grid_columns
     col_w = (doc.width - gutter) / 2.0
+    sep = "<br/>" if micro else "<br/><br/>"
 
     def make_card(sec, width=col_w, h_pad=14):
         scene_html = (
             f'<font color="{primary_hex}"><b>{safe(sec["heading"])}</b></font>'
-            f"<br/><br/>"
+            f"{sep}"
             f'{safe(sec["text"])}'
         )
         return build_scene_card(
@@ -1002,7 +1030,7 @@ def _build_page_b_grid(
             doc,
             col_width=width,
             v_pad=v_pad,
-            h_pad=p.pad(h_pad, minimum=8),
+            h_pad=p.pad(14 if micro else h_pad, minimum=8),
             profile=p,
         )
 
@@ -1032,11 +1060,12 @@ def _build_page_b_grid(
             accent_hex,
             tight=True,
             ultra_compact=ultra_compact,
+            micro=micro,
             profile=p,
         )
     )
-    items.append(Spacer(1, p.sp(8 if ultra_compact else 12)))
-    items.append(build_divider(doc, accent_color, height=p.sp(6, minimum=3)))
+    items.append(Spacer(1, p.sp(4 if micro else (8 if ultra_compact else 12))))
+    items.append(build_divider(doc, accent_color, height=p.sp(4 if micro else 6, minimum=2)))
     return items
 
 
@@ -1085,7 +1114,7 @@ def render_story_tale(
             profile=p,
         )
         return
-    # Refreshed Page A (shared by spread_a and spread_b)
+
     _render_page_a_splash(
         story_list,
         doc,
@@ -1102,8 +1131,10 @@ def render_story_tale(
         node_context=node_context,
         profile=p,
     )
-    # Page B (Option A or Option B + auto-fit safety valve)
+
     builder = _build_page_b_grid if layout_mode == "spread_b" else _build_page_b_stack
+    usable_frame_h = doc.height - 14.0
+
     page_b_items = builder(
         tale,
         idx,
@@ -1115,9 +1146,10 @@ def render_story_tale(
         primary_hex,
         accent_hex,
         ultra_compact=False,
+        micro=False,
         profile=p,
     )
-    if _measure_flowables_height(page_b_items, doc) > doc.height - 4:
+    if _measure_flowables_height(page_b_items, doc) > usable_frame_h:
         page_b_items = builder(
             tale,
             idx,
@@ -1129,8 +1161,25 @@ def render_story_tale(
             primary_hex,
             accent_hex,
             ultra_compact=True,
+            micro=False,
             profile=p,
         )
+    if _measure_flowables_height(page_b_items, doc) > usable_frame_h:
+        page_b_items = builder(
+            tale,
+            idx,
+            total_tales,
+            doc,
+            story_styles,
+            primary_color,
+            accent_color,
+            primary_hex,
+            accent_hex,
+            ultra_compact=True,
+            micro=True,
+            profile=p,
+        )
+
     story_list.extend(page_b_items)
     if idx < total_tales - 1:
         story_list.append(PageBreak())

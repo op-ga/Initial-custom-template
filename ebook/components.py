@@ -83,10 +83,10 @@ class RoundedTable(Table):
     def __init__(
         self,
         *args,
-        radius=12,
+        radius: float = 12,
         fill_color=CARD_BG,
         border_color=NEON_CYAN,
-        border_width=2,
+        border_width: float = 2,
         glow_color=None,
         **kwargs,
     ):
@@ -153,10 +153,13 @@ def build_cover_card(
     return cover_card
 
 
-def build_hero_card(hero_para, doc, border_color=NEON_CYAN, glow_color=None, profile=None):
+def build_hero_card(
+    hero_content, doc, border_color=NEON_CYAN, glow_color=None, profile=None
+):
     p = profile or get_device_profile(DEFAULT_DEVICE)
+    rows = [[item] for item in hero_content] if isinstance(hero_content, (list, tuple)) else [[hero_content]]
     hero_card = RoundedTable(
-        [[hero_para]],
+        rows,
         colWidths=[doc.width * (0.96 if p.name == "mobile" else 0.92)],
         radius=p.pad(18, minimum=10),
         fill_color=CARD_BG,
@@ -166,20 +169,24 @@ def build_hero_card(hero_para, doc, border_color=NEON_CYAN, glow_color=None, pro
     )
     h_pad = p.pad(28, minimum=14)
     v_pad = p.pad(24, minimum=12)
-    hero_card.setStyle(
-        TableStyle([
-            ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
-            ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
-            ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
-            ("TOPPADDING", (0, 0), (-1, -1), v_pad),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), v_pad),
+    style_cmds = [
+        ("BACKGROUND", (0, 0), (-1, -1), colors.transparent),
+        ("LEFTPADDING", (0, 0), (-1, -1), h_pad),
+        ("RIGHTPADDING", (0, 0), (-1, -1), h_pad),
+        ("TOPPADDING", (0, 0), (-1, 0), v_pad),
+        ("BOTTOMPADDING", (0, -1), (-1, -1), v_pad),
+    ]
+    if len(rows) > 1:
+        style_cmds.extend([
+            ("TOPPADDING", (0, 1), (-1, -1), p.sp(4, minimum=2)),
+            ("BOTTOMPADDING", (0, 0), (-1, -2), p.sp(4, minimum=2)),
         ])
-    )
+    hero_card.setStyle(TableStyle(style_cmds))
     return hero_card
 
 
 def build_archive_node_card(
-    left_para, right_para, doc, accent_color, v_pad=20, profile=None
+    left_para, right_para, doc, accent_color, v_pad: float = 20, profile=None
 ):
     """Archive Home card featuring a colored left node bar and section outline."""
     p = profile or get_device_profile(DEFAULT_DEVICE)
@@ -217,7 +224,7 @@ def build_collection_index_row(
     doc,
     row_index,
     total_rows,
-    v_pad=8,
+    v_pad: float = 8,
     profile=None,
 ):
     """Localized Collection Index story row with alternating dark-mode shading."""
@@ -336,7 +343,9 @@ def build_pull_quote_card(
     return quote_card
 
 
-def build_scene_card(scene_para, doc, col_width=None, v_pad=16, h_pad=20, profile=None):
+def build_scene_card(
+    scene_para, doc, col_width=None, v_pad: float = 16, h_pad: float = 20, profile=None
+):
     p = profile or get_device_profile(DEFAULT_DEVICE)
     scene_card = RoundedTable(
         [[scene_para]],
@@ -396,7 +405,7 @@ def _pad_scene_card_to_height(card, col_w, natural_h, target_h):
     return padded
 
 
-def build_scene_grid_row(left_card, right_card, doc, gutter=10):
+def build_scene_grid_row(left_card, right_card, doc, gutter: float = 10):
     col_w = (doc.width - gutter) / 2.0
     _, h_left = left_card.wrap(col_w, doc.height)
     _, h_right = right_card.wrap(col_w, doc.height)
@@ -449,7 +458,9 @@ def build_terminal_header(
     return terminal_card
 
 
-def build_chat_bubble(bubble_para, bubble_color, doc, align="left", v_pad=14, profile=None):
+def build_chat_bubble(
+    bubble_para, bubble_color, doc, align="left", v_pad: float = 14, profile=None
+):
     p = profile or get_device_profile(DEFAULT_DEVICE)
     bubble_width = doc.width * p.bubble_width_ratio
     bubble = RoundedTable(
@@ -490,7 +501,7 @@ def build_chat_bubble(bubble_para, bubble_color, doc, align="left", v_pad=14, pr
     return wrapper
 
 
-def build_divider(doc, color, height=4):
+def build_divider(doc, color, height: float = 4):
     divider = Table([[""]], colWidths=[doc.width], rowHeights=[height])
     divider.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), color)]))
     return divider
