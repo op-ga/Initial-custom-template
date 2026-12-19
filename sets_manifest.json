@@ -1,0 +1,36 @@
+{
+  "sets": {
+    "Xmas_1x36": {
+      "label": "Set 1",
+      "targets": {
+        "pdf": "done",
+        "epub": "pending",
+        "vbook": "pending",
+        "video": "pending",
+        "wall_art": "pending",
+        "calendar": "pending"
+      },
+      "stage": "COMPLETED"
+    },
+    "Xmas2_1x36": {
+      "label": "Set 2",
+      "targets": {
+        "pdf": "pending",
+        "epub": "pending",
+        "vbook": "pending",
+        "video": "pending",
+        "wall_art": "pending",
+        "calendar": "pending"
+      },
+      "stage": "ACTIVE"
+    }
+  },
+  "targets_schema": [
+    "pdf",
+    "epub",
+    "vbook",
+    "video",
+    "wall_art",
+    "calendar"
+  ]
+}

@@ -8,6 +8,32 @@ venv/
 .DS_Store
 
 # media_core: Ignore generated panel slices & 4K/HD upscales (keep raw storyboards if desired, or ignore all heavy media)
+media_core/01_Active/*.jpg
+media_core/01_Active/*.png
+media_core/01_Active/*.json
+media_core/01_Active/_Content_Source/*
+media_core/01_Active/Xmas2_1x36/*
+media_core/01_Active/Xmas2_1x36/_Done_Masters/
+media_core/01_Active/Xmas2_1x36/*_Panels/
+media_core/01_Active/Xmas2_1x36/**/_4K/
+
+media_core/02_Completed_Sources/*.jpg
+media_core/02_Completed_Sources/*.png
+media_core/02_Completed_Sources/*.json
+media_core/02_Completed_Sources/_Content_Source/*
+media_core/02_Completed_Sources/Xmas_1x36/_Done_Masters/
+media_core/02_Completed_Sources/Xmas_1x36/*_Panels/
+media_core/02_Completed_Sources/Xmas_1x36/**/_4K/
+
+media_core/03_Backlog/*.jpg
+media_core/03_Backlog/*.png
+media_core/03_Backlog/*.json
+media_core/03_Backlog/_Content_Source/*
+media_core/03_Backlog/Xmas2_1x36/*
+media_core/03_Backlog/Xmas2_1x36/_Done_Masters/
+media_core/03_Backlog/Xmas2_1x36/*_Panels/
+media_core/03_Backlog/Xmas2_1x36/**/_4K/
+
 media_core/Pending_OCT26/*.jpg
 media_core/Pending_OCT26/*.png
 media_core/Pending_OCT26/_Content_Source/*

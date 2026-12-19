@@ -23,7 +23,7 @@ REPO_ROOT = EBOOK_DIR.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from media_core.paths import DATA_DIR
+from media_core.paths import DATA_DIR, get_search_roots, resolve_prefix_root
 
 # Read-only shared image & story master root (media_core/Pending_OCT26)
 PANEL_ROOT = str(DATA_DIR)
@@ -193,24 +193,24 @@ def get_story_number(story_id):
 # Anthology & Theme Discovery
 # --------------------------------------------------
 def _find_stories_file(prefix):
-    candidates = [
-        os.path.join(SOURCE_MASTER_DIR, f"{prefix}_Abridged-stories.json"),
-        os.path.join(PANEL_ROOT, f"{prefix}_Abridged-stories.json"),
-        os.path.join(str(EBOOK_DIR), "story_text", f"{prefix}_Abridged-stories.json"),
-    ]
-    for path in candidates:
-        if os.path.isfile(path):
-            return path
-    return None
+    for root in get_search_roots(include_backlog=False):
+        for candidate in (
+            root / "_Content_Source" / "_Masters" / f"{prefix}_Abridged-stories.json",
+            root / f"{prefix}_Abridged-stories.json",
+        ):
+            if candidate.is_file():
+                return str(candidate)
+    fallback = os.path.join(str(EBOOK_DIR), "story_text", f"{prefix}_Abridged-stories.json")
+    return fallback if os.path.isfile(fallback) else None
 
 
 def discover_anthology_prefixes():
     suffix = "_Abridged-stories.json"
-    search_dirs = [
-        SOURCE_MASTER_DIR,
-        PANEL_ROOT,
-        os.path.join(str(EBOOK_DIR), "story_text"),
-    ]
+    search_dirs = []
+    for root in get_search_roots(include_backlog=False):
+        search_dirs.append(str(root / "_Content_Source" / "_Masters"))
+        search_dirs.append(str(root))
+    search_dirs.append(os.path.join(str(EBOOK_DIR), "story_text"))
 
     prefixes = []
     seen = set()
@@ -538,15 +538,16 @@ def discover_story_folder(story_id, prefix=None):
     story_number = get_story_number(story_id)
     if story_number is None:
         return None
-    
-    if prefix:
-        scoped_dir = os.path.join(PANEL_ROOT, prefix)
-        scoped_map = _index_folder_scope(scoped_dir)
-        if story_number in scoped_map:
-            return scoped_map[story_number]
-        
-    root_map = _index_folder_scope(PANEL_ROOT)
-    return root_map.get(story_number)
+
+    for root in get_search_roots(include_backlog=False):
+        if prefix:
+            scoped_map = _index_folder_scope(str(root / prefix))
+            if story_number in scoped_map:
+                return scoped_map[story_number]
+        root_map = _index_folder_scope(str(root))
+        if story_number in root_map:
+            return root_map[story_number]
+    return None
 
 
 # --------------------------------------------------

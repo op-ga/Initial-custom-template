@@ -15,7 +15,7 @@ from paths import MEDIA_CORE_DIR, DATA_DIR
 INPUT_DIR = DATA_DIR
 
 """BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-SCRIPT_DIR = os.path.join(BASE_DIR, "Pending_OCT26")
+SCRIPT_DIR = str(DATA_DIR)
 ARCHIVE_DIR = os.path.join(SCRIPT_DIR, "_Done_Masters")"""
 
 SCRIPT_DIR = INPUT_DIR
@@ -169,4 +169,12 @@ def process_and_organize_storyboards():
 
 
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Slice storyboard grids into panels.")
+    parser.add_argument("--root", default=str(DATA_DIR), help="Target directory containing master storyboards.")
+    args = parser.parse_args()
+
+    SCRIPT_DIR = args.root
+    ARCHIVE_DIR = os.path.join(SCRIPT_DIR, "_Done_Masters")
     process_and_organize_storyboards()
