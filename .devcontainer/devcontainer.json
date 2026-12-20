@@ -13,6 +13,8 @@
           "**/Pending_OCT26/**": true,
           "**/.git/objects/**": true
         },
+        "python.defaultInterpreterPath": "/usr/local/bin/python3",
+        "python.terminal.activateEnvironment": true,
         "python.analysis.exclude": [
           "**/Pending_OCT26/**"
         ]
