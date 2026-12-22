@@ -1,215 +1,163 @@
-nohup: ignoring input
-Processing 35 master file(s)...
-============================================================
-Normalizing '_No_32_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_32_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No32_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_32_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_24_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_24_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No24_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_24_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_15_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_15_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No15_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_15_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_13_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_13_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No13_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_13_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_26_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_26_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No26_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_26_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_1_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_1_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No1_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_1_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_19_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_19_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No19_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_19_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_22_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_22_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No22_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_22_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_35_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_35_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No35_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_35_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_8_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_8_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No8_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_8_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_11_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_11_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No11_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_11_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_25_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_25_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No25_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_25_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_10_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_10_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No10_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_10_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_3_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_3_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No3_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_3_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_6_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_6_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No6_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_6_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_17_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_17_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No17_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_17_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_21_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_21_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No21_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_21_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_20_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_20_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No20_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_20_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_29_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_29_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No29_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_29_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_5_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_5_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No5_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_5_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_28_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_28_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No28_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_28_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_27_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_27_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No27_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_27_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_16_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_16_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No16_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_16_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_36_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_36_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No36_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_36_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_30_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_30_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No30_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_30_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_31_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_31_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No31_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_31_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_33_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_33_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No33_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_33_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_18_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_18_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No18_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_18_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_12_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_12_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No12_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_12_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_34_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_34_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No34_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_34_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_4_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_4_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No4_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_4_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_2_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_2_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No2_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_2_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_9_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_9_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No9_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_9_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_23_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_23_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No23_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_23_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
-Normalizing '_No_14_Storyboard_HD__3x3.jpg': 2752x1536 -> 1920x1080
-Slicing: '_No_14_Storyboard_HD__3x3.jpg' (3x3 grid)
-   -> Target Folder: /No14_3x3_Panels/
-   Generated 9 panels.
-   Archived master: _No_14_Storyboard_HD__3x3.jpg
-------------------------------------------------------------
 
-Processing complete.
+Processing Folder: No10_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No11_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No12_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No13_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No14_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No15_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No16_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No17_3x3_Panels (Grid: 3x3)
+
+Processing Folder: No18_3x3_Panels (Grid: 3x3)
+Done: No18-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No18-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No18-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No18-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No18-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No18-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No19_3x3_Panels (Grid: 3x3)
+Done: No19-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No19-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No1_3x3_Panels (Grid: 3x3)
+Done: No1-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No1-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No20_3x3_Panels (Grid: 3x3)
+Done: No20-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No20-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No21_3x3_Panels (Grid: 3x3)
+Done: No21-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No21-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No22_3x3_Panels (Grid: 3x3)
+Done: No22-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No22-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No23_3x3_Panels (Grid: 3x3)
+Done: No23-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No23-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No24_3x3_Panels (Grid: 3x3)
+Done: No24-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No24-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No25_3x3_Panels (Grid: 3x3)
+Done: No25-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No25-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No26_3x3_Panels (Grid: 3x3)
+Done: No26-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No26-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No27_3x3_Panels (Grid: 3x3)
+Done: No27-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No27-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No28_3x3_Panels (Grid: 3x3)
+Done: No28-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No28-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No29_3x3_Panels (Grid: 3x3)
+Done: No29-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-5_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-6_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-7_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-8_HD_1920x1080.jpg + _4K master [CPU]
+Done: No29-9_HD_1920x1080.jpg + _4K master [CPU]
+
+Processing Folder: No2_3x3_Panels (Grid: 3x3)
+Done: No2-1_HD_1920x1080.jpg + _4K master [CPU]
+Done: No2-2_HD_1920x1080.jpg + _4K master [CPU]
+Done: No2-3_HD_1920x1080.jpg + _4K master [CPU]
+Done: No2-4_HD_1920x1080.jpg + _4K master [CPU]
+Done: No2-5_HD_1920x1080.jpg + _4K master [CPU]

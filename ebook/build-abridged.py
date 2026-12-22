@@ -427,6 +427,49 @@ def _format_attribution(meta):
     return ""
 
 
+def _build_archive_closing_flowables(
+    total_tales,
+    meta,
+    primary_hex,
+    story_styles,
+    profile=None,
+    compact=False,
+):
+    """Build bare monospace closing telemetry for the final story page."""
+    p = profile or get_device_profile(DEFAULT_DEVICE)
+    closing_label = (meta.get("closing_note") or "").strip()
+    if not closing_label:
+        vol = (meta.get("volume") or "").strip()
+        closing_label = f"END OF {vol}" if vol else "END OF ARCHIVE"
+
+    sub_parts = [
+        item
+        for item in (
+            closing_label,
+            _format_attribution(meta),
+        )
+        if item
+    ]
+
+    sub_style = ParagraphStyle(
+        "ArchiveClosingSub",
+        parent=story_styles["splash_footer"],
+        fontSize=p.fs(7.5, minimum=6.0),
+        leading=p.fs(10, minimum=7.5),
+        textColor=TEXT_MUTED,
+    )
+
+    return [
+        Spacer(1, p.sp(6 if compact else 10)),
+        Paragraph(
+            f'<font color="{primary_hex}">ARCHIVE COMPLETE</font> // {total_tales} OF {total_tales} STORIES INDEXED',
+            story_styles["splash_footer"],
+        ),
+        Spacer(1, p.sp(3 if compact else 4)),
+        Paragraph(safe(" · ".join(sub_parts).upper()), sub_style),
+    ]
+
+
 def render_archive_home_page(
     story_list,
     doc,
@@ -861,6 +904,8 @@ def _render_classic_story(
     accent_hex,
     node_context=None,
     profile=None,
+    meta=None, 
+    anthology_primary_hex=None,
 ):
     p = profile or get_device_profile(DEFAULT_DEVICE)
     hero_flowable, _ = _build_hero_block(
@@ -894,6 +939,18 @@ def _render_classic_story(
         story_list.append(
             _build_story_footer_flowable(
                 idx, total_tales, primary_hex, story_styles, node_context, profile=p, doc_width=doc.width
+            )
+        )
+    if idx == total_tales - 1:
+        story_list.append(Spacer(1, p.sp(12)))
+        story_list.append(build_divider(doc, accent_color, height=p.sp(6, minimum=3)))
+        story_list.extend(
+            _build_archive_closing_flowables(
+                total_tales,
+                meta or {},
+                anthology_primary_hex or primary_hex,
+                story_styles,
+                profile=p,
             )
         )
     story_list.append(PageBreak())
@@ -1081,6 +1138,8 @@ def render_story_tale(
     layout_override=None,
     node_context=None,
     profile=None,
+    meta=None, 
+    anthology_primary_hex=None,
 ):
     p = profile or get_device_profile(DEFAULT_DEVICE)
     if story_styles is None:
@@ -1180,8 +1239,34 @@ def render_story_tale(
             profile=p,
         )
 
+    is_last_story = idx == total_tales - 1
+    if is_last_story:
+        closing_normal = _build_archive_closing_flowables(
+            total_tales,
+            meta or {},
+            anthology_primary_hex or primary_hex,
+            story_styles,
+            profile=p,
+            compact=False,
+        )
+        closing_compact = _build_archive_closing_flowables(
+            total_tales,
+            meta or {},
+            anthology_primary_hex or primary_hex,
+            story_styles,
+            profile=p,
+            compact=True,
+        )
+        if _measure_flowables_height(page_b_items + closing_normal, doc) <= usable_frame_h:
+            page_b_items.extend(closing_normal)
+        elif _measure_flowables_height(page_b_items + closing_compact, doc) <= usable_frame_h:
+            page_b_items.extend(closing_compact)
+        else:
+            page_b_items.append(PageBreak())
+            page_b_items.extend(closing_normal)
+
     story_list.extend(page_b_items)
-    if idx < total_tales - 1:
+    if not is_last_story:
         story_list.append(PageBreak())
 
 
@@ -1354,6 +1439,8 @@ def create_ebook(
                 layout_override=layout_override,
                 node_context=node_context,
                 profile=profile,
+                meta=meta,
+                anthology_primary_hex=primary_hex,
             )
             global_idx += 1
     hud_title = meta["hud_title"]

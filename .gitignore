@@ -6,6 +6,9 @@ __pycache__/
 venv/
 .env
 .DS_Store
+DEVELOPER_GUIDE.md
+set2_pipeline.log
+upscale.log
 
 # media_core: Ignore generated panel slices & 4K/HD upscales (keep raw storyboards if desired, or ignore all heavy media)
 media_core/01_Active/*.jpg
