@@ -63,6 +63,7 @@ from components import (
     draw_cover_bg,
     draw_page_bg,
 )
+from media_core.paths import get_search_roots
 
 
 # ==================================================
@@ -93,15 +94,14 @@ REQUIRED_FIELDS = (
 
 def _resolve_stories_json_path(prefix):
     input_file_name = f"{prefix}_Abridged-stories.json"
-    candidates = [
-        os.path.join(SOURCE_MASTER_DIR, input_file_name),
-        os.path.join(PANEL_ROOT, input_file_name),
-        os.path.join(str(EBOOK_DIR), "story_text", input_file_name),
-    ]
-    for path in candidates:
-        if os.path.isfile(path):
-            return path
-    return candidates[0]
+    for root in get_search_roots(include_backlog=True):
+        for candidate in (
+            root / "_Content_Source" / "_Masters" / input_file_name,
+            root / input_file_name,
+        ):
+            if candidate.is_file():
+                return str(candidate)
+    return os.path.join(str(EBOOK_DIR), "story_text", input_file_name)
 
 
 def validate_tale(tale):
@@ -1171,8 +1171,8 @@ def render_story_tale(
             accent_hex,
             node_context=node_context,
             profile=p,
-            meta=None, 
-            anthology_primary_hex=None,
+            meta=meta,
+            anthology_primary_hex=anthology_primary_hex,
         )
         return
 

@@ -15,14 +15,14 @@
     "Xmas2_1x36": {
       "label": "Set 2",
       "targets": {
-        "pdf": "pending",
+        "pdf": "done",
         "epub": "pending",
         "vbook": "pending",
         "video": "pending",
         "wall_art": "pending",
         "calendar": "pending"
       },
-      "stage": "ACTIVE"
+      "stage": "COMPLETED"
     }
   },
   "targets_schema": [

@@ -3,6 +3,7 @@ import json
 import shutil
 import sys
 import tarfile
+import hashlib
 from datetime import datetime
 from pathlib import Path
 
@@ -194,12 +195,25 @@ def _resolve_set_output_stems(prefix: str) -> set[str]:
     return {s.lower() for s in stems if s}
 
 
-def build_actionable_archive(target_filter: str | None = None) -> int:
+def _sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def build_actionable_archive(
+    target_filter: str | None = None,
+    prefix_filter: str | None = None,
+) -> int:
     manifest = sync_manifest()
     sets = manifest.get("sets", {})
 
     actionable_sets = {}
     for prefix, info in sets.items():
+        if prefix_filter and prefix != prefix_filter:
+            continue
         if info.get("stage", "NONE") == "NONE":
             continue
         targets = info.get("targets", {})
@@ -212,24 +226,30 @@ def build_actionable_archive(target_filter: str | None = None) -> int:
             actionable_sets[prefix] = {**info, "pending_targets": pending}
 
     if not actionable_sets:
-        print("[OK] Nothing actionable on disk! All discovered sets are marked 'done'.")
+        print("[OK] Nothing actionable on disk! All matching targets are marked 'done'.")
         return 0
 
     stamp = datetime.now().strftime("%Y%m%d_%H%M")
-    suffix = f"_{target_filter}" if target_filter else ""
-    archive_path = REPO_ROOT / f"actionable_data{suffix}_{stamp}.tar.gz"
+    tag = prefix_filter or target_filter or "all"
+    archive_path = REPO_ROOT / f"actionable_{tag}_{stamp}.tar"
 
     added_files = 0
-    with tarfile.open(archive_path, "w:gz") as tar:
-        tar.add(MANIFEST_PATH, arcname="sets_manifest.json")
-        added_files += 1
+    checksums = []
+    with tarfile.open(archive_path, "w") as tar:
+        def _add(file_path: Path):
+            nonlocal added_files
+            rel = file_path.relative_to(REPO_ROOT).as_posix()
+            checksums.append({"path": rel, "sha256": _sha256(file_path)})
+            tar.add(file_path, arcname=rel)
+            added_files += 1
+
+        _add(MANIFEST_PATH)
 
         for cfg_dir in (REPO_ROOT / "ebook" / "configs", REPO_ROOT / "epub" / "configs"):
             if cfg_dir.is_dir():
                 for f in cfg_dir.rglob("*"):
                     if f.is_file() and not should_skip(f):
-                        tar.add(f, arcname=str(f.relative_to(REPO_ROOT)))
-                        added_files += 1
+                        _add(f)
 
         for prefix, info in actionable_sets.items():
             root = resolve_prefix_root(prefix, include_backlog=True)
@@ -245,11 +265,9 @@ def build_actionable_archive(target_filter: str | None = None) -> int:
                     if cand.is_dir():
                         for f in cand.rglob("*"):
                             if f.is_file() and not should_skip(f):
-                                tar.add(f, arcname=str(f.relative_to(REPO_ROOT)))
-                                added_files += 1
+                                _add(f)
                     elif cand.is_file() and not should_skip(cand):
-                        tar.add(cand, arcname=str(cand.relative_to(REPO_ROOT)))
-                        added_files += 1
+                        _add(cand)
 
             valid_stems = _resolve_set_output_stems(prefix)
             for t in info["pending_targets"]:
@@ -259,13 +277,51 @@ def build_actionable_archive(target_filter: str | None = None) -> int:
                         if not f.is_file() or should_skip(f):
                             continue
                         if any(stem in f.name.lower() for stem in valid_stems):
-                            tar.add(f, arcname=str(f.relative_to(REPO_ROOT)))
-                            added_files += 1
+                            _add(f)
+
+        meta_tmp = REPO_ROOT / f".tmp_bundle_meta_{stamp}.json"
+        meta_tmp.write_text(
+            json.dumps({"sets": actionable_sets, "files": checksums}, indent=2),
+            encoding="utf-8",
+        )
+        tar.add(meta_tmp, arcname="_bundle_manifest.json")
+        meta_tmp.unlink(missing_ok=True)
 
     size_mb = archive_path.stat().st_size / (1024 * 1024)
     print(f"[PACKED] {archive_path.name} ({size_mb:.1f} MB, {added_files} files)")
     for prefix, info in actionable_sets.items():
         print(f"  - {prefix} [{info.get('stage')}]: pending -> {', '.join(info['pending_targets'])}")
+    return 0
+
+
+def unpack_archive(
+    archive_path: Path, 
+    verify: bool = True
+) -> int:
+    if not archive_path.is_file():
+        print(f"[FAIL] Archive not found: {archive_path}")
+        return 1
+
+    with tarfile.open(archive_path, "r") as tar:
+        meta_member = tar.extractfile("_bundle_manifest.json")
+        bundle_meta = json.loads(meta_member.read().decode("utf-8")) if meta_member else {}
+
+        for member in tar.getmembers():
+            if member.name == "_bundle_manifest.json":
+                continue
+            target = (REPO_ROOT / member.name).resolve()
+            if not str(target).startswith(str(REPO_ROOT)):
+                raise ValueError(f"Unsafe path in archive: {member.name}")
+            tar.extract(member, path=REPO_ROOT, filter="data")
+
+    if verify and bundle_meta.get("files"):
+        for entry in bundle_meta["files"]:
+            fpath = REPO_ROOT / entry["path"]
+            if not fpath.is_file() or _sha256(fpath) != entry["sha256"]:
+                raise RuntimeError(f"Checksum mismatch on {entry['path']}")
+
+    print(f"[RESTORED] Unpacked and verified {archive_path.name} into {REPO_ROOT}")
+    print_status(sync_manifest())
     return 0
 
 
@@ -276,7 +332,23 @@ if __name__ == "__main__":
     parser.add_argument(
         "target",
         nargs="?",
-        help="Optional single target filter (e.g. pdf, epub, vbook, video).",
+        help="'unpack', or an optional single target filter (e.g. pdf, epub, vbook, video).",
+    )
+    parser.add_argument(
+        "archive",
+        nargs="?",
+        type=Path,
+        help="Path to .tar archive when using 'unpack'.",
+    )
+    parser.add_argument(
+        "--prefix",
+        metavar="PREFIX",
+        help="Package only one specific anthology prefix (e.g. Xmas2_1x36).",
+    )
+    parser.add_argument(
+        "--no-verify",
+        action="store_true",
+        help="Skip SHA-256 verification during unpack.",
     )
     parser.add_argument(
         "--status",
@@ -320,4 +392,9 @@ if __name__ == "__main__":
         print_status(sync_manifest())
         sys.exit(0)
 
-    sys.exit(build_actionable_archive(target_filter=args.target))
+    if args.target == "unpack":
+        if not args.archive:
+            parser.error("Specify the .tar archive path to unpack.")
+        sys.exit(unpack_archive(args.archive, verify=not args.no_verify))
+
+    sys.exit(build_actionable_archive(target_filter=args.target, prefix_filter=args.prefix))

@@ -267,11 +267,17 @@ def ensure_publishing_theme(prefix):
         return None
 
     # Check read-only media_core locations first, then local ebook/configs/
-    existing_candidates = [
-        os.path.join(SOURCE_MASTER_DIR, f"{prefix}_publishing_theme.json"),
-        os.path.join(PANEL_ROOT, f"{prefix}_publishing_theme.json"),
-        os.path.join(EBOOK_CONFIG_DIR, f"{prefix}_publishing_theme.json"),
-    ]
+    # Check read-only media_core locations first, then local ebook/configs/
+    existing_candidates = []
+    for root in get_search_roots(include_backlog=True):
+        existing_candidates.extend(
+            [
+                str(root / "_Content_Source" / "_Masters" / f"{prefix}_publishing_theme.json"),
+                str(root / prefix / f"{prefix}_publishing_theme.json"),
+                str(root / f"{prefix}_publishing_theme.json"),
+            ]
+        )
+    existing_candidates.append(os.path.join(EBOOK_CONFIG_DIR, f"{prefix}_publishing_theme.json"))
     for candidate in existing_candidates:
         if os.path.exists(candidate):
             return candidate
@@ -349,7 +355,7 @@ def get_anthology_meta(prefix=None):
         "subtitle": meta.get("subtitle") or defaults["subtitle"],
         "author": meta.get("author") or defaults["author"],
         "volume": meta.get("volume") or defaults["volume"],
-        "closing_note": meta.get("closing_note") or defaults["closing_note"],
+        "closing_note": meta.get("closing_note") or defaults.get("closing_note", ""),
         "tagline": meta.get("tagline") or defaults["tagline"],
         "hud_title": meta.get("hud_title") or title,
         "output_filename": meta.get("output_filename") or defaults["output_filename"],
