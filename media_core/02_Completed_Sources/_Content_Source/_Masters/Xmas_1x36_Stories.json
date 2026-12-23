@@ -1,0 +1,2006 @@
+[
+  {
+    "index": 1,
+    "story_id": "Christmas_1x36",
+    "file_tag": "Christmas_1-36",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE LAST<br/>ORNAMENT",
+      "subtitle": "A Grieving Widower, A Forgotten Attic Box, and A Letter Written Across Time",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE QUIET ACHE",
+        "prose": "On the morning of December 23, a heavy snowfall erased the curbs along Maple Street, burying lawns and garden fences under thick, unbroken white. Thomas Whitaker stood at his kitchen window with a chipped ceramic mug warming his palms, watching the neighborhood disappear. Across the street, two children in bright wool mittens wrestled a lopsided snowball onto a crooked snowman, their muffled laughter carrying faintly through the double-paned glass.<br/><br/>Inside, the house held the particular stillness of rooms that hadn't been rearranged in years. Three Decembers had passed since Eleanor died, and every winter the quiet seemed to grow heavier. A sharp knock broke the hush as his daughter, Claire, stepped into the foyer carrying grocery bags and a small artificial pine, urging him not to throw a party—just to remember."
+      },
+      {
+        "title": "02 // THE SPARK",
+        "prose": "By mid-afternoon, the little artificial tree stood in the corner of the living room, altering the geometry of the space. Sighing, Thomas pulled down the attic stairs and hauled old cardboard cartons into the hallway, slicing open dusty lids to uncover decades of memories: the lopsided glass snowman from their first apartment, Claire's third-grade gold-glitter star, and the chipped ceramic angel Eleanor insisted looked like a startled duck.<br/><br/>Near the bottom of the final box, beneath spare light cords, Thomas found a yellowed parcel labeled FOR THOMAS — OPEN WHEN YOU NEED CHRISTMAS MOST in Eleanor's handwriting. Unfolding it revealed a simple glass disc dusted unevenly with silver glitter, with a folded square of stationery tied to its red ribbon."
+      },
+      {
+        "title": "03 // THE GATHERING",
+        "prose": "Thomas slid a thumb beneath the envelope flap and read Eleanor's letter, which began with a playful note that she either hid the ornament too well or was no longer beside him. She reminded him that he—not Christmas—was her favorite thing, that burned cookies and imperfect decorations mattered because they made them together, and that he shouldn't spend a quiet December alone.<br/><br/>Sitting in the dim room as thick snow drifted past the streetlamp, the ache in Thomas's chest loosened. He hung the silver-dusted glass ornament near the center of the little tree, called Claire, asked how many people were coming to Christmas dinner—eight—and told her to make it nine."
+      },
+      {
+        "title": "04 // THE RESONANCE",
+        "prose": "Twilight settled softly over Maple Street, wrapping the snowdrifts in deep violet shadow. Inside, Thomas switched on the single strand of warm white lights wound around the little tree.<br/><br/>The silver glitter on Eleanor's ornament threw tiny flecks of brightness across the living room wall, and her letter rested neatly beneath the lowest boughs. Setting his cold mug in the sink and laying out his coat and gloves for the morning, Thomas turned toward the stairs with the quiet house finally ready for Christmas."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "ELEANOR'S ATTIC LETTER",
+        "text": "'The best ornament we ever had wasn't hanging from a branch. It was the life we built. Merry Christmas, my love.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "MAPLE STREET CALL // DEC 23",
+        "messages": [
+          {
+            "sender": "THOMAS",
+            "message": "How many people are coming to your house for Christmas dinner?",
+            "time": "17:42:08 EST",
+            "align_right": false
+          },
+          {
+            "sender": "CLAIRE",
+            "message": "Eight. Why?",
+            "time": "17:42:14 EST",
+            "align_right": true
+          },
+          {
+            "sender": "THOMAS",
+            "message": "Make it nine.",
+            "time": "17:42:19 EST",
+            "align_right": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "story_id": "Christmas_2x36",
+    "file_tag": "Christmas_2-36",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "TWELVE COOKIES<br/>FOR A STRANGER",
+      "subtitle": "A Determined Eight-Year-Old, Twelve Frosted Bags, and A Quiet Ripple Across Town",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE QUIET MISSION",
+        "prose": "Eight-year-old Sophie Parker held a firm conviction that Christmas cookies were never meant to sit still on porcelain plates. To her, frosted sugar cookies were small packages of happiness that lost their point if they stayed in the kitchen.<br/><br/>Three days before Christmas, Sophie baked twelve scalloped sugar cookies with her grandmother in Cedar Creek. Once the crimson and pine-green royal icing hardened, she tucked each cookie into a brown paper bag with an anonymous blue-marker note—Merry Christmas. Someone hopes you have a wonderful day—and stepped out into the evening with her father."
+      },
+      {
+        "title": "02 // THE TWELVE STOPS",
+        "prose": "Streetlights along Cedar Creek's main avenue cast wide halos through falling sleet as Sophie carried a wax-paper-lined box of her twelve secret gifts. Her father walked beside her at an unhurried pace as they made their rounds.<br/><br/>Sophie pressed the first bag into the gloved hand of the elementary school crossing guard, left another on widow Mrs. Jenkins's porch mat, and delivered cookies to a librarian locking up, a grease-smudged mechanic, a tired nurse at the clinic, and finally the hood of a snowplow behind town hall."
+      },
+      {
+        "title": "03 // THE RIPPLE",
+        "prose": "The next morning, quiet acts of generosity began moving unannounced through Cedar Creek. Mrs. Jenkins left a warm foil-wrapped loaf of banana bread on a neighbor's porch, the librarian cleared overdue fines for four students, the mechanic waived a customer's wiper replacement in the freezing drizzle, and the nurse brought carnations to an unvisited patient.<br/><br/>Walking past the post office two days before Christmas, Sophie overheard neighbors marveling at free cocoa for delivery drivers and early-morning snow shoveling. She held back her secret, knowing that naming the giver would shrink the magic."
+      },
+      {
+        "title": "04 // THE GLOW IN THE SQUARE",
+        "prose": "On Christmas Eve dusk, half of Cedar Creek gathered around the towering spruce in the town square. The mayor praised whoever had reminded the town that generosity doesn't need a name attached and set out tables with cardstock and pens so everyone could write a kind word for a stranger.<br/><br/>After the tree lit up and crowds mingled over cider and carols, Sophie's father told her the secret starter likely had a pretty good idea what happened. Back in bed beneath her quilt, Sophie picked up her blue marker and wrote one more note before turning out her lamp."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "BLUE MARKER BAG NOTE",
+        "text": "'Merry Christmas. Someone hopes you have a wonderful day.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "TOWN SQUARE // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "SOPHIE",
+            "message": "Do you think whoever started it knows what happened?",
+            "time": "19:15:04 EST",
+            "align_right": false
+          },
+          {
+            "sender": "DAD",
+            "message": "I think they have a pretty good idea.",
+            "time": "19:15:11 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "story_id": "Christmas_1x3",
+    "file_tag": "Christmas_1-3",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE EMPTY<br/>CHAIR",
+      "subtitle": "An Unspoken Absence, Old Family Photographs, and Twelve Crayon Prompts",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE POLITE SILENCE",
+        "prose": "Nobody in the Reynolds house wanted to talk about the chair at the far end of the mahogany dining table, which was why none of them could stop looking at it. Three months earlier, Walter Reynolds had passed away peacefully at eighty-two, leaving a quiet space in every holiday gathering.<br/><br/>On Christmas Eve, Megan and David kept busy setting plates and lining up forks while moving carefully around the empty spot. Six-year-old Emily broke the polite silence by asking who was sitting there and why nobody had set Grandpa's place."
+      },
+      {
+        "title": "02 // THE PHOTO ALBUM",
+        "prose": "Megan knelt beside Emily and explained that Grandpa wasn't there that Christmas, prompting Emily to ask why they talked about Grandma and hung her glass bird yet treated Grandpa like a secret. The observation settled heavily over the dinner prep.<br/><br/>Later in the living room, Emily dragged out a cracked-leather photo album and pointed to a young Walter beside a lopsided Douglas fir. Megan and David laughed through tears as they remembered the year Walter hung all the tree lights upside down starting from the star."
+      },
+      {
+        "title": "03 // TWELVE SLIPS OF PAPER",
+        "prose": "Stories warmed the room as the family flipped through decades of photos, piecing together memories of Walter for the younger grandchildren. Just as dinner was ready, Emily held up a woven breadbasket holding twelve folded slips of construction paper scribbled in purple crayon.<br/><br/>She invited everyone to take a slip so Grandpa could eat with them. Reading prompts like sharing a favorite story, something he taught, or three words to describe him, the family passed dishes amid laughter and honest tears."
+      },
+      {
+        "title": "04 // CANDLELIGHT",
+        "prose": "Later that evening, beeswax tapers burned low at the center of the dining table, casting a warm halo over the polished oak armrests at the head. Half-asleep on Megan's lap, Emily asked if Grandpa had a good Christmas, and Megan answered that he would have loved it.<br/><br/>Over the years that followed, the twelve folded slips of paper beside the empty chair became an unspoken family tradition every Christmas Eve as candles were lit."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "EMILY'S DINING TABLE QUESTION",
+        "text": "'Then why are we acting like Grandpa's a secret?'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "PARLOR HEARTH // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "EMILY",
+            "message": "Did Grandpa have a good Christmas?",
+            "time": "21:54:20 EST",
+            "align_right": false
+          },
+          {
+            "sender": "MEGAN",
+            "message": "I think he would have loved it.",
+            "time": "21:54:29 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "story_id": "Christmas_1x4",
+    "file_tag": "Christmas_1-4",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "ONE MORE<br/>CAROL",
+      "subtitle": "Fifty-Two Concerts, A Ten-Year-Old Violinist, and A Final Verse Unfinished",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE FIFTY-THIRD WINTER",
+        "prose": "Harold Bennett had sung in fifty-two consecutive Christmas concerts with the Oakridge Community Choir, keeping every faded program in a shoebox on his closet shelf. This December, aching knees, a stiff back, and his third winter without his late wife Margaret made him decide to retire.<br/><br/>After rehearsal, choir director Linda Morales recognized that his decision went beyond aging and Margaret's empty fourth pew on the left. When Harold confessed he would miss standing with fifty people in the sleet to build something bright, his weariness began to show."
+      },
+      {
+        "title": "02 // THE VIOLIN CASE",
+        "prose": "Ten-year-old Lucy, lugging a scuffed black violin case nearly as tall as she was, intercepted Harold after rehearsal and asked if he really planned to quit. When he mentioned getting old, she pointed out that her grandpa still went ice fishing and asked simply whether he still liked singing.<br/><br/>Harold admitted he did, and Lucy kept turning up around town asking about his first concert and favorite carol. Three days before Christmas Eve, she asked for his help with a solo she feared ruining, and Harold told her audiences remember the heart behind the music rather than a missed note."
+      },
+      {
+        "title": "03 // CANDLELIGHT AND ROSIN",
+        "prose": "On Christmas Eve, the Oakridge sanctuary filled shoulder to shoulder as Harold looked across to the fourth pew on the left, where a young couple held a sleeping toddler. When Lucy stepped forward to play her solo, panic showed on her face until she caught Harold's steady smile and nod.<br/><br/>Her bow trembled on an upward shift and a note wobbled sharp, but looking back toward Harold she leaned into the melody with warmth and courage. The sanctuary rose in applause as her final note faded."
+      },
+      {
+        "title": "04 // ASK ME NEXT YEAR",
+        "prose": "During the candlelit finale of Silent Night, Harold closed his folder and sang by heart, feeling a quiet rush of gratitude rather than aching knees. Afterward in the foyer, Lucy grinned that nobody had cared about her messed-up high note before asking if he was really done.<br/><br/>Looking at the warmth around him and the nave where Margaret had sat for forty winters, Harold smiled and told Lucy to ask again next year, humming Silent Night as he walked out into the crisp night."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "SANCTUARY ADVICE",
+        "text": "'You know what an audience actually remembers after the lights go down? Not the missed note. They remember how the music made them feel—the heart behind it.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "CHURCH FOYER // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "LUCY",
+            "message": "So... are you really done now?",
+            "time": "20:38:15 EST",
+            "align_right": false
+          },
+          {
+            "sender": "HAROLD",
+            "message": "Ask me again next year.",
+            "time": "20:38:22 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "story_id": "Christmas_1x5",
+    "file_tag": "Christmas_1-5",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE FORGOTTEN<br/>STOCKING",
+      "subtitle": "A Wool Stocking in the Attic, Decades of Wish Lists, and A Great-Uncle's Last Request",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // BENEATH THE EAVES",
+        "prose": "Two days before Christmas, the Mercer family climbed into Grandma Ruth's farmhouse attic to clear out forty years of clutter. While Ruth and her grandson Ben joked over old crates, eight-year-old Molly tugged a red wool snowflake stocking from beneath the eaves with the name MARTIN chain-stitched on the cuff.<br/><br/>Ruth froze at the sight of the stocking lost for thirty years. She told Molly that Martin was her older brother and great-uncle, who had passed away long before Molly was born and loved Christmas more than anyone she knew."
+      },
+      {
+        "title": "02 // THE TOE OF THE STOCKING",
+        "prose": "Cleaning stopped as Ruth sat on an old trunk and pulled yellowed slips of paper from the stocking—Martin's wish lists spanning decades, including buying eleven-year-old Ruth a blue bicycle and teaching Ben to fish. In the very toe lay a sealed envelope addressed For Whoever Finds This.<br/><br/>Reading Martin's note, the family learned that if many years had passed, he wanted them to pick one uncrossed wish from his lists and make it happen for one another. Every December, he wrote, ought to have at least one impossible wish come true."
+      },
+      {
+        "title": "03 // TWELVE WISHES",
+        "prose": "Sorting through the slips on the living room rug, Molly pointed to a wish to deliver twelve gifts to strangers who needed them most. Despite Ben noting it was a tall order two days before Christmas, Ruth smiled knowing that was why Martin wrote it.<br/><br/>Before sunrise the next morning, the Mercers assembled twelve practical parcels—including a plaid wool blanket, children's books and crayons, cinnamon bread, grocery cards with knit scarves, and roasted meals—and delivered them across rural roads until dusk."
+      },
+      {
+        "title": "04 // A FRESH FOLD OF PAPER",
+        "prose": "On Christmas Eve, steady snow hushed the farmhouse lane while Martin's red wool stocking hung back on the mantle between Molly's and Ben's. Ruth raised a glass of spiced cider to Martin's wish coming true, and Ben clinked his glass with hers.<br/><br/>Later that night, after the others went upstairs, Molly tucked a freshly folded slip of notebook paper into the toe of Martin's stocking. Caught by Ruth in the doorway, Molly whispered that it was a Christmas wish before darting up the steps."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "UNCLE MARTIN'S ENVELOPE",
+        "text": "'Every December ought to have at least one impossible wish come true.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "FARMHOUSE HEARTH // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "RUTH",
+            "message": "I think Martin got his wish.",
+            "time": "20:10:05 EST",
+            "align_right": false
+          },
+          {
+            "sender": "BEN",
+            "message": "So did we.",
+            "time": "20:10:11 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "story_id": "Christmas_1x6",
+    "file_tag": "Christmas_1-6",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE SNOW<br/>SHOVELER",
+      "subtitle": "Predawn Sidewalks, Narrow Cart Tracks, and A Secret Kept for Thirty Years",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // SIX INCHES BEFORE SUNRISE",
+        "prose": "Six inches of heavy, wet snow on Birchwood Lane should have meant aching backs and early shovel alarms, yet residents woke to every sidewalk already cleared down to gray concrete before dawn. At the corner café, neighbors debated whether city plows, community-service teens, or Christmas magic were behind it.<br/><br/>After another storm left the walks immaculate by sunrise, the entire block became hooked. Neighbors checked curtains, set alarms, and watched from armchairs, yet whoever cleared the snow vanished before the first porch light turned on."
+      },
+      {
+        "title": "02 // TRACKS IN THE POWDER",
+        "prose": "Eleven-year-old Noah Carter was determined to solve the mystery, keeping twelve notebook pages of timestamps, wind directions, and suspects until he spotted narrow parallel wheel ruts from a garden cart curving toward the east end of town.<br/><br/>On December 23, Noah set his alarm for 4:30 a.m., bundled in heavy winter layers, and stepped into the cold dark street. After forty freezing minutes with numb toes, he heard the rhythmic scrape of metal biting concrete two blocks away."
+      },
+      {
+        "title": "03 // BENEATH THE STREETLAMP",
+        "prose": "Following the sound to a corner streetlamp, Noah found elderly neighbor Mr. Callahan shoveling cleanly beside a small green garden cart, broom, grain scoop, and plaid thermos. Startled at first, Mr. Callahan let out a quiet laugh as his secret identity was uncovered.<br/><br/>He explained that he and his late wife began shoveling for neighbors thirty years ago after an older neighbor broke a hip on black ice. When Noah asked if he kept doing it for her, Mr. Callahan said at first he did, but now he did it for everyone."
+      },
+      {
+        "title": "04 // THE RIBBON OF CONCRETE",
+        "prose": "On Christmas Eve morning, Birchwood Lane residents stepped out to find every driveway, step, and sidewalk already bare—crisscrossed by dozens of mismatched boot prints and shovel paths. By noon, Mr. Callahan's porch held hot coffee, anise cookies, crayon drawings, and a signed thank-you card.<br/><br/>Christmas morning dawned bright over unbroken snowdrifts, while a single clean ribbon of concrete—cleared by a dozen hands before dawn—linked every house along Birchwood Lane."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "BIRCHWOOD THANK-YOU CARD",
+        "text": "'Thank you for showing us what Christmas looks like before dawn.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "BIRCHWOOD CORNER // 05:14 EST",
+        "messages": [
+          {
+            "sender": "NOAH",
+            "message": "So you keep doing it for her?",
+            "time": "05:14:02 EST",
+            "align_right": false
+          },
+          {
+            "sender": "MR. CALLAHAN",
+            "message": "At first I did. Now I do it for everyone.",
+            "time": "05:14:15 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "story_id": "Christmas_1x7",
+    "file_tag": "Christmas_1-7",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "TWELVE BLOCKS<br/>OF LIGHTS",
+      "subtitle": "A Budget Cut at Town Hall, A Cafeteria Poster, and A Crooked Main Street Glow",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE DARKENED DOWNTOWN",
+        "prose": "In Briar Falls, December was measured by twelve consecutive blocks of Main Street glowing with warm white bulbs, garlands, and storefront displays. At a somber town hall meeting, Mayor Evelyn Harper announced that burst water mains and emergency bridge repairs had wiped out the budget for garlands and downtown tree crews.<br/><br/>Seventeen-year-old Lily Dawson saw how quiet her grandfather Arthur—a longtime lighting committee member—grew as they walked home under unlit lamps. In his garage the next day, Arthur admitted he would miss fifty people standing out in the sleet together to build something bright."
+      },
+      {
+        "title": "02 // THE LIGHTING COMMITTEE",
+        "prose": "Arthur's words stayed with Lily until she walked into the high school cafeteria three days later with a crimson-marker poster reading SAVE THE TWELVE BLOCKS OF LIGHTS. Though a few seniors laughed at the scale of the task, a shop teacher offered Saturday help, a hardware store pledged LEDs at cost, and a retired electrician volunteered to inspect transformers.<br/><br/>Soon families adopted lampposts, bakers promised cinnamon rolls, and retirees sorted cords in the firehouse bay while Arthur watched from a folding chair. Lily teased that he had planned it all, and Arthur smiled that he had merely observed human nature."
+      },
+      {
+        "title": "03 // NOTHING MATCHED, EVERYTHING BELONGED",
+        "prose": "The Saturday before Christmas turned Main Street into a lively work site of ladders, evergreen boughs, and friendly debates over garland levels. When timers shorted out, icicle strands proved dead, and tin-foil stars spun sideways, volunteers improvised instead of giving up.<br/><br/>By sunset, all twelve blocks shone again with mismatched charm—bulbs from different decades mixed with paper-plate ornaments, donated wreaths, and glowing plastic snowmen from across Briar Falls."
+      },
+      {
+        "title": "04 // THE CEREMONIAL SWITCH",
+        "prose": "On Christmas Eve, snow drifted down onto Main Street as thousands gathered along the glowing brick sidewalks. Mayor Harper praised the town for proving Christmas wasn't owned by City Hall and invited Arthur to throw the heavy brass ceremonial switch.<br/><br/>After the countdown lit all twelve blocks in gold, ruby, and emerald, Lily shouted that the lights were the important part. Arthur shook his head and told her to look around—it had always been the people."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "ARTHUR'S MAIN STREET REALIZATION",
+        "text": "'No, Lil. Look around. It was always the people.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "MAIN STREET // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "LILY",
+            "message": "See? The lights were the important part!",
+            "time": "19:02:30 EST",
+            "align_right": false
+          },
+          {
+            "sender": "ARTHUR",
+            "message": "No, Lil. Look around. It was always the people.",
+            "time": "19:02:38 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "story_id": "Christmas_1x8",
+    "file_tag": "Christmas_1-8",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE CHRISTMAS<br/>QUILT",
+      "subtitle": "Fifty Winters of Stitches, One Blank Muslin Square, and The Man Behind the Lens",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE UNFINISHED CORNER",
+        "prose": "Three days before Christmas, Emma Lawson climbed into her grandmother's attic looking for wrapping paper and came down carrying a heavy patchwork quilt of cranberries, forest greens, gold, and calico. Each square bore a tiny embroidered emblem—except for one plain, unbleached muslin square near the bottom right corner.<br/><br/>In the parlor, Grandma Clara recognized the Christmas Quilt immediately and spread it across the sofa in the afternoon light. Its wool and cotton carried the comforting scent of cedarwood, cinnamon, and old linen as snow drifted outside."
+      },
+      {
+        "title": "02 // PATCH BY PATCH",
+        "prose": "Clara traced fifty years of winters square by square: a gold bell from 1962 when Grandpa climbed the icy belfry to ring a snapped bell rope, a snowflake from the '71 blizzard, a spruce for a neighbor's restocked tree, a silver star, a red mitten, and a tallow candle from a four-day ice storm.<br/><br/>When Emma asked about the blank muslin square, Clara explained she hadn't known what belonged there since Grandpa Henry passed away three years earlier. She added that Henry always said imperfect stitches and stories kept loved ones in the room."
+      },
+      {
+        "title": "03 // BEHIND THE LENS",
+        "prose": "Sorting through old shoeboxes of snapshots that evening, Emma realized Grandpa Henry was missing from most holiday photos because he was the one behind the camera. Clara chuckled fondly at a rare candid shot of him with his worn 35mm Pentax slung around his neck.<br/><br/>The next morning, Emma bought charcoal, silver, and ice-blue embroidery floss and sketched a vintage camera framed by snowflakes on white cotton. Guided by Clara's stitching that afternoon, they finished the square and joined it into the quilt's corner before sunset."
+      },
+      {
+        "title": "04 // THE NEXT BLANKET",
+        "prose": "On Christmas Eve, Clara shared the quilt with the gathered family and told the story of how Emma had stitched Grandpa Henry back into the pattern. After the last guests left, Emma helped fold the quilt over the parlor armchair.<br/><br/>Asking what happens now that every square is full, Emma heard Clara smile and reply that they start another quilt—leaving generations of memories folded beside the dying embers."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "CLARA'S QUILT PHILOSOPHY",
+        "text": "'He always told me the stitches didn't have to be neat, because the stories were how we keep people in the room with us.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "PARLOR ARMCHAIR // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "EMMA",
+            "message": "What happens now that every single square is full?",
+            "time": "22:40:12 EST",
+            "align_right": false
+          },
+          {
+            "sender": "CLARA",
+            "message": "We start another quilt.",
+            "time": "22:40:19 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "story_id": "Christmas_1x9",
+    "file_tag": "Christmas_1-9",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE<br/>BELL",
+      "subtitle": "Seventy Years of Silence, A Hidden Bronze Foundry Mark, and A Town Reunited",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // SEVENTY YEARS OF QUIET",
+        "prose": "For seventy years, the belfry of St. Andrew's Church in Millbrook had stood empty while townsfolk traded legends about what happened to its missing bronze bell. In the decades after its voice went silent, Millbrook had gradually drifted apart despite keeping its routines.<br/><br/>Three days before Christmas, a demolition crew tearing down rotted siding at an abandoned freight shed near the railway depot uncovered a massive bronze bell resting on oak beams. Green with dust, it waited quietly in the dim shed."
+      },
+      {
+        "title": "02 // THE COUNCIL FLOOR",
+        "prose": "Local historian Julian Pierce brushed soot from the crown and identified the 1894 foundry mark of St. Andrew's bell, sparking excitement that soon turned into a heated council debate over ownership, display, and insurance.<br/><br/>Ninety-year-old Agnes Brooks rose on her ash cane to quiet the room, recalling hearing the bell ring when she was seven and feeling it in her ribs from the creek bridge. She reminded everyone that the bell belonged to all of them and had been silent long enough."
+      },
+      {
+        "title": "03 // RAISING THE BRONZE",
+        "prose": "At dawn the next day, St. Andrew's churchyard came alive like a barn raising as engineers, contractors, retirees, and teenagers pitched in. A flatbed crane arrived without an invoice, while volunteers served hot drinks and hauled timber and fresh hemp rope.<br/><br/>Even two neighbors who hadn't spoken since a property-line dispute three summers earlier steadied the same scaffolding pole and passed wrenches back and forth. By late Christmas Eve afternoon, the oiled bronze bell hung once more in the reinforced belfry."
+      },
+      {
+        "title": "04 // THE VOICE OVER THE ROOFTOPS",
+        "prose": "At dusk on Christmas Eve, nearly all of Millbrook gathered on the church lawn as Julian noted the real story was finding each other. Mayor Grant placed the thick hemp rope into Agnes's gloved hands, and Agnes pulled to send a deep, resonant note across the valley.<br/><br/>Neighbors lingered in the falling snow long after the ringing slowed, sharing cider and greetings. Standing by the gate with her granddaughter at midnight, Agnes said the bell sounded the same—it was the townsfolk who had changed."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "AGNES BROOKS AT COUNCIL",
+        "text": "'It didn't belong to the church, and it didn't belong to the museum. It belonged to all of us. Seems to me it's spent enough years being silent.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "CHURCH GATE // MIDNIGHT",
+        "messages": [
+          {
+            "sender": "GRANDDAUGHTER",
+            "message": "Did it always sound that pretty?",
+            "time": "00:01:18 EST",
+            "align_right": false
+          },
+          {
+            "sender": "AGNES",
+            "message": "The bell sounds exactly the same, sweetheart. We're the ones who changed.",
+            "time": "00:01:27 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "story_id": "Christmas_1x10",
+    "file_tag": "Christmas_1-10",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "PACKAGE FOR<br/>SYCAMORE STREET",
+      "subtitle": "A Nonexistent Street Number, A Snowballing Neighborhood Gift, and Room 14",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE MISSING NUMBER",
+        "prose": "On December 22, a brown-paper parcel addressed to 'M. Gallagher, 14 Sycamore Street' arrived at 41 Sycamore Street, where Hannah Matthews assumed the courier had transposed the numbers. She walked it down to the Gallagher family at Number 17.<br/><br/>Mrs. Gallagher soon realized the box wasn't for her household and that Sycamore Street had no Number 14 since the fifties. Tucked under the tape, she found an index card wishing Merry Christmas and asking anyone who received it first to add something kind and help it continue along."
+      },
+      {
+        "title": "02 // THE TRAVELING PARCEL",
+        "prose": "Curiosity took over as Mrs. Gallagher added a hand-knitted bookmark and note before passing the parcel across the street and down to retired teacher George Ramsey, who tucked in a favorite paperback novel. By morning, it reached Maria's bakery, where a tin of warm spiced gingerbread cookies joined the twine.<br/><br/>Throughout the day, neighbors added a snow-covered barn watercolor, an oil-change voucher, winter mystery picks, and spring poppy seeds. Wrapped again in butcher paper and tape, the parcel grew into a lumpy, card-covered neighborhood project."
+      },
+      {
+        "title": "03 // LEO'S CLUE",
+        "prose": "By Christmas Eve morning, the oversized bundle sat on the Ramseys' porch swing while neighbors wondered about checking tax rolls after the holidays. Eleven-year-old Leo Vance traced the initial 'M' on the label while sipping cocoa.<br/><br/>Connecting the address history to Sycamore House Assisted Living—whose original lot had been absorbed into the park years ago—Leo remembered his grandmother playing bridge there with a resident named Miriam Gallagher. He set his cocoa down fast and ran for his mom."
+      },
+      {
+        "title": "04 // ROOM 14",
+        "prose": "An hour later, Leo and neighbors brought the lopsided parcel into eighty-seven-year-old Miriam Gallagher's sunlit room at Sycamore House. Beneath the neighborhood gifts and notes lay the original inner box from her granddaughter: a silver-framed photo of Miriam and her late husband beside a crooked Christmas tree.<br/><br/>Touched to tears, Miriam asked what to do with so much kindness afterward, and Leo grinned that she could pass it on. That evening, Miriam and her friends began dividing treats and writing hospital cards to send the warmth back out."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "TAPE-TUCKED INDEX CARD",
+        "text": "'To whoever receives this first: Merry Christmas. If I'm still impossible to find, perhaps add something kind and help it continue along.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "SYCAMORE HOUSE // ROOM 14",
+        "messages": [
+          {
+            "sender": "MIRIAM",
+            "message": "What on earth am I supposed to do with all this kindness?",
+            "time": "14:20:06 EST",
+            "align_right": false
+          },
+          {
+            "sender": "LEO",
+            "message": "Pass it on.",
+            "time": "14:20:12 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "story_id": "Christmas_1x11",
+    "file_tag": "Christmas_1-11",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE GIVING<br/>TREE",
+      "subtitle": "A Storm-Split Spruce, Ninety-One Years of Memories, and A Living Scrapbook",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE CRACK IN THE TRUNK",
+        "prose": "For nearly a century, Pine Hollow's towering town-square spruce had been known as the Giving Tree because it held generations of holiday portraits, proposals, and Christmas Eve carols. Two weeks before Christmas, a fierce gale sheared three lower limbs and split six feet up the trunk.<br/><br/>Arborists warned the tree might not be safe before the next heavy snow, and by nightfall a packed community center heard Mayor Rebecca Hill say removal might be necessary. Twelve-year-old Jack Morgan saw his ninety-one-year-old grandmother Beatrice look smaller than he had ever seen her."
+      },
+      {
+        "title": "02 // NINETY-ONE WINTERS",
+        "prose": "That night, Jack sat beside Beatrice by the living-room window looking out toward the dark silhouette of the spruce and asked why she was so attached to a tree. Her voice warmed as she recalled her grandfather dropping the engagement ring into a snowbank there on Christmas Eve in 1953.<br/><br/>She shared memories of parades from her father's shoulders and holding Jack's father in a wool bunting during his first Christmas. Listening for an hour, Jack began to see the spruce as a living scrapbook for the whole town."
+      },
+      {
+        "title": "03 // THE LIVING SCRAPBOOK",
+        "prose": "The next morning, Jack put up neon-green flyers asking residents to send photos with the Giving Tree, sparking families to dig through albums and submit hundreds of snapshots for a special newspaper insert. Re-examining the spruce, arborists found steel cabling and bracing could save it—at a steep cost.<br/><br/>At an emergency council vote lasting under twenty minutes, contractors pledged crane time, shopkeepers emptied tip jars, kids raided piggy banks, and retirees wrote checks until the fund cleared its goal."
+      },
+      {
+        "title": "04 // SCARRED AND STANDING",
+        "prose": "On Christmas Eve, fresh snow covered the square around the newly cabled Giving Tree, encircled by a wooden ring displaying hundreds of weatherproofed community photos. Neighbors lingered over cider and stories before the lights flared gold against the falling snow.<br/><br/>Beside Beatrice in the crowd, Jack said softly that it wasn't really about the tree. Beatrice squeezed his gloved hand and agreed it was about the people—the tree had simply helped them remember."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "BEATRICE'S CHRISTMAS EVE REFLECTION",
+        "text": "'No, Jack. It's about the people. The tree just helped us remember.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "PINE HOLLOW SQUARE // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "JACK",
+            "message": "You were right. It isn't really about the tree.",
+            "time": "19:45:09 EST",
+            "align_right": false
+          },
+          {
+            "sender": "BEATRICE",
+            "message": "No, Jack. It's about the people. The tree just helped us remember.",
+            "time": "19:45:18 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "story_id": "Christmas_1x12",
+    "file_tag": "Christmas_1-12",
+    "cover": {
+      "badge": "CHRISTMAS // VOL. 01",
+      "title": "THE GREATEST<br/>GIFT",
+      "subtitle": "Twenty Winters of Quiet Help, A Surprise Community Supper, and A Seat at the Table",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // BEFORE SUNRISE",
+        "prose": "Everyone in Fairview knew Grace Mitchell, though few realized how much quiet help she provided behind the scenes—from stocked pantries after hospital stays to extra baked goods and shelter blankets. She never sought thanks or stayed for applause.<br/><br/>Her Christmas Eve started before dawn with ginger snaps at the firehouse, banquet tables in the gym, board games for a laid-off worker's family, and blankets at the shelter. Having been comforted by neighbors during a bleak first December twenty years earlier after losing her parents, Grace spent every winter paying back that kindness."
+      },
+      {
+        "title": "02 // THE PACKED PARKING LOT",
+        "prose": "At four in the afternoon, wet snow dusted Fairview as Grace headed to the community center with a green-bean casserole before planning a quiet night at home. She frowned at the nearly full parking lot an hour before the annual Christmas Eve supper was set to begin.<br/><br/>Pushing open the double gym doors in oven mitts, Grace was met with a chorus of 'Surprise!' The room glowed with pine garlands and fairy lights while long tables held familiar faces from across Fairview beaming right at her."
+      },
+      {
+        "title": "03 // THE HEART OF FAIRVIEW",
+        "prose": "Mayor Allison Reed told Grace that after twenty years of taking care of everyone else at Christmas, it was finally her turn. Seven-year-old Sofia Rodriguez stepped up with a crayon drawing thanking Grace for rolling-pin lessons, followed by students, parents, and neighbors sharing stories of her quiet help.<br/><br/>Presented with a gold-embossed scrapbook titled THE HEART OF FAIRVIEW filled with photos and notes, Grace whispered that she only ever wanted people to feel loved—and Pastor James replied from the back that they did."
+      },
+      {
+        "title": "04 // SITTING AT THE TABLE",
+        "prose": "For the first time in twenty years, Grace didn't carry trays, refill coffee, or check a clipboard during the supper. Instead, she sat between Sofia and Pastor James, eating warm rolls and swapping stories with neighbors.<br/><br/>Stepping onto the snowy front steps later with the scrapbook tucked under her arm, Grace told Mayor Reed she hadn't suspected a thing and turned her face up into the snow, finally receiving the warmth she had given for twenty winters."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "FAIRVIEW GYMNASIUM SCRAPBOOK",
+        "text": "'I only ever wanted people to feel loved.' — 'They did.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "COMMUNITY CENTER STEPS // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "GRACE",
+            "message": "I only ever wanted people to feel loved.",
+            "time": "18:25:41 EST",
+            "align_right": false
+          },
+          {
+            "sender": "PASTOR JAMES",
+            "message": "They did.",
+            "time": "18:25:46 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "story_id": "Romance_1x1",
+    "file_tag": "Romance_1-1",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "SNOWED IN<br/>TOGETHER",
+      "subtitle": "A Highway Detour, A Shared Inn Room, and A Folded Note After Dawn",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE STORM & THE HOLLY PINE INN",
+        "prose": "Emma Harper hated being late, and a worsening snowstorm quickly turned her two-hour drive to family dinner into a countryside detour after a flashing sign closed the highway. Through swirling snow and darkness, she spotted the warm golden glow of The Holly Pine Inn.<br/><br/>Inside, the stone hearth crackled and pine garlands scented the air, yet the innkeeper had only one two-bed room left—already claimed by fellow stranded traveler Ryan. With roads closed for the night and no cell service upstairs, Emma and Ryan settled into an awkward quiet."
+      },
+      {
+        "title": "02 // LANTERN LIGHT & UNPLUGGED HOURS",
+        "prose": "An hour later the power went out, leaving the inn lit by lanterns as stranded guests gathered around the fireplace with board games and hot chocolate. Seated beside Ryan, Emma moved past small talk into movies, travel, and holiday songs.<br/><br/>As Ryan teased her about color-coding calendars and organizing everything, the tension melted into easy laughter. Hours passed without either of them rushing to leave."
+      },
+      {
+        "title": "03 // DYING EMBERS & SHARED GRIEF",
+        "prose": "Later by the fire, Emma shared that she had ended a relationship before the previous Christmas, appreciating that Ryan listened without trying to fix it. Ryan softly revealed that his sister—whose favorite holiday was Christmas—had died five years ago, leaving him long reluctant to dwell on the season.<br/><br/>Sitting near the dying embers as snow blew against the glass, a quiet warmth shifted between them. When Ryan said he had almost stayed home and Emma admitted she had almost turned around three times, a brief, lingering glance left her unexpectedly hopeful."
+      },
+      {
+        "title": "04 // SPARKLING POWDER & THE FOLDED NOTE",
+        "prose": "Morning dawned bright and clear over fresh snow as guests packed up to leave, bringing back the sting of a brief night ending. Before heading to his car, Ryan slipped Emma a folded note and told her to open it after he left.<br/><br/>Parked at a scenic overlook an hour later, Emma read that next Christmas didn't have to be spent alone, followed by his number. She texted Merry Christmas right away, got a reply in under a minute that he had hoped she'd text, and felt genuinely excited for next Christmas."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "RYAN'S FOLDED NOTE",
+        "text": "'Next Christmas doesn't have to be spent alone.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "SCENIC OVERLOOK // TEXT THREAD",
+        "messages": [
+          {
+            "sender": "EMMA",
+            "message": "Merry Christmas.",
+            "time": "09:18:04 EST",
+            "align_right": false
+          },
+          {
+            "sender": "RYAN",
+            "message": "I was hoping you'd text.",
+            "time": "09:18:42 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "story_id": "Romance_1x2",
+    "file_tag": "Romance_1-2",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "MISTLETOE<br/>MISTAKE",
+      "subtitle": "A Wobbling Ladder, A Fake-Dating Plan, and Real Feelings Under Mistletoe",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE WOBBLING LADDER & THE MISTLETOE TRAP",
+        "prose": "Holly Dawson and Noah Bennett had argued over Christmas Market schedules, themes, and decorations for three years, yet always ended up volunteering together every December. When Holly climbed down from a wobbling ladder at Pine Ridge's market, onlookers laughed and pointed to a huge sprig of mistletoe hanging right above them.<br/><br/>Market committee president Mrs. Parker smiled knowingly, and rumors spread across town by noon. Even when Holly and Noah insisted they weren't dating—and even received free bakery cookies meant 'for you and Noah'—nobody believed them."
+      },
+      {
+        "title": "02 // THE FAKE-DATING AGREEMENT",
+        "prose": "Over coffee with snow falling outside, Noah suggested they pretend to date until Christmas Eve so everyone would get the idea out of their system. Despite calling it a terrible plan, Holly agreed for lack of a better option.<br/><br/>Appearing together at market events and sharing cocoa, their act quickly convinced the town. More unexpectedly, they began having real fun together outside any plan."
+      },
+      {
+        "title": "03 // STRINGING LIGHTS IN THE FALLING SNOW",
+        "prose": "One evening after other volunteers went home, Holly and Noah were left stringing lights along Market Street as soft snow settled around them. Lights glinted off fresh powder as Noah shared a thought and Holly answered with a genuine smile.<br/><br/>The silence between them felt warm rather than awkward. Realizing something deeper was shifting terrified them both."
+      },
+      {
+        "title": "04 // REAL KISSES BENEATH MISTLETOE",
+        "prose": "By Christmas Eve evening, their fake relationship had served its purpose, yet neither felt glad to end it. As volunteers celebrated at closing, Mrs. Parker pointed to the same oversized mistletoe above the doorway and the crowd cheered them into standing beneath it.<br/><br/>Admitting they were terrible at pretending, Holly and Noah shared a warm kiss amid applause. Walking home under the stars, Holly joked she'd never let Noah live it down if he had hung the mistletoe, and Noah grinned about spending years finding out."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "MARKET STREET CLOSING NIGHT",
+        "text": "'We're terrible at pretending.' — 'We really are.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "MARKET DOORWAY // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "NOAH",
+            "message": "We're terrible at pretending.",
+            "time": "21:05:10 EST",
+            "align_right": false
+          },
+          {
+            "sender": "HOLLY",
+            "message": "We really are.",
+            "time": "21:05:16 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "story_id": "Romance_1x3",
+    "file_tag": "Romance_1-3",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "THE WRONG<br/>SECRET SANTA",
+      "subtitle": "Swapped Exchange Gifts, Anonymous Notes, and A Christmas Eve Reveal",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // MISPLACED PACKAGES & CROSSED PATHS",
+        "prose": "Three days before Christmas, bookshop owner Mia Lawson opened a Secret Santa package to find 'A Christmas Carol' tagged for travel journalist Oliver Grant, while Oliver received a leather journal tagged for Mia. Arriving five minutes apart at the market booth the next day, they missed each other in person.<br/><br/>Eager to play matchmaker, Mrs. Parker suggested they slip a holiday note inside before returning the swapped gifts. Neither Mia nor Oliver saw any harm in a friendly message."
+      },
+      {
+        "title": "02 // HANDWRITTEN LETTERS BETWEEN STRANGERS",
+        "prose": "Mia laughed at Oliver's note from 'The Man Who Accidentally Stole Your Present' and wrote back as 'The Woman Missing a Book.' Over the next three days, their notes grew from playful exchanges into easy, honest conversations about books and Christmas.<br/><br/>Neither realized they had already briefly met twice—once when Oliver held a coffee-shop door for Mia, and once when he browsed travel memoirs while she shelved books nearby."
+      },
+      {
+        "title": "03 // COINCIDENTAL ENCOUNTERS & UNSPOKEN LONGINGS",
+        "prose": "On Christmas Eve, participants gathered at Oak Creek Community Hall with snow falling outside as Mia brought the journal and Oliver brought the book. Mrs. Parker greeted them both with suspiciously high spirits.<br/><br/>At seven o'clock, Mrs. Parker took the stage to announce she was resolving 'The Wrong Secret Santa Mystery,' leaving both Mia and Oliver frozen in dread."
+      },
+      {
+        "title": "04 // THE UNMASKING & THE PERFECT GIFTS",
+        "prose": "When Mrs. Parker called on the bookstore owner and the traveling journalist to stand, Mia and Oliver looked across the room, recognized each other from their past encounters, and connected the dots to their letters. Their easy rapport carried smoothly into face-to-face conversation.<br/><br/>Walking through the snowy town square afterward, Oliver gave Mia a first edition of a childhood novel she loved, and she gave him a leather bookmark reading 'Every great journey begins with a story'—both feeling they had received the right gifts after all."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "BOOKMARK INSCRIPTION",
+        "text": "'Every great journey begins with a story.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "SNOWY TOWN SQUARE // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "OLIVER",
+            "message": "We spent three days trying to return each other's gifts.",
+            "time": "22:12:03 EST",
+            "align_right": false
+          },
+          {
+            "sender": "MIA",
+            "message": "And?",
+            "time": "22:12:08 EST",
+            "align_right": true
+          },
+          {
+            "sender": "OLIVER",
+            "message": "I think we ended up with the right ones.",
+            "time": "22:12:15 EST",
+            "align_right": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "story_id": "Romance_1x4",
+    "file_tag": "Romance_1-4",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "CHRISTMAS MARKET<br/>HEARTS",
+      "subtitle": "Color-Coded Schedules, Creative Delays, and An Opening-Day Power Crisis",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // COLOR-CODED SCHEDULES VS. CREATIVE DELAYS",
+        "prose": "Ava Reynolds coordinated Maplewood's sprawling Christmas Market with color-coded, timed plans, which put her constantly at odds with Ethan Cole, whose handcrafted wooden displays were always 'creatively delayed.' Every year they sparred over unfinished setups and schedules.<br/><br/>As storm threats, vendor cancellations, a missing choir conductor, and a briefly escaped reindeer hit over three chaotic days, Ava and Ethan worked side by side and found themselves laughing through the bickering."
+      },
+      {
+        "title": "02 // HOT CHOCOLATE BENEATH WHITE LIGHTS",
+        "prose": "On the evening before opening day, snow covered the quiet market square while Ava stayed behind checking details. Ethan arrived with two cups of hot chocolate and shared how coming to the market on Christmas Eve as a child felt like magic.<br/><br/>Standing beneath thousands of white lights, Ava grew suddenly aware of how close they were, burned her tongue sipping her cocoa, and laughed with Ethan in the quiet square."
+      },
+      {
+        "title": "03 // OPENING-DAY POWER CRISIS & SHARED TRUST",
+        "prose": "Opening day brought a major electrical failure that knocked out power to half the market just as visitors arrived. Amid rising panic, Ethan stepped forward with calm certainty and offered to handle the west-side lights while Ava ran everything else.<br/><br/>For two frantic hours they problem-solved side by side until the lights came back on, music resumed, and cheers echoed across the saved market."
+      },
+      {
+        "title": "04 // THE BENCH UNDER THE TREE & A NEW BEGINNING",
+        "prose": "After crowds cleared that evening, Ava sat beside Ethan on a bench beneath a massive Christmas tree in comfortable quiet. Ava admitted she had thought him impossible, while Ethan admitted he had once thought she cared more about schedules than people.<br/><br/>Realizing they had built something meaningful together, Ava asked Ethan to dinner after the market closed the next night, and his quick grin sealed a new beginning."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "PINE BENCH UNDER THE TREE",
+        "text": "'I thought you cared more about schedules than people.' — 'That's not true.' — 'I know. Now I know.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "MAPLEWOOD SQUARE // OPENING NIGHT",
+        "messages": [
+          {
+            "sender": "AVA",
+            "message": "Would you like to get dinner after the market closes tomorrow?",
+            "time": "21:30:19 EST",
+            "align_right": false
+          },
+          {
+            "sender": "ETHAN",
+            "message": "I was wondering how long it would take you.",
+            "time": "21:30:25 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "story_id": "Romance_1x5",
+    "file_tag": "Romance_1-5",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "LETTER NUMBER<br/>TWELVE",
+      "subtitle": "Eleven Anonymous Letters, A Christmas Eve Clue, and Twelve Years of Kindness",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // ELEVEN YEARS OF ANONYMOUS WORDS",
+        "prose": "Starting when she was twenty-four, Hannah Brooks received a thoughtful, unsigned letter every December offering gentle wisdom on grief, courage, and ordinary moments. Each year it seemed to arrive right when she needed it.<br/><br/>By the eleventh Christmas, rereading the letters on Christmas Eve had become a cherished tradition, though none of Hannah's guesses ever quite matched the insight behind them."
+      },
+      {
+        "title": "02 // THE CLUE IN THE TWELFTH ENVELOPE",
+        "prose": "The twelfth letter looked familiar on the outside until Hannah read a final line inviting her to the Pleasantville Christmas Tree at seven o'clock on Christmas Eve if she wanted to know who wrote them.<br/><br/>Excitement mixed with sudden nerves as she wondered whether meeting the writer would match or unsettle the mystery she had lived with for over a decade."
+      },
+      {
+        "title": "03 // THE MEETING UNDER THE TREE & AN OLD MEMORY",
+        "prose": "Just past seven under falling snow, Hannah spotted familiar community face David Turner nervously holding an envelope by the tree. He explained he had started the letters twelve years earlier after his grandmother remembered Hannah stopping to help her during a winter storm.<br/><br/>Before passing away the next year, his grandmother told David people don't notice kindness enough—so one Christmas letter turned into two, and then twelve years of writing."
+      },
+      {
+        "title": "04 // FROM LETTERS TO LOVE",
+        "prose": "Opening the short twelfth letter, Hannah read that David had admired her kindness for twelve years and hoped next Christmas could begin with a conversation rather than a letter, signed 'Love, David.'<br/><br/>Smiling at his nervous charm, Hannah agreed to get coffee with him the next day and walked with him through the snowy square toward a new chapter."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "LETTER NUMBER TWELVE",
+        "text": "'If you'd like, perhaps next Christmas can begin with a conversation instead of a letter. Love, David'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "PLEASANTVILLE TREE // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "DAVID",
+            "message": "Would you like to get coffee? It's Christmas Eve.",
+            "time": "19:08:40 EST",
+            "align_right": false
+          },
+          {
+            "sender": "HANNAH",
+            "message": "Tomorrow? Twelve years seems like enough waiting.",
+            "time": "19:08:52 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "story_id": "Romance_1x6",
+    "file_tag": "Romance_1-6",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "THE HOLIDAY<br/>PHOTOGRAPHER",
+      "subtitle": "A Found Vintage Camera, Undeveloped Holiday Film, and Gallery Coffee",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE FORGOTTEN CAMERA IN STORAGE",
+        "prose": "For twelve years, Daniel Hart spent every Christmas photographing other people's holiday milestones until three days before Christmas he found a dusty 'Found Property' box in his studio storage.<br/><br/>Inside lay a heavy, well-loved vintage camera holding an undeveloped roll of film—instantly awakening his photographer's curiosity."
+      },
+      {
+        "title": "02 // DEVELOPING LOST MEMORIES",
+        "prose": "Two days after taking the roll to a specialty lab, Daniel saw fresh prints of a snowy Christmas market, children decorating cookies, and an older couple dancing under holiday lights.<br/><br/>The final frame was a smiling self-portrait of Cedar Falls Art Gallery owner Olivia Reed—someone he knew professionally and suddenly wanted to know much better."
+      },
+      {
+        "title": "03 // RETURNING THE PRINTS OVER CAFÉ COFFEE",
+        "prose": "Bringing the camera and photographs to Olivia at her gallery drew an immediate gasp and fond tears as she recognized memories of her late grandparents and a past holiday market.<br/><br/>Laughing over her winter self-portrait, Olivia invited Daniel for coffee, sparking a nearly two-hour talk about books, markets, old buildings, and bad holiday movies, followed by outings together."
+      },
+      {
+        "title": "04 // BEYOND OLD PHOTOGRAPHS",
+        "prose": "On Christmas Eve beside the town fountain with hot chocolate, Daniel looked at one of Olivia's old market photos as snow fell gently around them. Olivia admitted she had almost tossed the old camera aside when life got busy.<br/><br/>When Olivia noted the camera had helped preserve old memories, Daniel smiled that it might also help create new ones, and her blush answered him beneath the glowing lights."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "CEDAR FALLS FOUNTAIN",
+        "text": "'Sometimes the best picture isn't the one already taken. Sometimes it's the one waiting just ahead.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "TOWN FOUNTAIN // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "OLIVIA",
+            "message": "I thought that camera helped preserve old memories.",
+            "time": "20:14:09 EST",
+            "align_right": false
+          },
+          {
+            "sender": "DANIEL",
+            "message": "Maybe it also helped create a few new ones.",
+            "time": "20:14:18 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "story_id": "Romance_1x7",
+    "file_tag": "Romance_1-7",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "ONE DANCE<br/>AT MIDNIGHT",
+      "subtitle": "Hiding by the Refreshment Table, A Matchmaking Aunt, and A Christmas Waltz",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // HIDING NEAR THE REFRESHMENT TABLE",
+        "prose": "Standing near the refreshment table at the Oak Hollow Christmas Charity Gala to dodge awkward single questions, Claire Bennett met Liam holding two glasses of sparkling cider.<br/><br/>They quickly bonded over hiding from the crowd and avoiding the dance floor, trading stories about travel mishaps and fruitcake as twenty minutes slipped past."
+      },
+      {
+        "title": "02 // MATCHMAKING AUNTS & FORCED STEPS",
+        "prose": "When Liam's Aunt Margaret spotted them and pointed briskly toward the dance floor with matchmaking confidence, Claire laughed at his look of dismay.<br/><br/>As the orchestra began a gentle Christmas waltz, Claire held out her hand and convinced a reluctant Liam to take 'one dance' for charity."
+      },
+      {
+        "title": "03 // THE GENTLE CHRISTMAS WALTZ",
+        "prose": "Looking as nervous as if facing a bear attack at first, Liam laughed at Claire's teasing and soon relaxed into the waltz.<br/><br/>One song stretched into several more dances and easy talks, making the ballroom feel warmer and leaving Claire genuinely enjoying the evening by eleven-thirty."
+      },
+      {
+        "title": "04 // MIDNIGHT STRIKES & THE FIRST INVITATION",
+        "prose": "At five minutes to midnight, the orchestra played 'Have Yourself a Merry Little Christmas' while Liam asked for one more dance, leading right into the midnight countdown and applause for Christmas Day.<br/><br/>Rewarding himself for surviving dancing, Liam softly asked Claire to dinner the next evening, and she said yes before they stepped out into the falling snow together."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "BALLROOM MIDNIGHT TOAST",
+        "text": "'You know, I survived dancing.' — 'You did.' — 'I feel this achievement should be rewarded.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "OAK HOLLOW GALA // MIDNIGHT",
+        "messages": [
+          {
+            "sender": "LIAM",
+            "message": "Dinner tomorrow?",
+            "time": "00:02:11 EST",
+            "align_right": false
+          },
+          {
+            "sender": "CLAIRE",
+            "message": "Yes.",
+            "time": "00:02:16 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "story_id": "Romance_1x8",
+    "file_tag": "Romance_1-8",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "THE BAKERY<br/>ACROSS TOWN",
+      "subtitle": "High School Sweethearts, Rival Bakeries, and Intercepted Calls",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // HIGH SCHOOL SWEETHEARTS & RIVAL BAKERIES",
+        "prose": "Ten years after high school and heartbreak, Lily Parker stopped dead in Silver Creek to find former sweetheart Ben Hartwell hanging a grand-opening sign for his bakery directly across from Parker's Pastries.<br/><br/>Townspeople quickly placed bets on a rivalry, leading event organizers to enter both bakeries into the annual Christmas Bake-Off for bragging rights."
+      },
+      {
+        "title": "02 // THE GREAT CHRISTMAS BAKE-OFF",
+        "prose": "In the bake-off, Lily relied on meticulous checklists and precision while Ben baked with flour-dusted flair, music, and spur-of-the-moment inspiration.<br/><br/>Despite teasing each other over named sourdough starters and whisks, their conversations stretched longer and the ten-year gap felt surprisingly thin."
+      },
+      {
+        "title": "03 // SNOW ON MARKET STREET & INTERCEPTED CALLS",
+        "prose": "Closing up in falling snow one evening, Lily confessed she had been hurt when Ben left without calling—only for Ben to insist he had called three times.<br/><br/>They realized Lily's overprotective mother had quietly intercepted every call and message for ten years out of fear of long-distance heartbreak, untangling the silence between them."
+      },
+      {
+        "title": "04 // A HOLIDAY TIE & A SHARED FUTURE",
+        "prose": "On Christmas Eve, the bake-off judges declared a tie to the delight of the crowd, while the real win was the walls coming down between Lily and Ben.<br/><br/>Walking past the glowing Christmas tree in the snow, Ben said he had come back thinking of opening a bakery but realized he came back for something more—giving their story a fresh start."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "MARKET STREET REVELATION",
+        "text": "'I was really angry when you left.' — 'I know.' — 'You never called.' — 'I did.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "SILVER CREEK SQUARE // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "BEN",
+            "message": "I thought I came back to open a bakery.",
+            "time": "22:05:30 EST",
+            "align_right": false
+          },
+          {
+            "sender": "LILY",
+            "message": "And?",
+            "time": "22:05:34 EST",
+            "align_right": true
+          },
+          {
+            "sender": "BEN",
+            "message": "I think I came back for something else.",
+            "time": "22:05:41 EST",
+            "align_right": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "story_id": "Romance_1x9",
+    "file_tag": "Romance_1-9",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "THE LAST<br/>CHRISTMAS TRAIN",
+      "subtitle": "A Missed Train, A Snowy Shuttle Van, and The Final Ride Home",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // MISSED TRAINS & THE SHUTTLE VAN CHALLENGE",
+        "prose": "Missing the train by twenty-three seconds on Christmas Eve, Olivia Carter met fellow stranded traveler Luke, who had missed it by twelve seconds.<br/><br/>Learning the snow-delayed train was holding at Willow Junction forty miles away, they worked out a way to ride the shuttle van there together."
+      },
+      {
+        "title": "02 // A SNOWY DRIVE TO WILLOW JUNCTION",
+        "prose": "As snow whipped past the van windows, architect Luke and design-studio owner Olivia passed the miles with easy banter over holiday standards, ornaments, and wrapping paper.<br/><br/>The storm raged outside while a natural familiarity grew inside the moving van."
+      },
+      {
+        "title": "03 // SHARED STORIES & THE PROMISE TO A NIECE",
+        "prose": "Luke shared that he had promised his six-year-old niece he would make it home this Christmas after work and travel kept him away the year before.<br/><br/>Olivia opened up about wanting to get home to her parents after a year of business and relationship setbacks, and Luke's quiet assurance that she would made her smile."
+      },
+      {
+        "title": "04 // BOARDING TOGETHER & THE JOURNEY HOME",
+        "prose": "Reaching Willow Junction in time to board the final train, they sat together as snow streaked the windows and Luke draped his scarf over a briefly sleeping Olivia.<br/><br/>Arriving in Riverview near midnight as Christmas began, they exchanged numbers on the snowy platform and glanced back with matching smiles toward a new beginning."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "RIVERVIEW PLATFORM",
+        "text": "'Some journeys end at their destination. Others begin there.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "RIVERVIEW STATION // MIDNIGHT",
+        "messages": [
+          {
+            "sender": "LUKE",
+            "message": "You know, most people exchange phone numbers before surviving a snowstorm together.",
+            "time": "23:59:14 EST",
+            "align_right": false
+          },
+          {
+            "sender": "OLIVIA",
+            "message": "Most people don't miss trains by twenty-three seconds.",
+            "time": "23:59:22 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "story_id": "Romance_1x10",
+    "file_tag": "Romance_1-10",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "GIFT-WRAPPED<br/>FATE",
+      "subtitle": "A Misplaced Toy Train Box, A Six-Year-Old Matchmaker, and A Handwritten Card",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE MISPLACED PACKAGE & THE ACCIDENTAL RESCUER",
+        "prose": "After volunteering for a quick toy-drive shift, Sophie Bennett discovered a giant red donation box accidentally left in her back seat—the missing package holding a handcrafted toy train Ethan Walker had spent three weeks building for the charity auction.<br/><br/>Carrying the misplaced box into the community center, Sophie ran right into Ethan searching for it."
+      },
+      {
+        "title": "02 // THE SIX-YEAR-OLD MATCHMAKER",
+        "prose": "Seeing the toy train unharmed, Ethan smiled warmly while six-year-old Chloe Martin sized them up with suspicious eyes and immediately appointed herself a one-kid matchmaking crew.<br/><br/>Chloe brought them hot cocoa, seated them together at lunch, and teamed them up to wrap donations—making it easy for Sophie and Ethan to enjoy each other's company."
+      },
+      {
+        "title": "03 // HEARTHSIDE VULNERABILITY & UNWRAPPED FEELINGS",
+        "prose": "By Christmas Eve, the toy drive overflowed with gifts for local families as Sophie helped Ethan load final donations in the quieter hall.<br/><br/>Chloe darted in to hand Ethan a card and bolted away, leaving Sophie and Ethan laughing over a note saying they made a great team and should go on a date."
+      },
+      {
+        "title": "04 // THE HANDWRITTEN CARD & A CHRISTMAS PROMISE",
+        "prose": "Tucking Chloe's card away, Ethan admitted he didn't usually take dating advice from first graders before nervously asking Sophie out to dinner.<br/><br/>Sophie said yes right away as an unseen Chloe cheered from a doorway, and they stepped out into the snowy streets feeling that the best gifts find us when needed most."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "CHLOE'S MATCHMAKING CARD",
+        "text": "'Dear Ethan and Sophie, Thank you for helping all the families. You make a great team. I think you should go on a date. Love, Chloe.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "COMMUNITY CENTER HALL // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "ETHAN",
+            "message": "Would you like to have dinner with me sometime?",
+            "time": "20:44:02 EST",
+            "align_right": false
+          },
+          {
+            "sender": "SOPHIE",
+            "message": "Yes.",
+            "time": "20:44:07 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "story_id": "Romance_1x11",
+    "file_tag": "Romance_1-11",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "THE WINTER<br/>PROPOSAL",
+      "subtitle": "An Eighty-Three-Proposal Planner, A Man With No Concept, and Mistletoe",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE PLANNER WITH NO CONCEPT",
+        "prose": "Having planned eighty-three proposals for others, Meadowbrook planner Rachel Monroe was caught off guard when Christopher Hayes arrived with no theme, location, or grand gesture—only wanting help figuring out what mattered for Emma.<br/><br/>As Christopher spoke warmly about Emma's laugh, love of Christmas lights, and quiet kindness, Rachel took on the meaningful challenge."
+      },
+      {
+        "title": "02 // SCOUTING ROMANTIC WINTER TRAILS",
+        "prose": "Scouting winter spots around town, Christopher asked Rachel personal questions about her own traditions and time off while she focused on helping others celebrate love.<br/><br/>Three days before Christmas, they chose a quiet park path bordered by holiday lights and a frozen pond."
+      },
+      {
+        "title": "03 // THE PERFECT CHRISTMAS EVE PROPOSAL",
+        "prose": "On Christmas Eve at the lit park, Christopher proposed to Emma to tears, a joyful 'yes,' and cheers from waiting friends and family.<br/><br/>Returning an hour later to gather final decorations, Rachel spotted Christopher waiting alone on a bench beneath a sprig of mistletoe he had hung for a different purpose."
+      },
+      {
+        "title": "04 // A PROPOSAL BUILT FOR TWO",
+        "prose": "Christopher explained that while one kind of proposal asks for forever, a second kind asks someone to stop spending every Christmas alone.<br/><br/>Speechless for a moment before smiling softly, Rachel found her own future waiting beneath the mistletoe and falling snow."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "MISTLETOE BENCH IN MEADOWBROOK",
+        "text": "'There are two kinds of proposals. The first kind asks someone to spend forever with you. And the second? The second asks someone to stop spending every Christmas alone.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "MEADOWBROOK PARK // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "CHRISTOPHER",
+            "message": "The second asks someone to stop spending every Christmas alone.",
+            "time": "20:19:33 EST",
+            "align_right": false
+          },
+          {
+            "sender": "RACHEL",
+            "message": "Christopher...",
+            "time": "20:19:41 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "story_id": "Romance_1x12",
+    "file_tag": "Romance_1-12",
+    "cover": {
+      "badge": "ROMANCE // VOL. 02",
+      "title": "TWELVE KISSES<br/>BEFORE CHRISTMAS",
+      "subtitle": "A Random Scavenger Hunt Pairing, Twelve Holiday Tasks, and A First Kiss",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE RANDOM SCAVENGER HUNT PAIRING",
+        "prose": "When the Pine Ridge Gazette launched a twelve-day holiday scavenger hunt on December thirteenth, competitive town acquaintances Maya Collins and Jack Turner were randomly paired as teammates.<br/><br/>Both initially groaned at being stuck together, despite years of friendly teasing across town events and fundraisers."
+      },
+      {
+        "title": "02 // TWELVE CLUES ACROSS PINE RIDGE",
+        "prose": "Working through tasks from tree photos and off-key carols to gingerbread houses and charity deliveries, their rivalry turned into genuine enjoyment.<br/><br/>By day seven they were planning their days around the hunt, sharing Christmas with Pine Ridge—and growing closer by the day—until the final clue pointed to Evergreen Hill on December twenty-fourth."
+      },
+      {
+        "title": "03 // EVERGREEN HILL & A SHARED CAMPFIRE",
+        "prose": "Atop Evergreen Hill overlooking the glowing town, Mrs. Parker handed them the final challenge: naming twelve famous Christmas movie kisses, sparking a shared laugh over what they had briefly assumed it meant.<br/><br/>Alone under the quiet Christmas Eve sky, Jack admitted his favorite part of the hunt was spending twelve days with Maya, and Maya smiled that she had hoped he'd say that."
+      },
+      {
+        "title": "04 // THE FINAL CLUE & FIRST CHRISTMAS KISS",
+        "prose": "Finishing the challenge easily for first place, Jack suggested that instead of only naming movie kisses, they create one of their own.<br/><br/>Stepping forward beneath snow and holiday stars high above Pine Ridge, Maya and Jack shared their first kiss as the start of something lasting."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "EVERGREEN HILL OVERLOOK",
+        "text": "'I know the challenge was about movie kisses.' — 'It was.' — 'But perhaps we should create our own.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "EVERGREEN HILL // DECEMBER 24",
+        "messages": [
+          {
+            "sender": "JACK",
+            "message": "My favorite part was getting to spend twelve days with you.",
+            "time": "21:48:05 EST",
+            "align_right": false
+          },
+          {
+            "sender": "MAYA",
+            "message": "I was hoping you'd say that.",
+            "time": "21:48:14 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "story_id": "Comedy_1x1",
+    "file_tag": "Comedy_1-1",
+    "cover": {
+      "badge": "COMEDY // VOL. 01",
+      "title": "THE CAT VERSUS<br/>THE TREE",
+      "subtitle": "A Twelve-Pound Orange Cat, A Collapsing Christmas Tree, and A Stolen Treasure Circle",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE ORANGE CRIMINAL IN THE BRANCHES",
+        "prose": "On December first at 7:14 p.m. in Pine Ridge, Tom Henderson and his wife Rachel put up a Christmas tree—only for their twelve-pound orange cat, Marmalade, to be perched halfway up the trunk within twenty minutes and steal an ornament into the dining room.<br/><br/>Entering their sixth year of holiday tree battles despite Tom's hopeful morning prediction that this year would be different, Rachel could only laugh at the leaning tree and its feline saboteur."
+      },
+      {
+        "title": "02 // ESCALATING TACTICAL WARFARE",
+        "prose": "By December third, Marmalade had claimed the lower branches, vanishing ornaments into shoes or under furniture, before hanging from the middle of the tree with all four paws on December fifth.<br/><br/>On December eighth at 7:03 p.m., a sudden quiet in the living room alerted Tom and Rachel that Marmalade was up to something while they baked and wrapped gifts."
+      },
+      {
+        "title": "03 // THE GREAT TIMBER COLLAPSE",
+        "prose": "Just as Rachel thought Marmalade might be asleep, he launched from a bookshelf onto the tree and brought the whole thing crashing down, emerging with a ribbon in tow as Tom and Rachel admitted defeat.<br/><br/>Adding supports and weighted bases for 'Operation Tree Defense' held for four days until Marmalade switched to quietly stealing roughly thirty percent of the decorations by Christmas Eve—leading Rachel to call Tom into the guest room on Christmas morning."
+      },
+      {
+        "title": "04 // CEASEFIRE & FISHING LINE VICTORY",
+        "prose": "Every missing ornament, candy cane, ribbon, bell, and star lay arranged in a circle around a small pet bed with Marmalade asleep in the center like a royal treasure.<br/><br/>Christmas dinner guests laughed and took photos of the unashamed holiday heist, agreeing that every Christmas needed a story—especially one starring an orange cat."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "PINE RIDGE GUEST ROOM HEIST",
+        "text": "'He stole the entire Christmas tree.' — 'Apparently he wanted his own.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "HENDERSON LIVING ROOM // DEC 8",
+        "messages": [
+          {
+            "sender": "TOM",
+            "message": "Did we just lose a fight with Christmas?",
+            "time": "19:04:12 EST",
+            "align_right": false
+          },
+          {
+            "sender": "RACHEL",
+            "message": "We absolutely did.",
+            "time": "19:04:19 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "story_id": "Comedy_1x2",
+    "file_tag": "Comedy_1-2",
+    "cover": {
+      "badge": "COMEDY // VOL. 02",
+      "title": "GRANDMA'S<br/>VIRAL CAROL",
+      "subtitle": "A Startled Choir Singer, An Unmuted Microphone, and A Townwide Catchphrase",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE RESPECTABLE HOLIDAY CONCERT",
+        "prose": "During the Stillwater Community Christmas Concert, seventy-eight-year-old retired teacher Betty Fletcher stood with the choir while her granddaughter Olivia watched from the third row, hoping Grandma wouldn't improvise.<br/><br/>Halfway through 'Silent Night,' a burst of microphone static startled Betty—whose reflex when startled was to talk immediately into a working microphone."
+      },
+      {
+        "title": "02 // UNSCRIPTED MUSICAL JAZZ",
+        "prose": "Betty blurted out 'Oh for heaven's sake' and 'We practiced this six times,' then shrugged into her mic that at least one thing worked as the audience roared with laughter.<br/><br/>Olivia had been recording on her phone and shared the clip with family that night, only for Betty to learn the next morning that twenty-eight thousand people had already seen it."
+      },
+      {
+        "title": "03 // MILLIONS OF ONLINE VIEWS",
+        "prose": "The clip kept spreading alongside news requests, grocery-store recognition, and T-shirts reading AT LEAST ONE THING WORKS—prompting Betty to complain while buying three shirts herself.<br/><br/>By Christmas Eve, signs appeared across Stillwater ahead of the tree-lighting ceremony, where Mayor Patterson called a reluctant Betty onto the stage."
+      },
+      {
+        "title": "04 // STILLWATER'S HOLIDAY ROCKSTAR",
+        "prose": "Stepping up to the mic, Betty remarked that mistakes can make people smile and joked she'd leave town if the tree didn't light before throwing the switch to cheers.<br/><br/>As thousands of lights glowed across the snowy square, Betty grinned and muttered that at least one thing worked, cementing her accidental place in Stillwater holiday lore."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "STILLWATER T-SHIRT SLOGAN",
+        "text": "'AT LEAST ONE THING WORKS'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "STILLWATER SQUARE // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "BETTY",
+            "message": "And if this thing doesn't light, I'm leaving town.",
+            "time": "18:55:02 EST",
+            "align_right": false
+          },
+          {
+            "sender": "MAYOR PATTERSON",
+            "message": "At least one thing works.",
+            "time": "18:55:18 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "story_id": "Comedy_1x3",
+    "file_tag": "Comedy_1-3",
+    "cover": {
+      "badge": "COMEDY // VOL. 03",
+      "title": "THE INFLATABLE<br/>REBELLION",
+      "subtitle": "Giant Yard Inflatables, A Tripped Power Grid, and One Block-Wide Display",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE FRONT-YARD SNOWMAN",
+        "prose": "Frank Patterson put a nine-foot inflatable snowman in his front yard on Maple Lane on December first, triggering an immediate competitive response from across the street when Gary Fletcher put up a twelve-foot Santa.<br/><br/>Escalation quickly snowballed into a fourteen-foot reindeer, a seventeen-foot penguin, an inflatable gingerbread house, and a polar bear on a sleigh."
+      },
+      {
+        "title": "02 // SUBURBAN ARMS RACE",
+        "prose": "Neighbors watched daily as giant inflatables multiplied, mystery items like an elf and a twenty-foot candy cane appeared, and extension-cord sales surged.<br/><br/>On December ninth at 8:13 p.m., lighting everything at once—including a dragon in a Santa hat—tripped the power grid and darkened half the street."
+      },
+      {
+        "title": "03 // THE GREAT MAIN STREET STAMPEDE",
+        "prose": "Neighbors stepped out onto porches as Frank and Gary stood beside their giant displays holding extension cords after the blackout.<br/><br/>At an emergency meeting where zoning rules and limits were debated, eight-year-old Lucy suggested combining everything into one giant display instead."
+      },
+      {
+        "title": "04 // THE INFLATABLE ROUND-UP",
+        "prose": "Over the next week, neighbors teamed up with supervised cords and layouts to unveil a block-spanning Christmas display by Christmas Eve, complete with the dragon and a penguin wearing antlers.<br/><br/>Standing together at the curb in falling snow, Frank and Gary smiled as visitors admired the cheerful chaos."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "MAPLE LANE CURB EXCHANGE",
+        "text": "'You know, my Santa was better.' — 'Your penguin made no sense.' — 'It wasn't supposed to.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "MAPLE LANE // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "GARY",
+            "message": "My Santa was better.",
+            "time": "19:40:06 EST",
+            "align_right": false
+          },
+          {
+            "sender": "FRANK",
+            "message": "Your penguin made no sense.",
+            "time": "19:40:12 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "story_id": "Comedy_1x4",
+    "file_tag": "Comedy_1-4",
+    "cover": {
+      "badge": "COMEDY // VOL. 04",
+      "title": "FRUITCAKE<br/>WARFARE",
+      "subtitle": "A Vanishing Holiday Dessert, A Townwide Investigation, and A Museum Plaque",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE RELUCTANT HOST",
+        "prose": "In New Hope, a single regifted fruitcake traded hands dozens of times every December in an unofficial town game—until it mysteriously vanished on December twenty-second.<br/><br/>With the Christmas Eve regifting championship two days away, townsfolk gathered in the coffee shop and formed an emergency committee."
+      },
+      {
+        "title": "02 // COVERT REGIFTING OPERATIONS",
+        "prose": "Retired officer Frank Miller treated the missing dessert like a major case while clues ran dry—until Christmas Eve morning when eight-year-old Lucy Luffs spotted a fruitcake-sized box under the church nativity display.<br/><br/>Excited shouts soon drew half the town to see the long-running holiday fixture back in sight."
+      },
+      {
+        "title": "03 // THE RAFFLE BASKET SCHEME",
+        "prose": "A second note taped beneath the box asked if anyone had ever wondered who baked the twenty-year-old fruitcake, leading Grandma Betty Witt to admit she had baked it for a charity bake sale.<br/><br/>Betty explained she had kept regifting it rather than waste it, while confirming nobody could actually eat it."
+      },
+      {
+        "title": "04 // THE BAKER'S TRIUMPH",
+        "prose": "That evening, Mayor Patterson proposed retiring the twenty-year fruitcake into a town museum display case with a plaque noting it had survived twenty years and been consumed by nobody.<br/><br/>Residents laughed over its museum send-off—until a new fruitcake with a 'Your move' note turned up on the mayor's porch three days later."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "NEW HOPE MUSEUM PLAQUE",
+        "text": "'THE GREAT FRUITCAKE // Baked by Betty Witt // Survived Twenty Years // Consumed By Nobody'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "FELLOWSHIP HALL // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "GRANDMA BETTY",
+            "message": "I baked it. It seemed wasteful to throw it away.",
+            "time": "11:22:09 EST",
+            "align_right": false
+          },
+          {
+            "sender": "RESIDENT",
+            "message": "Can anyone actually eat it?",
+            "time": "11:22:15 EST",
+            "align_right": true
+          },
+          {
+            "sender": "GRANDMA BETTY",
+            "message": "Absolutely not.",
+            "time": "11:22:20 EST",
+            "align_right": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "story_id": "Comedy_1x5",
+    "file_tag": "Comedy_1-5",
+    "cover": {
+      "badge": "COMEDY // VOL. 05",
+      "title": "THE ELF<br/>UNION",
+      "subtitle": "Overworked Mall Elves, A Cookie Contract, and The Hot Cocoa Accord",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // WALKOUT AT HAVENWOOD MALL",
+        "prose": "By December twentieth at Havenwood Mall, twelve teenage elves juggling gift wrapping, lines, and repeated questions about reindeer sleep and snow-eating hit their limit.<br/><br/>At 2:17 p.m., Tyler slammed down a clipboard and declared they needed an Elf Union to address grievances like cookie access, photo fatigue, and candy-cane quotas."
+      },
+      {
+        "title": "02 // ESCALATING DEMANDS IN THE FOOD COURT",
+        "prose": "At three o'clock, the union marched into Santa's workshop—run by retired accountant Frank Donnelly—demanding twelve dozen morale cookies and sparking lively debate across the mall.<br/><br/>The next day brought an 'indoor work slowdown' that slowed wrapping, lengthened photo lines, and cut candy-cane handoffs."
+      },
+      {
+        "title": "03 // SAMANTHA'S PEACE NEGOTIATIONS",
+        "prose": "Bargaining sessions with Santa, the elves, mall management, and an ever-present Mrs. Parker dragged on with charts and cookie formulas until eight-year-old Lucy Dunne spoke up.<br/><br/>Reminding everyone that Christmas isn't supposed to be fair, it's supposed to be nice, Lucy helped shift the room toward a practical compromise."
+      },
+      {
+        "title": "04 // THE HOT COCOA ACCORD",
+        "prose": "With extra snack breaks, better shifts, unlimited hot chocolate, bonus cookies, and an annual Elf Appreciation Day agreed upon, the slowdown ended and Christmas Eve ran smoothly.<br/><br/>As Jessica arrived with a tray of morale cookies, Santa told Tyler the real point was remembering to enjoy Christmas too."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "WORKSHOP PEACE NOTE",
+        "text": "'Christmas isn't supposed to be fair. It's supposed to be nice.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "SANTA'S WORKSHOP // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "TYLER",
+            "message": "Do you think the union was a mistake?",
+            "time": "20:50:11 EST",
+            "align_right": false
+          },
+          {
+            "sender": "SANTA",
+            "message": "No. The important thing is that everyone remembered we're supposed to enjoy Christmas too.",
+            "time": "20:50:24 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "story_id": "Comedy_1x6",
+    "file_tag": "Comedy_1-6",
+    "cover": {
+      "badge": "COMEDY // VOL. 06",
+      "title": "SECRET SANTA<br/>GONE WRONG",
+      "subtitle": "Mixed-Up Assignment Sheets, Bizarre Swaps, and A Handmade Scrapbook",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE DESK CACTUS",
+        "prose": "At Cedar Grove Insurance's holiday party, Karen Mitchell found a wrapped three-foot cactus on her desk while coworkers discovered mismatched Secret Santa gifts and Michelle wondered why she had three.<br/><br/>The mix-up began when HR's Susan printed and mixed up multiple assignment sheets, turning the exchange into a comedic mystery."
+      },
+      {
+        "title": "02 // THE REGIFTING CHAIN REACTION",
+        "prose": "Coworkers compared tags and charts as IT's Tom opened a knitting kit, graphic designer Jennifer got plumbing tools, and dog-free Harold got twelve pounds of dog treats.<br/><br/>Susan soon located the missing assignment sheet in a folder inside a filing cabinet and admitted she knew what had happened."
+      },
+      {
+        "title": "03 // UNCOVERING THE TAG MIX-UP",
+        "prose": "Matching gifts to their intended owners showed the cactus belonged to a cactus collector, the fishing rod to an angler, the dog treats to a golden-retriever owner, and the knitting kit to someone wanting to learn.<br/><br/>Opening a mystery silver-wrapped box revealed a handmade photo scrapbook of office memories with an unsigned note about workplace friendships."
+      },
+      {
+        "title": "04 // THE UGLY GIFT HALL OF FAME",
+        "prose": "Coworkers quickly recognized the handiwork of forty-three-year office administrator Martha and cheered her with hugs and warm emotion.<br/><br/>Swapping gifts, sharing treats, and signing the scrapbook made the afternoon a hit—even with Susan banned from handling next year's assignments."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "UNSIGNED SCRAPBOOK NOTE",
+        "text": "'Work is rarely just work. It becomes friendships. Inside jokes. Memories. People who help one another through difficult days.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "CEDAR GROVE CONFERENCE ROOM",
+        "messages": [
+          {
+            "sender": "KAREN",
+            "message": "Who's it from?",
+            "time": "13:18:04 EST",
+            "align_right": false
+          },
+          {
+            "sender": "EVERYONE",
+            "message": "You made it, Martha.",
+            "time": "13:18:16 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "story_id": "Comedy_1x7",
+    "file_tag": "Comedy_1-7",
+    "cover": {
+      "badge": "COMEDY // VOL. 07",
+      "title": "SANTA'S MISSING<br/>REINDEER",
+      "subtitle": "An Empty Pen on Christmas Eve, A Snack-Based Search, and A Parade Escort",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE EMPTY PEN AT THE COMMUNITY CENTER",
+        "prose": "At 8:43 on Christmas Eve—three hours before Pleasant Valley's parade—all six reindeer vanished from their pen behind the community center, drawing immediate side-eye toward gate-prone Gary Mitchell.<br/><br/>Volunteers set up a walkie-talkie command center and chased early false alarms like lawn ornaments and a sweater-clad dog."
+      },
+      {
+        "title": "02 // THE BACKYARD SEARCH PARTY",
+        "prose": "Search teams combed parks, yards, and schools while two groups accidentally spent forty minutes looking for each other.<br/><br/>Eight-year-old Lucy Dodd broke the stalemate by suggesting they check where reindeer would actually go for snacks, sparking a townwide list of food spots."
+      },
+      {
+        "title": "03 // THE BAKERY SIEGE",
+        "prose": "Two reindeer turned up with apples in Gary's garage, two were eating greenery inside the bakery, and the last two—Comet and Steve—were chewing abandoned popcorn by the skating pond.<br/><br/>All six were rounded up by 2:15 p.m., leaving just enough time to harness them for the parade."
+      },
+      {
+        "title": "04 // LEAD BY GINGERBREAD",
+        "prose": "At four o'clock, the parade rolled through town with Santa riding behind the six reindeer—even after Steve swiped a candy cane from a spectator.<br/><br/>Sitting by the empty pen afterward with a cookie, Lucy summed up the day's lesson that animals always go where the snacks are."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "LUCY'S INVESTIGATIVE RULE",
+        "text": "'Animals always go where the snacks are.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "PLEASANT VALLEY PARADE ROUTE",
+        "messages": [
+          {
+            "sender": "MAYOR PATTERSON",
+            "message": "We did it. Christmas is saved.",
+            "time": "16:04:10 EST",
+            "align_right": false
+          },
+          {
+            "sender": "SANTA",
+            "message": "Mostly saved. (Steve just stole a candy cane.)",
+            "time": "16:04:19 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "story_id": "Comedy_1x8",
+    "file_tag": "Comedy_1-8",
+    "cover": {
+      "badge": "COMEDY // VOL. 08",
+      "title": "THE CHRISTMAS<br/>PAGEANT DISASTER",
+      "subtitle": "Runaway Cotton-Ball Sheep, A Wobbly Stable, and An Improvised Nativity",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // REHEARSAL WRANGLING",
+        "prose": "Ahead of Oak Valley's Christmas pageant, Pastor Williams watched child-sheep sprint through the fellowship hall while eight-year-old Emma pushed to fly as an angel and Tyler misplaced Joseph's script.<br/><br/>Every adult turned down Emma's balcony-flight pitch, leaving everyone bracing for lively rehearsals."
+      },
+      {
+        "title": "02 // STAGE PROPS & PULLEY FAILURES",
+        "prose": "Gary's rickety stable dropped a wall onto hymnals during inspection, and on Christmas Eve a sheep called out 'HI GRANDMA!' mid-scene to audience laughter.<br/><br/>When Tyler blanked on Joseph's lines, he smoothly improvised that they should probably go to Bethlehem."
+      },
+      {
+        "title": "03 // TOTAL UNSCRIPTED COMEDY",
+        "prose": "Emma leaped dramatically off a riser as the angel, and a loose beam hung awkwardly from Gary's stable—prompting a shepherd to whisper that the stable looked tired.<br/><br/>Laughter filled the sanctuary as the kids relaxed, letting go of stage nerves and forgotten lines."
+      },
+      {
+        "title": "04 // THE MOST HEARTWARMING SHOW",
+        "prose": "The audience gave the cast a standing ovation despite every prop and script hiccup, and over refreshments Grandma Betty told Pastor Williams that something always goes wrong at Christmas.<br/><br/>When Emma declared she was flying next year, every adult in the room chorused 'No.'"
+      }
+    ],
+    "callouts": [
+      {
+        "title": "BETTY'S CHRISTMAS RULE",
+        "text": "'It's Christmas. Something always goes wrong.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "OAK VALLEY SANCTUARY // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "EMMA",
+            "message": "Next year, I'm definitely flying.",
+            "time": "19:32:05 EST",
+            "align_right": false
+          },
+          {
+            "sender": "EVERY ADULT",
+            "message": "No.",
+            "time": "19:32:10 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "story_id": "Comedy_1x9",
+    "file_tag": "Comedy_1-9",
+    "cover": {
+      "badge": "COMEDY // VOL. 09",
+      "title": "THE GREAT COOKIE<br/>EXCHANGE COLLAPSE",
+      "subtitle": "Twenty-Seven Unlabeled Silver Tins, A Conspiracy Chart, and A Trail of Crumbs",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE RIGID THREE RULES",
+        "prose": "Maple Hollow's cookie exchange had run smoothly for twelve years on three simple rules—three dozen cookies, labeled tins, and no baking arguments—until twenty-seven identical silver tins arrived with no labels.<br/><br/>Without name tags, bakers couldn't tell who made which cookies as four hundred treats sat unidentifiable."
+      },
+      {
+        "title": "02 // THE OVEN CALAMITY",
+        "prose": "Competitive baker Betty Fletcher called it a baking emergency as neighbors argued over identical sprinkles, mixed up batches, and watched Frank Miller unfold an unrequested chart.<br/><br/>Soon the chart looked like a crime diagram as confusion rippled through the hall."
+      },
+      {
+        "title": "03 // FLOUR FLIES IN THE KITCHEN",
+        "prose": "When five dozen cinnamon stars were missing a dozen, a dramatic search for the 'missing cookies' began until eight-year-old Lucy Alvarez noticed the missing labels under a table fan.<br/><br/>A fan had blown the nametags across the room twenty feet away before setup even started."
+      },
+      {
+        "title": "04 // THE RELAXED BAKING PARTY",
+        "prose": "Once labels were back and everyone laughed off Frank's chart, a trail of crumbs led to a sheepish Pastor Williams in the kitchen admitting he'd eaten enough cookies to regret it.<br/><br/>Everyone shared recipes and laughs over the mix-up, adding another favorite holiday story to Maple Hollow."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "MAPLE HOLLOW EXCHANGE LEGEND",
+        "text": "'Twenty-seven cookie tins looked identical. Frank created a cookie conspiracy chart. Lucy solved the mystery. And Pastor Williams accidentally became the prime suspect.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "CHURCH KITCHEN // AFTERNOON",
+        "messages": [
+          {
+            "sender": "BETTY",
+            "message": "How many cookies did you eat?",
+            "time": "14:15:08 EST",
+            "align_right": false
+          },
+          {
+            "sender": "PASTOR WILLIAMS",
+            "message": "Enough to regret it.",
+            "time": "14:15:16 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "story_id": "Comedy_1x10",
+    "file_tag": "Comedy_1-10",
+    "cover": {
+      "badge": "COMEDY // VOL. 10",
+      "title": "CHRISTMAS LIGHTS<br/>ANONYMOUS",
+      "subtitle": "An Over-the-Top Support Group, Tens of Thousands of Bulbs, and One Unified Display",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE SUPPORT GROUP IN THE BASEMENT",
+        "prose": "Pastor Williams hosted Wednesday 'Christmas Lights Anonymous' meetings in Alderwood's basement to rein in over-the-top holiday displays—including one yard mistaken for a small airport.<br/><br/>Members joked about electric bills and extension cords while claiming they needed moderation."
+      },
+      {
+        "title": "02 // TECHNICAL ALLIANCES & EXTENSION CORDS",
+        "prose": "Confessions of buying twelve reindeer or thousands of extra bulbs backfired as members took notes and launched even bolder setups—from animated candy canes to projected penguins.<br/><br/>Instead of curbing excess, the group's stories gave neighbors fresh inspiration."
+      },
+      {
+        "title": "03 // THE NEIGHBORHOOD GRID PROJECT",
+        "prose": "As light counts surged into the tens of thousands by December twenty-third and prompted town electrical concerns, eight-year-old Lucy Alva suggested making one big display together.<br/><br/>The idea turned rival decorators into collaborators ahead of Christmas Eve."
+      },
+      {
+        "title": "04 // VISIBLE FROM SPACE",
+        "prose": "Neighbors linked decorations, themes, and schedules into a connected multi-street wonderland where families strolled together without pressure to outdo one another.<br/><br/>Standing beside the mayor, Pastor Williams sighed at the group's spirited chaos and resolved to ban notebooks next year."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "ALDERWOOD COLLABORATION IDEA",
+        "text": "'Instead of every house trying to be the brightest. Make one big display.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "ILLUMINATED STREET // CHRISTMAS EVE",
+        "messages": [
+          {
+            "sender": "MAYOR PATTERSON",
+            "message": "The support group did help. People came together.",
+            "time": "20:05:11 EST",
+            "align_right": false
+          },
+          {
+            "sender": "PASTOR WILLIAMS",
+            "message": "It caused most of this. Next year, no notebooks.",
+            "time": "20:05:23 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "story_id": "Comedy_1x11",
+    "file_tag": "Comedy_1-11",
+    "cover": {
+      "badge": "COMEDY // VOL. 11",
+      "title": "THE TWELVE DAYS<br/>OF LEFTOVERS",
+      "subtitle": "A Massive Holiday Feast, A Redistribution Campaign, and A New Year's Toast",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE MASSIVE BIRD",
+        "prose": "After the Carter family's huge Christmas feast in Oakhaven—featuring a giant turkey, hams, casseroles, pies, bread, and endless mashed potatoes—Linda opened the fridge to find shelves packed with leftovers.<br/><br/>Despite sandwiches, soup, and casserole efforts, an astonishing amount of food remained."
+      },
+      {
+        "title": "02 // CULINARY DESPERATION",
+        "prose": "As leftovers filled the refrigerator, Uncle Frank proposed a 'Leftover Redistribution Initiative' to share containers with neighbors, friends, teachers, and volunteers.<br/><br/>Soon ham, stuffing, and mashed potatoes were turning up across Oakhaven."
+      },
+      {
+        "title": "03 // THE REFRIGERATOR CRISIS",
+        "prose": "A charity potluck filled with turkey dishes, a newspaper story, and another Frank chart tracked the food wave across town offices until New Year's Eve finally finished off the last container.<br/><br/>Visible refrigerator shelves returned just in time for New Year's celebrations."
+      },
+      {
+        "title": "04 // THE NEIGHBORHOOD LEFTOVER FEAST",
+        "prose": "At the New Year's gathering, Mayor Patterson toasted the community for twelve days of unplanned food sharing, and Uncle Frank teased hosting next Christmas dinner.<br/><br/>Amid playful groans and laughter, Linda smiled knowing there would be plenty of food and stories again."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "NEW YEAR'S TOAST IN OAKHAVEN",
+        "text": "'This town spent twelve days sharing food with neighbors. Not because anyone planned it. But because that's what communities do.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "COMMUNITY CENTER // NEW YEAR'S EVE",
+        "messages": [
+          {
+            "sender": "UNCLE FRANK",
+            "message": "Next Christmas, we're hosting dinner.",
+            "time": "22:10:03 EST",
+            "align_right": false
+          },
+          {
+            "sender": "CROWD",
+            "message": "NO! ABSOLUTELY NOT! HOW BIG IS THE TURKEY?",
+            "time": "22:10:09 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "story_id": "Comedy_1x12",
+    "file_tag": "Comedy_1-12",
+    "cover": {
+      "badge": "COMEDY // VOL. 12",
+      "title": "CHRISTMAS MORNING,<br/>TAKE TWO",
+      "subtitle": "A Leaking Ceiling, A Broken Oven, and Christmas Postponed by One Day",
+      "author": "12 Days of Xmas",
+      "release": "2026 EDITION"
+    },
+    "story_grids": [
+      {
+        "title": "01 // THE CHRISTMAS EVE LEAK",
+        "prose": "At 5:17 a.m. on Christmas Eve, a dripping ceiling pipe woke Emily and Mark Parker, followed by a dead oven, repair crews in the kitchen, and travel hiccups for relatives.<br/><br/>By afternoon, the household's carefully planned schedule had unraveled."
+      },
+      {
+        "title": "02 // THE CLEANUP OPERATION",
+        "prose": "When the Christmas tree tipped over at four o'clock, the family had moved past shock into laughter over the string of mishaps.<br/><br/>At eight p.m., Emily called a meeting and proposed postponing Christmas until tomorrow."
+      },
+      {
+        "title": "03 // THE NEIGHBORHOOD MOBILIZES",
+        "prose": "Realizing they set their own holiday rhythm, the Parkers passed a vote to hold 'Christmas Morning, Take Two' on December twenty-sixth after a calm, pizza-and-movie Christmas Day.<br/><br/>Once repairs finished and delayed family members arrived the next day, the celebration came together."
+      },
+      {
+        "title": "04 // THE WARMEST CHRISTMAS",
+        "prose": "Opening presents and laughing over the leaked ceiling, broken oven, and tipped tree, the family toasted December twenty-sixth as an unforgettable second Christmas.<br/><br/>Even with a slightly leaning tree and creaking pipe, everyone agreed the imperfect holiday made the best story."
+      }
+    ],
+    "callouts": [
+      {
+        "title": "MARK'S DECEMBER 26 TOAST",
+        "text": "'To December twenty-sixth. The official second Christmas. The holiday nobody wanted. And the one I'm pretty sure we'll remember forever.'"
+      }
+    ],
+    "chat_threads": [
+      {
+        "title": "PARKER LIVING ROOM // DEC 26",
+        "messages": [
+          {
+            "sender": "EMILY",
+            "message": "Ready for Christmas Morning, Take Two?",
+            "time": "09:05:00 EST",
+            "align_right": false
+          },
+          {
+            "sender": "MARK",
+            "message": "The official second Christmas.",
+            "time": "09:05:07 EST",
+            "align_right": true
+          }
+        ]
+      }
+    ]
+  }
+]

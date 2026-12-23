@@ -1,0 +1,2204 @@
+[
+{
+  "index": 1,
+  "story_id": "Christmas_1x36",
+  "file_tag": "Christmas_1-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE FIRST LANTERN<br/>OF YULE",
+    "subtitle": "A Flameless Brass Lamp, A Logical Apprentice, and Twelve Verses of Light",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // THE FLAME WITHOUT A WICK",
+      "prose": "The lantern arrived on the winter solstice, hanging from an iron hook at the edge of Aldermere’s square like a drop of trapped sunlight. At sunset, the hook had held nothing but frost; by dusk, the brass frame shimmered against the bruised violet twilight, pouring a steady, honey-colored glow onto the cobblestones. Inside the beveled glass, there was no candle, no oil, and no flickering wick—only a quiet luminescence smelling faintly of cedarwood and toasted almonds.<br/><br/>Over the next three days, a subtle alchemy softened the square as hurried errands slowed into unhurried conversations and strangers shared spiced cider. Everyone chalked it up to holiday spirit except seventeen-year-old Elian, who lived in a world of predictable clockwork mechanisms. Climbing a ladder on the fourth evening with a magnifying glass, he found no hidden wires—only tiny hairline engravings etched into the tarnished brass."
+    },
+    {
+      "title": "02 // A CONSTELLATION IN THE SNOW",
+      "prose": "The next morning, a second lantern appeared on the frosted boughs of the river willow, etched with a second line about where kindness begins. By the third day, a third glowed outside the apothecary, and a fourth perched atop the stone bridge—each uniquely shaped, yet pulsing with the exact same amber warmth.<br/><br/>Overnight, Aldermere became a living puzzle. Schoolchildren scoured rooftops, merchants debated syntax over tea, and families paraded through snowy lanes with notebooks, piecing together verses of courage, forgiveness, and hope. By Christmas Eve, eleven lanterns turned the village into a terrestrial constellation—yet when midnight neared, no twelfth lantern appeared, leaving the square suspended in an unfinished hush."
+    },
+    {
+      "title": "03 // THE UNHIDDEN LIGHT",
+      "prose": "Christmas morning dawned beneath fresh snow, revealing a grand twelfth lantern standing upon a tall wrought-iron post in the center of the square. Twice the size of the others and crafted from gleaming filigree brass, it radiated a warmth like an open hearth as the entire village gathered in a wide, silent circle.<br/><br/>Stepping forward, Elian knelt in the snow and read the final inscription aloud: the twelfth lantern shines in every heart that carries light into the world, which is why it was never hidden. Understanding rippled through the crowd—the brass was merely a mirror for the everyday mercies they had carried all along—and across the plaza, loaves of sweetbread, wool mittens, and snow shovels quietly passed from hand to hand."
+    },
+    {
+      "title": "04 // WHAT REMAINS ILLUMINATED",
+      "prose": "Standing beside his grandfather, Elian felt no urge to take the miracle apart. He no longer cared who had forged the brass or how the light burned without fuel, understanding at last that some wonders aren't built to explain the world—they are built to illuminate it.<br/><br/>When twilight fell on Christmas Day, all twelve lanterns burned together beneath softly falling snow, casting golden ribbons across the white earth before vanishing by New Year’s Day. Years later, winter travelers still remarked on Aldermere's unusual warmth, while locals simply smiled, knowing that somewhere between the snow and the starlight, the first lantern still shone."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "THE TWELFTH INSCRIPTION",
+      "text": "'The twelfth lantern shines in every heart that carries light into the world. Which is why it was never hidden.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "ALDERMERE SQUARE // SOLSTICE EVE",
+      "messages": [
+        {
+          "sender": "GRANDFATHER",
+          "message": "Try not to fall. And if it grants wishes, try not to break that either.",
+          "time": "19:14:02",
+          "align_right": false
+        },
+        {
+          "sender": "ELIAN",
+          "message": "Lamps don't grant wishes, Grandfather.",
+          "time": "19:14:09",
+          "align_right": true
+        },
+        {
+          "sender": "GRANDFATHER",
+          "message": "That is precisely what a boy says right before a lamp grants a wish.",
+          "time": "19:14:15",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 2,
+  "story_id": "Christmas_2x36",
+  "file_tag": "Christmas_2-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE SNOW THAT<br/>REMEMBERED NAMES",
+    "subtitle": "Crystalline Calligraphy, A Curious Detective, and a Village's Living Memory",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // WINTER TAKES UP A PEN",
+      "prose": "The first name appeared on the morning of December seventeenth, etched across an untouched snowbank on the road to school as though winter itself had taken up a silver pen: FREYA. Twelve-year-old Freya scanned the silent pines and pristine drifts, finding not a single footprint nearby.<br/><br/>By dusk, more intricate crystalline signatures had bloomed across Norðhavn—the baker’s on his oven roof, the shepherd’s along a stone wall, and the violinist’s beside her frozen practice pond. Every resident eventually received a name placed somewhere deeply personal, proving the snow knew not just who lived in the village, but their stories."
+    },
+    {
+      "title": "02 // THE PATTERN IN THE MARGINS",
+      "prose": "Bundled in mittens before sunrise each day, Freya mapped every inscription in her notebook and quickly spotted a clear rule: one villager, one name. The sole exception was Astrid, an elderly widow whose name appeared anew every morning across her fence, roof, and garden path.<br/><br/>Visiting Astrid’s cozy cottage on December twenty-third over tea and honey cakes, Freya asked why the snow kept repeating her name. Astrid smiled softly and explained that her late husband had written her name in the first snow every winter so she would always feel seen—and now, decades after his passing, the snow remembered."
+    },
+    {
+      "title": "03 // THE MEMORY BOOK OF NORÐHAVN",
+      "prose": "Overnight, the deepest snowfall of the year blanketed the fjord, and Norðhavn awoke on Christmas Eve to find hundreds of shimmering names covering every rooftop, meadow, and lane. Yet these were no longer only the names of the living, but also of parents, friends, and cherished loved ones long gone.<br/><br/>Villagers wandered the lanes smiling through quiet tears as Freya found her grandfather’s name by the churchyard and neighbors traced the signatures of those they missed. That evening, beneath starlight and warm window lanterns, the entire village glowed like a living memory book."
+    },
+    {
+      "title": "04 // ONE WORD LEFT BEHIND",
+      "prose": "Sometime past midnight, a gentle breeze drifted off the fjord, unspooling the crystalline letters strand by strand until every name dissolved seamlessly back into ordinary snow. By Christmas dawn, the entire phenomenon had vanished—save for a single inscription bathed in morning sunlight outside Astrid’s cottage: REMEMBERED.<br/><br/>Seeing the word, Freya smiled without needing an explanation, knowing the mystery made the gift infinite. For years afterward, Norðhavn told the tale of the winter the snow remembered names, reminding everyone that no soul is ever truly forgotten."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "ASTRID'S WINTER MEMORY",
+      "text": "'He believed every soul deserved to see their name written beautifully at least once each winter. And now, it seems, the snow remembers.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "ASTRID'S COTTAGE // DEC 23",
+      "messages": [
+        {
+          "sender": "FREYA",
+          "message": "It writes your name every day. Everyone else only gets once. Do you know why?",
+          "time": "16:20:11",
+          "align_right": false
+        },
+        {
+          "sender": "ASTRID",
+          "message": "When I was young, my husband wrote my name in the first snowfall every winter.",
+          "time": "16:20:24",
+          "align_right": true
+        },
+        {
+          "sender": "ASTRID",
+          "message": "He passed away many years ago. And now, it seems, the snow remembers.",
+          "time": "16:20:32",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 3,
+  "story_id": "Christmas_3x36",
+  "file_tag": "Christmas_3-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE CLOCKMAKER'S<br/>THIRTEENTH HOUR",
+    "subtitle": "A Frozen Midnight, A Secret Spiral Staircase, and a Century's Gift of Time",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // THE CHIME THAT SHOULDN'T EXIST",
+      "prose": "For nearly three hundred years, Brindlewick’s clocktower had never lost a second, surviving storms, floods, and even a determined mountain goat. Yet on Yule Eve, after twelve normal chimes rang across the snowy square, the great bell struck a thirteenth time—and midnight refused to leave.<br/><br/>Inside the belfry, seventeen-year-old apprentice Rowan Hart inspected every gear, spring, and pendulum, finding the mechanism completely flawless even as the clock hands stayed locked at twelve. Outside, every falling snowflake hung motionless in the moonlight like glittering stars, prompting the mayor to announce that time itself appeared to be broken."
+    },
+    {
+      "title": "02 // THE IMPOSSIBLE STAIRCASE",
+      "prose": "Searching deep within the tower, Rowan discovered a narrow oak door that had not existed the day before, its brass handle engraved with the words FOR THE THIRTEENTH HOUR. Opening it revealed an amber-lit spiral staircase winding far higher than the stone spire could physically allow.<br/><br/>At the summit, Rowan entered a silent circular chamber filled with thousands of pocket watches, sundials, hourglasses, and grandfather clocks. At the center stood an elderly woman adjusting a silver mechanism, who welcomed him with a warm smile and introduced herself as the keeper of the Thirteenth Hour."
+    },
+    {
+      "title": "03 // A KINDNESS FOR UNFINISHED THINGS",
+      "prose": "The keeper explained that once every hundred years on Yule Night, time pauses so the world may receive one additional hour—a quiet gift reserved for unfinished things. Across the room, glowing clock faces revealed miniature scenes of hearts catching up with calendars: a family sharing a long-delayed story, a painter finishing an abandoned canvas, and an old man completing a heartfelt letter.<br/><br/>Rowan realized the extra hour was not meant to rewrite lives, but to offer one more conversation, song, or goodbye. When the keeper adjusted the final gear, the chamber softened into golden light and faded away."
+    },
+    {
+      "title": "04 // WHAT SURVIVES THE CHIME",
+      "prose": "Rowan blinked back into the familiar belfry just as the great clock hands clicked forward and suspended snowflakes resumed their gentle fall onto the cobblestones. On Christmas morning, townspeople awoke to mysterious blessings—a remembered family story, a completed painting beside an easel, and a finished letter waiting on a desk.<br/><br/>Although Rowan climbed the tower every Yule afterward, the secret door never returned during his lifetime. Still, whenever the midnight bell echoed across the winter snow, he smiled, knowing Yule itself occasionally pauses to grant humanity one extra hour."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "THE KEEPER'S GIFT",
+      "text": "'Once every hundred years, on Yule Night, time pauses. Not enough to change a life—but enough to complete one.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "THE THIRTEENTH CHAMBER // MIDNIGHT",
+      "messages": [
+        {
+          "sender": "KEEPER",
+          "message": "Dawn approaches.",
+          "time": "12:00:00",
+          "align_right": false
+        },
+        {
+          "sender": "ROWAN",
+          "message": "But it's still midnight.",
+          "time": "12:00:00",
+          "align_right": true
+        },
+        {
+          "sender": "KEEPER",
+          "message": "Exactly. The hour is ending.",
+          "time": "12:00:00",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 4,
+  "story_id": "Christmas_4x36",
+  "file_tag": "Christmas_4-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE STAR COLLECTOR'S<br/>DAUGHTER",
+    "subtitle": "A Navigator's Daughter, A Fallen Ember, and a River of Winter Light",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // THE FOURTH CLIMB ALONE",
+      "prose": "In the Valley of Aster, legends claimed stars occasionally shed glowing fragments onto the snowy hills each Yule. Eleven-year-old Nora believed them wholeheartedly, having spent years climbing Frost Hill with her navigator father before his long voyage beyond the Northern Sea.<br/><br/>Packing her lantern, notebook, blanket, and her father's brass telescope, Nora made her fourth climb alone just before sunset. As thousands of stars awakened in the darkening sky, a brilliant streak of gold tore across the heavens and vanished behind a distant ridge."
+    },
+    {
+      "title": "02 // THE EMBER ON THE RIDGE",
+      "prose": "Braving deepening drifts and biting wind, Nora crested the ridge and discovered a single apple-sized stone resting in the snow, pulsing softly with warm golden light. Lifting it gently, she whispered that she had finally found one.<br/><br/>Immediately, dozens of distant golden sparks blinked awake across the valley below—while the star in her hands began to dim. Realizing a fallen star was a beginning meant to answer others rather than a trophy to keep, Nora reluctantly set the stone back down upon the snow."
+    },
+    {
+      "title": "03 // A RIVER OF LIGHT",
+      "prose": "The moment the stone touched the earth, a golden beam surged skyward and hundreds of hidden lights ignited from ridge to valley, forming a glittering river of constellations across the snow. Beside the stone, Nora brushed away frost to uncover her father's old brass compass and a folded note.<br/><br/>His handwriting explained that he had found a star first and left it behind, reminding her that some lights exist to guide others home. Sitting beneath the same stars shining over her father's ship, Nora felt completely connected across the distance."
+    },
+    {
+      "title": "04 // GREETING OLD FRIENDS",
+      "prose": "Christmas morning dawned clear over a valley gleaming with thousands of unexplained golden lights that lingered until noon before vanishing into the snow. For years afterward, villagers debated whether the phenomenon was winter magic or a trick of the northern weather.<br/><br/>Nora never argued, having learned that the brightest things in life are meant to be shared rather than kept. Every Yule thereafter, she climbed Frost Hill carrying her lantern—not to collect stars, but simply to greet them like old friends."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "THE NAVIGATOR'S NOTE",
+      "text": "'Some lights aren't meant to be kept. They're meant to guide others. Follow them, and they'll always lead you home. Love, Dad.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "FROST HILL // YULE NIGHT",
+      "messages": [
+        {
+          "sender": "NORA",
+          "message": "I found you.",
+          "time": "20:18:40",
+          "align_right": false
+        },
+        {
+          "sender": "DAD (NOTE)",
+          "message": "If you find this, little star collector, I finally found one before you did.",
+          "time": "20:21:05",
+          "align_right": true
+        },
+        {
+          "sender": "DAD (NOTE)",
+          "message": "Some lights aren't meant to be kept—they're meant to guide others. Follow them, and they'll always lead you home.",
+          "time": "20:21:12",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 5,
+  "story_id": "Christmas_5x36",
+  "file_tag": "Christmas_5-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE WINTER GARDEN<br/>BENEATH THE ICE",
+    "subtitle": "Subterranean Blossoms, A Singing Healer, and a Seed Guarded by Frost",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // SPRING TRAPPED BENEATH FROST",
+      "prose": "On the longest night of winter, ten-year-old Anya was crossing frozen Lake Mirren when she spotted an impossible splash of twilight-blue beneath the surface. Kneeling on the frost, she and the astonished villagers of Eversmere discovered hundreds of silver lilies, crimson vines, and star-shaped blooms glowing beneath the ice as though spring had been trapped under winter.<br/><br/>While visiting scholars debated water currents and refracted light, seventeen-year-old apprentice healer Elara examined the phenomenon with professional curiosity, determined to understand how living roots could flourish in solid frost."
+    },
+    {
+      "title": "02 // THE MELODY BENEATH THE SURFACE",
+      "prose": "Returning each dawn with her herbalist's notebook, Elara realized the garden responded not to sunlight, but to human presence—opening widest during laughter, conversation, and music. Testing her theory alone beneath the stars, she sang an old Yule lullaby and watched golden petals and silver blossoms unfurl in waves of color.<br/><br/>Keeping her discovery quiet, Elara watched as Eversmere transformed; drawn by the luminous ice, families gathered along the shore each evening to share stories and songs while the garden blazed brighter in answer."
+    },
+    {
+      "title": "03 // A BEACON IN THE BLIZZARD",
+      "prose": "When a fierce mountain blizzard buried the valley on Yule Eve, villagers feared the garden would vanish beneath the drifts—until a thousand colors pierced the storm from below. Drawn toward the glowing shoreline, townsfolk watched a winding trail of blossoms ignite beneath the ice, converging at the center into one giant golden flower.<br/><br/>Inside its radiant heart rested a single coin-sized seed. Before hundreds of silent witnesses, the massive petals slowly folded shut around the seed like winter keeping a promise, then dimmed gently to sleep."
+    },
+    {
+      "title": "04 // WHAT THE SEED REMEMBERED",
+      "prose": "Christmas morning dawned clear and still, and by sunset the subterranean blossoms had faded back into ordinary grey ice. Yet when spring finally thawed the valley months later, a single unrecognized golden flower bloomed along the grassy shore—christened the Yule Blossom by the village children.<br/><br/>Years later, while scholars wrote endless treatises trying to explain Lake Mirren, Elara knew certain wonders appear not to be solved, only to be witnessed—leaving behind beauty, community, and a story that outlasts the snow."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "ELARA'S OBSERVATION",
+      "text": "'Certain wonders appear not to be understood, but to be witnessed—inviting people to gather, sing, and remember.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "LAKE MIRREN SHORE // YULE EVE",
+      "messages": [
+        {
+          "sender": "VILLAGER",
+          "message": "The roads are gone—won't the blizzard bury the garden under the snow?",
+          "time": "21:05:14",
+          "align_right": false
+        },
+        {
+          "sender": "ELARA",
+          "message": "Look toward the lake. It's lighting up the entire storm from beneath.",
+          "time": "21:05:22",
+          "align_right": true
+        },
+        {
+          "sender": "ELARA",
+          "message": "The petals are closing around a golden seed at the center—winter is keeping a promise.",
+          "time": "21:06:03",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 6,
+  "story_id": "Christmas_6x36",
+  "file_tag": "Christmas_6-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE BELL THAT RANG<br/>BEFORE DAWN",
+    "subtitle": "Twelve Unrung Chimes, Luminous Apparitions, and a Map of Possibilities",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // THE UNRUNG NOTE",
+      "prose": "At five o'clock every morning for twelve days of Yule—one hour before sunrise—the four-hundred-year-old bell of Saint Rowan’s Chapel rang a single clear note across Wintermere without anyone touching the rope. Father Alden found the belfry completely undisturbed, even as townsfolk watched the tower directly.<br/><br/>With each morning chime came an impossible vision that lasted until dawn: a shimmering silver tree atop the mountain ridge, a bridge of pure light spanning the frozen river, luminous swans gliding across the stars, and a staircase of silver clouds rising toward the moon."
+    },
+    {
+      "title": "02 // THE CARTOGRAPHER'S LEDGER",
+      "prose": "Seventeen-year-old apprentice mapmaker Mara treated the apparitions as a survey, sketching each vision, logging compass bearings, and mapping their locations. Studying her notes, she realized the wonders formed a symbolic sequence pointing upward, forward, outward, and beyond.<br/><br/>Ignoring wild village rumors of buried treasure and giants, Mara closely tracked the final nights—a glowing doorway in a snowy meadow on the tenth morning, and a lantern floating above the frozen lake on the eleventh—knowing the twelfth chime would complete the message."
+    },
+    {
+      "title": "03 // TWELVE CONSTELLATIONS AND A HEART",
+      "prose": "Before dawn on Christmas Eve, the entire village gathered around the chapel beneath clear, starry skies. When the bell struck its deepest, longest note, twelve luminous constellations formed overhead, uniting every vision in a great circle around a radiant golden heart.<br/><br/>Mara realized the wonders were never destinations, but invitations representing growth, connection, generosity, courage, and hope—illuminating the best possibilities the coming year could hold before dissolving into sunrise."
+    },
+    {
+      "title": "04 // WHAT WAS WORTH CREATING",
+      "prose": "The chapel bell never rang on its own again, yet throughout the following year, Wintermere brought the twelve visions to life through ordinary choices—building a bridge between isolated communities, reviving an abandoned orchard, and reconciling long-standing neighbors.<br/><br/>Years later, as Wintermere’s celebrated mapmaker, Mara kept her twelve sketches framed above her workbench with a single line written beneath them: the bell had shown not the future, but what was worth creating."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "MARA'S WORKBENCH INSCRIPTION",
+      "text": "'The bell did not show us the future. It showed us what was worth creating.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "SAINT ROWAN'S CHAPEL // 05:00 AM",
+      "messages": [
+        {
+          "sender": "FATHER ALDEN",
+          "message": "The rope hasn't moved an inch, yet the whole valley heard it.",
+          "time": "05:01:12",
+          "align_right": false
+        },
+        {
+          "sender": "MARA",
+          "message": "Look at the sky—all twelve wonders are forming a circle around a golden heart.",
+          "time": "05:02:04",
+          "align_right": true
+        },
+        {
+          "sender": "MARA",
+          "message": "They weren't showing us what's hidden. They're showing us what we can build.",
+          "time": "05:02:19",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 7,
+  "story_id": "Christmas_7x36",
+  "file_tag": "Christmas_7-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE KEEPER OF THE<br/>NORTHERN WINDOW",
+    "subtitle": "A Phantom Casement, A Watchroom in Time, and a Harbor Full of Flames",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A SQUARE OF GOLD IN BLANK STONE",
+      "prose": "Every Yule, for twelve nights only, a single lit candle appeared in the Northern Window of the ruined tower atop Blackstone Cliffs. For the rest of the year, the ancient stone wall overlooking the Sea of Glass was completely blank—no frame, no glass, no opening.<br/><br/>Bothered by the contradiction, eighteen-year-old apprentice lighthouse keeper Leif climbed the snowy cliff path on the First Night of Yule, determined to discover who or what was lighting the golden square against the dark."
+    },
+    {
+      "title": "02 // THE OUTLINE ON THE FLOOR",
+      "prose": "Inside the abandoned tower, Leif climbed the dark spiral stairs to an empty circular chamber with four unbroken stone walls—yet on the flagstones lay a glowing rectangle shaped like a window. Stepping inside the outline, the ruins vanished in a single heartbeat.<br/><br/>Leif found himself in a warm, cedar-scented watchroom from centuries past, complete with a crackling fire, sea charts, and real glass windows—where an elderly woman sat tending a candle beside the north casement."
+    },
+    {
+      "title": "03 // A LIGHT KEPT BURNING",
+      "prose": "The keeper explained that the chamber was a living memory from an age before lighthouses, when the Northern Window served as a beacon promising storm-tossed sailors that someone was waiting to welcome them home. Even after the tower crumbled, the window remembered every Yule.<br/><br/>As dawn neared and the watchroom softened into golden mist, the old woman handed Leif the warm white candle, returning him to the empty stone ruins just as sunrise touched the sea."
+    },
+    {
+      "title": "04 // WINDOWS ACROSS THE HARBOR",
+      "prose": "That evening, villagers noticed a single candle flickering in the lighthouse window—not part of the navigational beacon, simply a warm light against the winter dusk. Night after night, more candles appeared in windows across Skelhaven.<br/><br/>Years later, the Northern Window still shone every Yule, and every household placed a candle on its sill to welcome travelers and honor those far away—remembering that across darkness and time, a light is still waiting."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "THE KEEPER'S PROMISE",
+      "text": "'Long before lighthouses, the Northern Window was a promise that someone cared enough to leave a light burning—and every Yule, the window remembers.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "BLACKSTONE TOWER // YULE NIGHT",
+      "messages": [
+        {
+          "sender": "LEIF",
+          "message": "What is this place? Outside, the tower has been empty stone for centuries.",
+          "time": "23:41:10",
+          "align_right": false
+        },
+        {
+          "sender": "KEEPER",
+          "message": "A memory of when this window guided sailors home through winter storms.",
+          "time": "23:41:24",
+          "align_right": true
+        },
+        {
+          "sender": "KEEPER",
+          "message": "Dawn approaches. Take the candle—keep the light waiting.",
+          "time": "05:54:02",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 8,
+  "story_id": "Christmas_8x36",
+  "file_tag": "Christmas_8-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE NIGHT THE<br/>SNOWFLAKES STOOD STILL",
+    "subtitle": "A Frozen Blizzard, a Moonbeam Harp, and an Ancient Winter Melody",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // WINTER ON PAUSE",
+      "prose": "At eleven minutes past midnight, the winter storm across the Kingdom of Veyr simply stopped—freezing millions of snowflakes midair above rooftops, forests, and mountains. While royal scholars debated atmospheric theories, fourteen-year-old Liora noticed something nobody else could hear.<br/><br/>Blessed with a musician's acute ear, she detected a faint, silvery note drifting from beyond the sleeping village and set off across the frozen fields to find its source."
+    },
+    {
+      "title": "02 // THE HIDDEN AMPHITHEATER",
+      "prose": "Following the melody into the western hills, Liora stumbled upon an unseen valley cradling an ancient stone amphitheater glazed in frost. At its center sat an elderly woman robed in starlight, playing a harp made of crystal branches and moonbeam strings.<br/><br/>Though surprised to see Liora forty years early, the harpist kept playing, sending luminous notes rising toward the motionless sky."
+    },
+    {
+      "title": "03 // KEEPING WINTER IN TUNE",
+      "prose": "Each note that touched a hovering snowflake made it glow like a tiny lantern. Liora realized the flakes were not frozen at all—they were vibrating softly, listening to the music.<br/><br/>The musician explained that her song was older than snow and the first Yule, played once each winter so the hurrying world could pause and remember stillness."
+    },
+    {
+      "title": "04 // THE FINAL SILVER STRING",
+      "prose": "When the final chord faded, winter exhaled and millions of snowflakes resumed their descent before the storm cleared. The harpist vanished, leaving a single silver string resting upon the snow.<br/><br/>Years later, Liora became Veyr's greatest composer, weaving that unforgettable, ancient motif into every winter symphony she wrote—answering only that she had heard it once."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "WINTER'S SONG",
+      "text": "'This song is older than winter, older than snow, older than the first Yule—so once a year, winter pauses to listen.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "HIDDEN AMPHITHEATER // 00:11",
+      "messages": [
+        {
+          "sender": "LIORA",
+          "message": "The snowflakes aren't frozen—they're vibrating with every note you play.",
+          "time": "00:24:15",
+          "align_right": false
+        },
+        {
+          "sender": "HARPIST",
+          "message": "Because they only hear it once. I am keeping winter in tune.",
+          "time": "00:24:31",
+          "align_right": true
+        },
+        {
+          "sender": "LIORA",
+          "message": "Where did this melody come from?",
+          "time": "00:24:48",
+          "align_right": false
+        },
+        {
+          "sender": "HARPIST",
+          "message": "From before the world learned to hurry. Listen until the final chord.",
+          "time": "00:25:02",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 9,
+  "story_id": "Christmas_9x36",
+  "file_tag": "Christmas_9-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE LIBRARY OF<br/>LOST YULES",
+    "subtitle": "A Midnight Door, Luminous White Volumes, and Memories Kept Safe",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // BETWEEN HISTORY AND POETRY",
+      "prose": "Legend held that on Yule Eve at the stroke of midnight, a hidden door appeared between the History and Poetry shelves of the Great Library of Elderglen—only for those who waited alone.<br/><br/>While the town celebrated outside, eighteen-year-old apprentice librarian Mira Ashwood stayed behind among the candlelit stacks. As the clock struck twelve, a sliver of golden light revealed an ancient wooden door bearing a brass plaque: THE LIBRARY OF LOST YULES."
+    },
+    {
+      "title": "02 // SHELVES BEYOND THE HORIZON",
+      "prose": "Beyond the door stretched an impossible, star-lit hall filled with millions of glowing white-leather books. An elderly Keeper with glittering spectacles greeted Mira and opened a volume—revealing not printed words, but living, shimmering Christmas memories.<br/><br/>He explained that while songs quiet and details blur with passing years, the Library preserves every cherished Yule moment because each one mattered."
+    },
+    {
+      "title": "03 // A BLANK CARD FOR THE SHELF",
+      "prose": "Handed an untitled white book, Mira gasped to see her late grandmother teaching her to fold paper stars amid cinnamon and candlelight. After wandering aisles filled with small, meaningful holiday moments, dawn approached.<br/><br/>Given a blank card for her favorite memory, Mira recorded a quiet Christmas afternoon reading beside her grandmother—watching it seal inside a new glowing book that glided onto the shelves."
+    },
+    {
+      "title": "04 // WARMTH AMONG THE STACKS",
+      "prose": "At sunrise, Mira stepped back into the ordinary library where History and Poetry stood flush once more. Years later, as Head Librarian of Elderglen, she still remained after closing every Yule Eve to give wonder a chance.<br/><br/>Every Christmas morning, librarians occasionally found an uncataloged white-leather book among the regular shelves—containing no words, only unmistakable warmth."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "THE KEEPER'S ARCHIVE",
+      "text": "'Every Christmas memory eventually fades. The songs grow quieter, the details blur, the years pass. But here, we keep them—because they mattered.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "LOST YULES ARCHIVE // 00:01",
+      "messages": [
+        {
+          "sender": "MIRA",
+          "message": "There's no text on these pages—just scenes moving like candlelight.",
+          "time": "00:08:14",
+          "align_right": false
+        },
+        {
+          "sender": "KEEPER",
+          "message": "Memories of Christmases the world began to forget. We keep them safe here.",
+          "time": "00:08:29",
+          "align_right": true
+        },
+        {
+          "sender": "KEEPER",
+          "message": "Dawn approaches. Write your favorite Yule on this card before the lanterns sleep.",
+          "time": "05:49:10",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 10,
+  "story_id": "Christmas_10x36",
+  "file_tag": "Christmas_10-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE BOY WHO<br/>BORROWED A STAR",
+    "subtitle": "A Fallen Spark, Temporary Miracles, and Finding Direction",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A POCKET FULL OF LIGHT",
+      "prose": "On the second night of Yule, twelve-year-old Oliver reached into his coat pocket for a chestnut and found a tiny, warm point of light shaped like a star. Above Shepherd's Hill, a single missing speck darkened the northern constellation.<br/><br/>His grandmother examined the glowing spark and warned him that he had borrowed something that belonged in the sky."
+    },
+    {
+      "title": "02 // TEMPORARY MIRACLES",
+      "prose": "Before returning it, Oliver carried the star around his village to fix everyday troubles—repairing the miller's broken wheel, evening out the baker's oven, and sealing a leaky school roof.<br/><br/>Yet every fix worked for only a couple of days before breaking down again, leaving Oliver frustrated that magic acted merely like a temporary pause."
+    },
+    {
+      "title": "03 // WHAT STARS ARE FOR",
+      "prose": "During a fierce Seventh-Night snowstorm, Oliver noticed the star had grown faint and small from overuse. Over warm tea, his grandmother explained that stars aren't meant to carry travelers or solve darkness.<br/><br/>Instead, stars offer direction—giving people a glimpse of what is possible so they can find their own way."
+    },
+    {
+      "title": "04 // RETURNING THE LIGHT",
+      "prose": "Once the storm cleared, Oliver climbed Shepherd's Hill and let the faint star float back into its rightful place in the northern sky.<br/><br/>The next morning, inspired by what they had glimpsed, the miller, baker, and neighbors worked side by side to rebuild everything properly—and Oliver smiled, knowing he had only borrowed the star's light."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "CELESTIAL DIRECTION",
+      "text": "'Stars don't carry travelers. They don't sail ships. They don't climb mountains. They simply help people find their own way.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "SEVENTH NIGHT // HEARTHSIDE",
+      "messages": [
+        {
+          "sender": "OLIVER",
+          "message": "The star is growing dimmer every time I use it, and none of the fixes stay.",
+          "time": "21:14:08",
+          "align_right": false
+        },
+        {
+          "sender": "GRANDMOTHER",
+          "message": "It never fixed the mill, Oliver—it gave the miller time to see how to mend it himself.",
+          "time": "21:14:42",
+          "align_right": true
+        },
+        {
+          "sender": "OLIVER",
+          "message": "Then tomorrow night, as soon as the storm clears, I'm taking it back to Shepherd's Hill.",
+          "time": "21:15:05",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 11,
+  "story_id": "Christmas_11x36",
+  "file_tag": "Christmas_11-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE MAP OF<br/>FORGOTTEN WONDERS",
+    "subtitle": "A Shifting Parchment, Eleven Miracles, and a Summit View",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A BLANK PARCHMENT",
+      "prose": "At seventy-three, Elias Thorn was the last cartographer in Everwinter, living in a world people believed had already been fully mapped. On the first night of Yule, an unmarked parcel delivered a blank yellow parchment to his workshop.<br/><br/>By morning, an unfamiliar coastline appeared beneath the words THE FIRST WONDER—guiding Elias to a northern cliff where a silver waterfall flowed gracefully upward into the sky before vanishing at sunset."
+    },
+    {
+      "title": "02 // ELEVEN DAYS OF MIRACLES",
+      "prose": "Every night at midnight, the map redrew itself to reveal another temporary miracle: snowflakes blooming like flowers, a lake reflecting tomorrow, trees bearing glowing stars, and a shadow bridge over a canyon of light.<br/><br/>Yet the drawn parchment shrank smaller each day, warning Elias that time was running out before the final wonder."
+    },
+    {
+      "title": "03 // THE STONE AT WHITE CROWN",
+      "prose": "For the final wonder, the map pointed up storm-battered White Crown peak. Reaching the summit through ice and wind, Elias found no magic—only snow, sky, and a gray stone carved with one word: TURN.<br/><br/>Turning around, he beheld the entire winter world glittering in gold beneath drifting clouds, realizing the eleven miracles had trained him to see the ordinary world with fresh eyes."
+    },
+    {
+      "title": "04 // THE MOST ACCURATE MAP",
+      "prose": "At midnight, the last fragment of ink revealed one final truth before fading forever: A MAP CANNOT CREATE WONDER. IT CAN ONLY HELP YOU FIND IT.<br/><br/>Years later, Elias kept the completely blank parchment framed in his workshop—calling it the most accurate map he owned."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "THE FINAL INSCRIPTION",
+      "text": "'A map cannot create wonder. It can only help you find it.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "WHITE CROWN SUMMIT // DUSK",
+      "messages": [
+        {
+          "sender": "ELIAS",
+          "message": "Eleven days of impossible miracles—and at the top of White Crown, there's nothing here.",
+          "time": "15:42:10",
+          "align_right": false
+        },
+        {
+          "sender": "CARVED STONE",
+          "message": "TURN.",
+          "time": "15:42:45",
+          "align_right": true
+        },
+        {
+          "sender": "ELIAS",
+          "message": "The mountains, the rivers, the golden snow... the world itself was the twelfth wonder all along.",
+          "time": "15:44:02",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 12,
+  "story_id": "Christmas_12x36",
+  "file_tag": "Christmas_12-36",
+  "cover": {
+    "badge": "12 Wonders of Yule // [Set 2] VOL. 01",
+    "title": "THE HEARTH THAT<br/>REMEMBERED SMOKE",
+    "subtitle": "A Jammed Flue, a Silver-Blue Ember, and a Blacksmith's Choice",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // ORDINARY WINTER PROBLEM",
+      "prose": "During the fiercest blizzard of Yule, a rusted iron damper jammed shut inside Frosthaven's town hall chimney—leaving forty-two displaced families shivering in the dark without any safe way to light a fire.<br/><br/>Seventeen-year-old apprentice blacksmith Rowan Hale tried every mallet and pry bar in his forge, but the heavy iron plate refused to budge."
+    },
+    {
+      "title": "02 // MAGIC APPEARS",
+      "prose": "Sweeping spilled soot from the flagstones, Rowan found a single silver-blue ember floating inside the cold grate without burning his hand.<br/><br/>A musical whisper drifted from the flame, revealing it would ignore split oak logs and ignite only when fed something its keeper truly hated to lose."
+    },
+    {
+      "title": "03 // MORAL CHOICE",
+      "prose": "Watching a shivering widow cradle a sleeping baby across the drafty room, Rowan pulled out his late father's hand-forged steel compass—his only heirloom and the tool required for his spring journeyman test.<br/><br/>Choosing his neighbors over his own future, Rowan laid the compass straight onto the silver-blue spark."
+    },
+    {
+      "title": "04 // WONDER REVEALED",
+      "prose": "Instantly, the silver ember blossomed into roaring golden warmth scented with cedar, cinnamon, and summer sun—heating the entire hall until dawn without a single wisp of smoke.<br/><br/>Though the compass vanished, every coal glowed with a faint compass-rose shimmer, reminding Rowan that kindness is always true north."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "THE HEARTH'S BARGAIN",
+      "text": "'One spark holds warmth enough for all—if fed not with timber, but with what you are willing to give up.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "FROSTHAVEN TOWN HALL // 21:40",
+      "messages": [
+        {
+          "sender": "ROWAN",
+          "message": "The damper is rusted solid—if we light logs in this grate, the hall will fill with smoke in minutes.",
+          "time": "21:40:12",
+          "align_right": false
+        },
+        {
+          "sender": "SILVER EMBER",
+          "message": "Lay down the timber. Feed me what you cannot bear to lose, and I will give you smoke-free sun.",
+          "time": "21:40:44",
+          "align_right": true
+        },
+        {
+          "sender": "ROWAN",
+          "message": "Take my father's compass, then—just keep everyone warm until the storm breaks.",
+          "time": "21:41:19",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 13,
+  "story_id": "Christmas_13x36",
+  "file_tag": "Christmas_13-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE CHRISTMAS PUPPY WHO<br/>CHOSE THE WRONG HOUSE",
+    "subtitle": "Four Breakfast Houses, a Stitched Collar, and a Christmas Eve Reunion",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A VERY CONFIDENT GUEST",
+      "prose": "Three days before Christmas, a small golden-brown puppy appeared on Mrs. Harper's snowy welcome mat and walked right inside as though he owned the place. Meanwhile, the Wilson family searched Pine Ridge after their new pup slipped through a storm-blown gate.<br/><br/>By Thursday, the puppy had collected breakfast and bacon from four separate houses, acting less like a stray and more like a tiny mayor inspecting his town."
+    },
+    {
+      "title": "02 // STITCHED INTO THE COLLAR",
+      "prose": "Though the puppy wore no tag, Clara Bennett spotted tiny letters embroidered inside his collar: FINN.<br/><br/>The Pine Ridge Gazette printed his photo—noting he answered to both Finn and treats—and by morning the Wilsons saw the news, hoping he would still remember them."
+    },
+    {
+      "title": "03 // THE TOWN SQUARE REUNION",
+      "prose": "On Christmas Eve, half the town gathered in the square for the tree-lighting alongside Finn. When ten-year-old Emma Wilson pushed through the crowd and called his name, the puppy froze—then launched himself straight into her arms.<br/><br/>Applause and happy tears filled the snowy square as Finn licked Emma and everyone nearby."
+    },
+    {
+      "title": "04 // LOVED BY AN ENTIRE TOWN",
+      "prose": "When Emma reminded Finn not to visit random houses, the puppy trotted straight over to Mrs. Harper and received a cookie.<br/><br/>Sitting proudly between Emma and Mrs. Harper beneath the Christmas tree lights, Finn curled happily at Emma's feet—home again with a whole town of friends."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "PINE RIDGE GAZETTE NOTICE",
+      "text": "'FOUND: VERY FRIENDLY PUPPY — ANSWERS TO FINN — ALSO ANSWERS TO TREATS.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "PINE RIDGE SQUARE // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "EMMA WILSON",
+          "message": "Finn! You scared us—you can't just wander around visiting random houses.",
+          "time": "19:18:10",
+          "align_right": false
+        },
+        {
+          "sender": "MRS. HARPER",
+          "message": "He's had breakfast at four homes this week! Have a cookie, Finn.",
+          "time": "19:18:34",
+          "align_right": true
+        },
+        {
+          "sender": "EMMA WILSON",
+          "message": "Okay, maybe I understand why he didn't mind getting lost!",
+          "time": "19:18:52",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 14,
+  "story_id": "Christmas_14x36",
+  "file_tag": "Christmas_14-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE REINDEER<br/>NOBODY ORDERED",
+    "subtitle": "A Tree-Lot Mystery, a Forgotten Camp, and a Holiday Promise",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // AN UNEXPECTED VISITOR",
+      "prose": "At 6:45 a.m. on December twentieth, Hank Turner found a real, live reindeer calmly chewing among the Fraser firs in his Pine Ridge tree lot.<br/><br/>Friendly toward children and fond of carrots and apples—though politely refusing celery—the mysterious guest baffled Mayor Patterson and the entire town."
+    },
+    {
+      "title": "02 // THE NORTH STAR CLASP",
+      "prose": "Hank spotted a leather collar stamped NORTH STAR RETREAT, which Grandma Betty matched to a thirty-year-old festival photograph.<br/><br/>Resident Eleanor Brooks recognized the name as a forgotten children's Christmas camp that once kept its own reindeer herd decades earlier."
+    },
+    {
+      "title": "03 // CHRISTMAS EVE REUNION",
+      "prose": "By Christmas Eve, the town had nicknamed the celebrity visitor Rudolph—until Sarah North pulled into the lot and the reindeer trotted straight to her.<br/><br/>Sarah revealed his name was Atlas and that he had wandered two counties away through a storm-broken fence at her family's wildlife preserve."
+    },
+    {
+      "title": "04 // WHERE HE WAS SUPPOSED TO GO",
+      "prose": "Seeing how much Pine Ridge loved Atlas, Sarah promised to return next Christmas to revive her grandfather's dream of sharing the old camp tradition.<br/><br/>As the trailer rolled away, Grandma Betty smiled—sure that Christmas had sent Atlas right where he belonged."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "COLLAR CLASP INSCRIPTION",
+      "text": "'NORTH STAR RETREAT' — Preserving the bloodlines of a forgotten children's Christmas camp."
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "TURNER'S TREE LOT // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "HANK TURNER",
+          "message": "Three days in a Christmas tree lot—any idea why Atlas walked all the way here?",
+          "time": "12:22:15",
+          "align_right": false
+        },
+        {
+          "sender": "SARAH NORTH",
+          "message": "No idea—but my grandfather always wanted to bring back the old camp tradition, and I think Atlas found the right place.",
+          "time": "12:22:48",
+          "align_right": true
+        },
+        {
+          "sender": "GRANDMA BETTY",
+          "message": "Christmas sent him exactly where he was supposed to go.",
+          "time": "12:23:19",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 15,
+  "story_id": "Christmas_15x36",
+  "file_tag": "Christmas_15-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE CAT WHO SAVED<br/>CHRISTMAS DINNER",
+    "subtitle": "Stolen Socks, a Kitchen Cabinet, and an Unlikely Holiday Hero",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // CURIOUS AND ENERGETIC",
+      "prose": "Margaret Dawson's rescue cat Oliver was notorious for stealing socks, opening cabinets, and terrorizing Christmas tinsel.<br/><br/>With the whole family arriving for Christmas Eve dinner and the turkey roasting in the oven, Oliver patrolled the house like an official inspector."
+    },
+    {
+      "title": "02 // TROUBLE BENEATH THE SINK",
+      "prose": "Suddenly, Oliver froze in the kitchen and scratched furiously at the cabinet beneath the sink.<br/><br/>When the twins opened the door and Oliver squeezed inside, everyone heard a faint hiss and smelled gas leaking from behind the wall."
+    },
+    {
+      "title": "03 // CAPTAIN OLIVER",
+      "prose": "A gas technician rushed over, repaired the worsening pipe leak, and credited Oliver with preventing a far worse disaster.<br/><br/>Crowned Captain Oliver by the relieved relatives, the cat accepted his new fame—until chasing a ribbon straight into a chair."
+    },
+    {
+      "title": "04 // A FAMILY TRADITION",
+      "prose": "After dinner, Oliver curled peacefully in Margaret's lap while snow fell outside.<br/><br/>On the tree hung a new paper ornament made by the twins—OLIVER SAVED CHRISTMAS DINNER—destined to return every Christmas for years."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "HOMEMADE TREE ORNAMENT",
+      "text": "'OLIVER SAVED CHRISTMAS DINNER' — Hung every year in honor of a mischievous cat with excellent hearing."
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "DAWSON KITCHEN // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "MARGARET",
+          "message": "Oliver, stop scratching at the cabinet under the sink!",
+          "time": "17:42:10",
+          "align_right": false
+        },
+        {
+          "sender": "GAS TECHNICIAN",
+          "message": "Good thing he didn't listen—there's a gas leak right behind that wall. He caught it just in time.",
+          "time": "18:05:33",
+          "align_right": true
+        },
+        {
+          "sender": "THE TWINS",
+          "message": "Captain Oliver saved Christmas dinner!",
+          "time": "18:06:12",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 16,
+  "story_id": "Christmas_16x36",
+  "file_tag": "Christmas_16-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE HORSE WHO KNEW<br/>THE WAY HOME",
+    "subtitle": "A Midnight Blizzard, a Retired Carriage Mare, and Five Miles of Memory",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // AN EMPTY STALL",
+      "prose": "After an overnight snowstorm blew open a barn door in Maple Hollow, Emma Fletcher discovered her twenty-four-year-old retired carriage horse, Willow, had vanished.<br/><br/>Neighbors searched fields and roads on snowmobiles all morning without finding a trace of the beloved mare."
+    },
+    {
+      "title": "02 // WHERE WOULD SHE CHOOSE TO GO?",
+      "prose": "Seven-year-old Lucy Reed asked where Willow would go if she wasn't lost—sparking Emma's memory of the route Willow had pulled carriages along for twenty Christmases.<br/><br/>Riding toward town as the storm eased, Emma spotted faint hoofprints leading down the familiar road."
+    },
+    {
+      "title": "03 // BENEATH THE GIANT TREE",
+      "prose": "In Maple Hollow's town square, standing calmly beside the carriage platform beneath the sparkling giant Christmas tree, was Willow.<br/><br/>The old mare had walked five miles through the storm right back to the spot where she had ended every holiday route for decades."
+    },
+    {
+      "title": "04 // GUEST OF HONOR",
+      "prose": "Two nights later, Willow attended the Christmas Eve tree-lighting as Maple Hollow's guest of honor, surrounded by families, old photos, and extra carrots.<br/><br/>She reminded everyone that home isn't just a barn—it's where your happiest memories live."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "MAPLE HOLLOW MEMORY",
+      "text": "'Home isn't always a barn. Or a house. Or a place on a map. Sometimes home is where your happiest memories live.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "MAPLE HOLLOW SQUARE // DUSK",
+      "messages": [
+        {
+          "sender": "LUCY REED",
+          "message": "If Willow wasn't lost, where would she choose to go?",
+          "time": "14:15:10",
+          "align_right": false
+        },
+        {
+          "sender": "EMMA FLETCHER",
+          "message": "Found her! She walked five miles straight to the carriage platform under the town square Christmas tree.",
+          "time": "16:48:22",
+          "align_right": true
+        },
+        {
+          "sender": "MAYOR CARTER",
+          "message": "Then on Christmas Eve, Willow stands right beside that tree as our guest of honor.",
+          "time": "17:30:05",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 17,
+  "story_id": "Christmas_17x36",
+  "file_tag": "Christmas_17-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE CHRISTMAS<br/>CROW",
+    "subtitle": "Windowsill Trinkets, an Oak-Tree Hoard, and a Lost Letter",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // TREASURES ON THE SILL",
+      "prose": "With his father stationed overseas, twelve-year-old Noah Turner found Christmas quieter than it used to be—until a black crow he named Nicholas began tapping twice on his window each morning to leave buttons, keys, and marbles.<br/><br/>The daily trinkets quickly became the highlight of Noah's holiday."
+    },
+    {
+      "title": "02 // THE OAK TREE COLLECTION",
+      "prose": "Following Nicholas to an old oak tree at the edge of the park, Noah discovered a hidden hoard of hundreds of shiny keepsakes.<br/><br/>Among the coins and ribbons lay a silver military challenge coin like his father's, reminding Noah that objects matter for the memories attached to them."
+    },
+    {
+      "title": "03 // CHRISTMAS EVE DELIVERY",
+      "prose": "On Christmas Eve morning, Nicholas arrived carrying a real envelope in his beak.<br/><br/>Inside was a heartfelt letter from Noah's father that had been misdelivered to their old cabin mailbox—where Noah's mother had spotted Nicholas guarding it."
+    },
+    {
+      "title": "04 // A GIFT FOR A FRIEND",
+      "prose": "On Christmas afternoon, Noah walked back to the oak tree and placed a shiny silver ornament beside the crow's collection.<br/><br/>Watching from a branch above, Nicholas inspected the gift with clear approval as snow drifted softly through the park."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "NOTE INSIDE THE ENVELOPE",
+      "text": "'Your father mailed the letter weeks ago. It accidentally ended up in our old mailbox at the cabin. Guess who found it when I went looking yesterday?'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "NOAH'S WINDOW // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "NICHOLAS THE CROW",
+          "message": "*Tap. Tap.* (Drops an envelope onto the snowy windowsill)",
+          "time": "08:12:04",
+          "align_right": true
+        },
+        {
+          "sender": "NOAH TURNER",
+          "message": "It's Dad's handwriting! Mom found you guarding our old cabin mailbox!",
+          "time": "08:13:20",
+          "align_right": false
+        },
+        {
+          "sender": "NOAH TURNER",
+          "message": "Thank you, Nicholas—meet you by the oak tree tomorrow with a shiny ornament.",
+          "time": "08:14:05",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 18,
+  "story_id": "Christmas_18x36",
+  "file_tag": "Christmas_18-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE CHRISTMAS GOAT<br/>ON THE ROOF",
+    "subtitle": "A Barn-Roof Spectacle, a Faded Baby Blanket, and a Village Market",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // ROOFTOP DINING AT 8:14 A.M.",
+      "prose": "At 8:14 a.m. on Christmas Eve, Waffles the goat climbed onto the roof of the Nolans' red feed barn outside Cedar Hollow—drawing half the town, a hot-chocolate stand, and a local reporter.<br/><br/>Ignoring ladders and treat buckets, Waffles chewed calmly on the ridge while neighboring goats began climbing hay wagons and woodpiles."
+    },
+    {
+      "title": "02 // THE BABY BLANKET",
+      "prose": "As snow began drifting, twelve-year-old volunteer Ava Parker spread Waffles' worn red baby blanket across the yard.<br/><br/>Stopping mid-chew, Waffles descended via a hidden stack of hay bales beside the barn and curled straight onto his blanket to roaring applause."
+    },
+    {
+      "title": "03 // THE ROOFTOP GOAT ROLL",
+      "prose": "That night, Waffles reigned over the Cedar Hollow Christmas Market, inspiring a local baker to debut The Rooftop Goat Roll.<br/><br/>Sitting beside him, Ava knew Waffles hadn't wanted fame—he simply loved high places for the view."
+    },
+    {
+      "title": "04 // A STORY WORTH TELLING",
+      "prose": "Years later, Cedar Hollow residents forgot what gifts they unwrapped that Christmas, but everyone remembered Waffles—the spectacle that inspired a town goat emergency response plan.<br/><br/>Beneath glowing lights, one curious goat turned an ordinary morning into a lasting holiday legend."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "CEDAR HOLLOW BAKERY SPECIAL",
+      "text": "'The Rooftop Goat Roll' — Baked fresh for Christmas Eve in honor of Waffles' high-altitude adventure."
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "NOLAN FARM YARD // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "BEN NOLAN",
+          "message": "He won't come down for the ladder or the treat bucket—what are you bringing out of the barn, Ava?",
+          "time": "13:10:08",
+          "align_right": false
+        },
+        {
+          "sender": "AVA PARKER",
+          "message": "Waffles' old red baby blanket. Watch what happens when I lay it in the snow.",
+          "time": "13:11:02",
+          "align_right": true
+        },
+        {
+          "sender": "SARAH NOLAN",
+          "message": "Look! He's coming down the hay bales—and curling right up on it!",
+          "time": "13:12:15",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 19,
+  "story_id": "Christmas_19x36",
+  "file_tag": "Christmas_19-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE DOG WHO<br/>DELIVERED CHRISTMAS",
+    "subtitle": "A Lonely Morning, a Retired Mail Route, and a Stack of Cards",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A QUIET CHRISTMAS EVE",
+      "prose": "Fourteen years after retiring from a forty-two-year mail route, widower George Whitaker woke to a quiet, snowy Christmas Eve on Cedar Street.<br/><br/>Sensing his loneliness, his twelve-year-old golden retriever Murphy barked at the front door until George put on his coat and followed him outside."
+    },
+    {
+      "title": "02 // THE OLD MAIL ROUTE",
+      "prose": "Skipping the park, Murphy led George down Cedar Street straight to the Miller house—the first stop on his old mail route.<br/><br/>Door by door, Murphy guided George to former customers and old friends, remembering every porch and mailbox from years past."
+    },
+    {
+      "title": "03 // A NEIGHBORHOOD PROCESSION",
+      "prose": "As word spread that George was walking his route again, neighbors joined in with hot chocolate and cookies.<br/><br/>At sunset, they reached the final yellow house where Mrs. Reynolds—a close friend of George's late wife—greeted him with hugs and happy tears."
+    },
+    {
+      "title": "04 // TINY DELIVERIES",
+      "prose": "Back home that evening, George set a stack of handwritten Christmas cards from his neighbors onto his table.<br/><br/>Scratching Murphy's ears, he smiled—reminded that the lives he had touched over forty-two years had never forgotten him."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "CEDAR STREET ROUTE",
+      "text": "'Not delivering mail. Just delivering himself—and returning home with a stack of Christmas cards.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "CEDAR STREET // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "GEORGE WHITAKER",
+          "message": "Murphy, this isn't the way to the park—why are we sitting on Mrs. Miller's porch?",
+          "time": "13:18:10",
+          "align_right": false
+        },
+        {
+          "sender": "MRS. MILLER",
+          "message": "George! Merry Christmas—come inside and tell me everything!",
+          "time": "13:18:45",
+          "align_right": true
+        },
+        {
+          "sender": "GEORGE WHITAKER",
+          "message": "You remembered the whole route, boy. Good route today.",
+          "time": "17:45:12",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 20,
+  "story_id": "Christmas_20x36",
+  "file_tag": "Christmas_20-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE RABBIT IN THE<br/>NATIVITY SCENE",
+    "subtitle": "A Loose Latch, a Live Microphone, and an Unscripted Cast Member",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // FIFTEEN MINUTES TO CURTAIN",
+      "prose": "Fifteen minutes before St. Matthew's Christmas pageant, eight-year-old Lily Chen's rabbit Juniper nudged open her carrier latch and slipped out.<br/><br/>While volunteers searched classrooms and hallways, Juniper hopped straight into the church's hay-filled Nativity stable and fell fast asleep."
+    },
+    {
+      "title": "02 // LIVE MICROPHONE",
+      "prose": "During the third scene, Lily spotted movement in the hay and accidentally whispered 'Oh no' into a live microphone.<br/><br/>Three hundred people turned just as Juniper woke up, yawned, and emerged from the stable to shouts of 'A bunny!'"
+    },
+    {
+      "title": "03 // AN UNSCRIPTED CAST MEMBER",
+      "prose": "Ignoring volunteers trying to retrieve her, Juniper hopped past startled shepherds and wise men and settled right beside the manger.<br/><br/>Crouching beside her pet, Lily told Pastor Williams, 'It's okay—she likes the stable.'"
+    },
+    {
+      "title": "04 // STEALING THE SHOW",
+      "prose": "Laughing warmly, Pastor Williams declared, 'It's Christmas—the rabbit can stay,' earning thunderous applause.<br/><br/>While angels forgot lines and a wise man lost a sandal, Juniper sat calmly beside the manger all night and stole the show."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "ST. MATTHEW'S PAGEANT RULING",
+      "text": "'You know what? It's Christmas. The rabbit can stay.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "ST. MATTHEW'S SANCTUARY // 19:22",
+      "messages": [
+        {
+          "sender": "LILY CHEN",
+          "message": "(Into live mic) Oh no... Juniper's inside the Nativity stable!",
+          "time": "19:22:05",
+          "align_right": false
+        },
+        {
+          "sender": "PASTOR WILLIAMS",
+          "message": "Well, rabbits aren't traditionally in the story—but it's Christmas. The rabbit can stay.",
+          "time": "19:23:14",
+          "align_right": true
+        },
+        {
+          "sender": "LILY CHEN",
+          "message": "She's already behaving better than the wise men!",
+          "time": "19:23:40",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 21,
+  "story_id": "Christmas_21x36",
+  "file_tag": "Christmas_21-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE SEAL WHO<br/>FOLLOWED THE LIGHTS",
+    "subtitle": "A Lighthouse Star, a Winter Blackout, and an Evening Appointment",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // THE STAR BELOW THE BEACON",
+      "prose": "Solitary lighthouse keeper Thomas Reed lit a Christmas star below his tower beacon every December dusk.<br/><br/>Soon a curious harbor seal began surfacing beneath the cliff at the exact same hour each evening, turning Thomas's quiet nights into a shared routine."
+    },
+    {
+      "title": "02 // THE NIGHT THE LIGHT FAILED",
+      "prose": "During a violent winter storm, a failed relay plunged both the beacon and the Christmas star into darkness.<br/><br/>Stepping outside mid-repair, Thomas saw the seal still floating in the rough sea below—waiting faithfully for the light to return."
+    },
+    {
+      "title": "03 // CHRISTMAS EVE APPOINTMENT",
+      "prose": "Working all day on Christmas Eve, Thomas restored the lighthouse circuits just before sunset.<br/><br/>As golden starlight spilled across the calm harbor, Thomas looked down from the balcony to find the seal already waiting."
+    },
+    {
+      "title": "04 // A GIFT FROM THE TIDE",
+      "prose": "On Christmas morning, Thomas found a smooth piece of green sea glass on the rocks below and set it beside his logbook.<br/><br/>All winter long, Thomas lit the star and the seal surfaced—neither missing an appointment."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "LIGHTHOUSE LOGBOOK KEEPSAKE",
+      "text": "'A smooth piece of green sea glass—a reminder not of the storm, but of companionship.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "LIGHTHOUSE GALLERY // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "THOMAS REED",
+          "message": "Sorry about last night's relay failure—got the Christmas star shining again right at sunset.",
+          "time": "16:38:10",
+          "align_right": false
+        },
+        {
+          "sender": "HARBOR SEAL",
+          "message": "*Bobs peacefully in the golden reflection below the cliff*",
+          "time": "16:38:30",
+          "align_right": true
+        },
+        {
+          "sender": "THOMAS REED",
+          "message": "Same time tomorrow, then. Merry Christmas.",
+          "time": "16:39:02",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 22,
+  "story_id": "Christmas_22x36",
+  "file_tag": "Christmas_22-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE DONKEY WHO<br/>REFUSED TO LEAVE",
+    "subtitle": "A Quiet Grieving Farm, a Stray Caretaker, and a January Farewell",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A SILENT WATCHER",
+      "prose": "Three months after Hannah Mercer's father passed away, a quiet sadness hung over the family's generational Christmas tree farm.<br/><br/>One Tuesday at sunset, an unclaimed gray donkey appeared among the rows of pine and fir—standing watch day after day without ever wandering off."
+    },
+    {
+      "title": "02 // MAKING ROUNDS",
+      "prose": "Fed carrots by Caleb and given a warm shed blanket by Hannah's mother, the donkey greeted visiting families like a gentle farm caretaker.<br/><br/>Customers assumed he was part of the holiday tradition, and the Mercers stopped correcting them."
+    },
+    {
+      "title": "03 // COMFORTABLE SILENCE",
+      "prose": "During Christmas week, Hannah found her mother sitting peacefully beside the donkey in the snow.<br/><br/>When she remarked that Hannah's father would have loved him, mother and daughter shared their first genuine laugh in months."
+    },
+    {
+      "title": "04 // WHERE HE WAS NEEDED",
+      "prose": "Nicknamed Walter by New Year's Day, the donkey disappeared just as quietly one cold January morning.<br/><br/>Watching the sunset over the trees, Hannah's mother knew he had never been lost—he had simply stopped where he was needed."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "MERCER FARM REFLECTION",
+      "text": "'I don't think he was lost. I think he stopped where he was needed.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "MERCER CHRISTMAS TREE FARM // DUSK",
+      "messages": [
+        {
+          "sender": "HANNAH MERCER",
+          "message": "You've been sitting out here beside Walter all afternoon—what were you thinking about?",
+          "time": "16:15:10",
+          "align_right": false
+        },
+        {
+          "sender": "HANNAH'S MOTHER",
+          "message": "Your father. He would've liked the donkey.",
+          "time": "16:15:38",
+          "align_right": true
+        },
+        {
+          "sender": "HANNAH'S MOTHER",
+          "message": "And now that he's gone this January morning... I think he simply stopped where he was needed.",
+          "time": "08:42:12",
+          "align_right": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 23,
+  "story_id": "Christmas_23x36",
+  "file_tag": "Christmas_23-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE OWL IN THE<br/>CHRISTMAS TREE LOT",
+    "subtitle": "A Burned-Out Nurse, an Exhausted Snowy Owl, and a Christmas Eve Flight",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // NIGHT SHIFT AT EVERGREEN PINES",
+      "prose": "After eight stressful years as an ER nurse, Noah Briggs took the quiet night shift at Evergreen Pines tree farm.<br/><br/>Four nights before Christmas, he spotted an exhausted snowy owl perched motionless on a low fir branch and stayed beside her until wildlife rescuers arrived at dawn."
+    },
+    {
+      "title": "02 // A CARETAKER OF QUIET",
+      "prose": "Placed in a temporary recovery enclosure at the edge of the farm, the owl slowly regained her strength under Noah's gentle care.<br/><br/>During his nightly rounds, Noah found himself speaking aloud to her—breaking through months of quiet isolation."
+    },
+    {
+      "title": "03 // CHRISTMAS EVE FLIGHT",
+      "prose": "On Christmas Eve, Noah found the enclosure door swinging open in the wind—and looked up to see the owl perched atop the tallest tree on the farm.<br/><br/>Healed and ready, she spread her massive white wings and glided silently into the snowy night."
+    },
+    {
+      "title": "04 // A WHITE FEATHER",
+      "prose": "On Christmas morning, Noah found a single white feather resting on the fence beside the enclosure and tucked it into his coat pocket.<br/><br/>Opening the tree lot to laughing families, he smiled toward the winter sky, reminded of quiet strength and hope."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "EVERGREEN PINES KEEPSAKE",
+      "text": "'A single white feather resting on the fence—a reminder of strength, wonder, and hope.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "EVERGREEN PINES // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "NOAH BRIGGS",
+          "message": "The enclosure door blew open—she's perched right at the crown of the tallest fir tree.",
+          "time": "22:15:10",
+          "align_right": false
+        },
+        {
+          "sender": "SNOWY OWL",
+          "message": "*Spreads her white wings silently and glides off into the falling snow*",
+          "time": "22:15:48",
+          "align_right": true
+        },
+        {
+          "sender": "NOAH BRIGGS",
+          "message": "Fly safe. Thank you for the company.",
+          "time": "22:16:05",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 24,
+  "story_id": "Christmas_24x36",
+  "file_tag": "Christmas_24-36",
+  "cover": {
+    "badge": "12 Tails of Christmas // [Set 2] VOL. 02",
+    "title": "THE WHALE SONG<br/>OF CHRISTMAS",
+    "subtitle": "A Midnight Hydrophone Signal, a Grandmother's Lullaby, and an Ocean Mystery",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // VOICES IN THE DEEP",
+      "prose": "Working a lonely Christmas Eve watch at a remote northern marine acoustic station, Mara Jensen picked up an extraordinary whale song on her hydrophones just after midnight.<br/><br/>Unlike any cataloged call, the melody evolved continuously without repeating—haunting, layered, and completely unfamiliar."
+    },
+    {
+      "title": "02 // A LULLABY FROM LONG AGO",
+      "prose": "Listening all Christmas Day as snow fell outside, Mara caught herself humming along—and froze.<br/><br/>The melody mirrored a private, unrecorded Christmas lullaby her grandmother used to play on the piano twenty years earlier."
+    },
+    {
+      "title": "03 // THE SOLITARY HUMPBACK",
+      "prose": "Three days later, a research vessel tracked the singer to an older, solitary humpback whale lingering slowly along the northern coast.<br/><br/>For nearly a week the whale sang almost nonstop before gradually drifting out into the open sea."
+    },
+    {
+      "title": "04 // THE CHRISTMAS SONG",
+      "prose": "Unsolved by acoustic researchers and simply titled The Christmas Song, the recording became a quiet legend.<br/><br/>Every Christmas Eve into retirement, Mara played it once—grateful for a forty-ton singer that brought childhood memories home across the ocean."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "MARINE ACOUSTIC ARCHIVE",
+      "text": "'The Christmas Song' — Recorded just after midnight on Christmas Eve; unsolved, unrepeated, and carried across the winter sea."
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "NORTHERN COAST STATION // CHRISTMAS DAY",
+      "messages": [
+        {
+          "sender": "MARA JENSEN",
+          "message": "Log entry 00:14: Unidentified humpback vocalization—non-repeating, deeply melodic, zero database matches.",
+          "time": "00:14:22",
+          "align_right": false
+        },
+        {
+          "sender": "RESEARCH VESSEL",
+          "message": "We've spotted the singer—an older solitary humpback lingering right off the northern shelf.",
+          "time": "14:10:05",
+          "align_right": true
+        },
+        {
+          "sender": "MARA JENSEN",
+          "message": "Archiving under 'The Christmas Song.' Some mysteries aren't meant to be solved.",
+          "time": "18:45:30",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 25,
+  "story_id": "Christmas_25x36",
+  "file_tag": "Christmas_25-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE CHRISTMAS<br/>CLOCK MYSTERY",
+    "subtitle": "An Empty Pedestal, Five Envelopes, and a Forgotten Town Tradition",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // THE EMPTY PEDESTAL",
+      "prose": "When Pine Ridge's beloved seventy-year-old brass Christmas Clock vanished from its town-square pedestal, Gazette reporter Clara Bennett launched an investigation.<br/><br/>Beside the pedestal she found an envelope reading 'Christmas cannot begin until the clock returns'—signed with a sketch of a bell."
+    },
+    {
+      "title": "02 // BELLS, BOOKS & CAMERAS",
+      "prose": "Clara trailed envelopes from the train station's brass bell to the Pine Ridge Library and Daniel Hart's photography studio.<br/><br/>Enlarging a vintage photo revealed a 1954 Founders Society plaque, leading her straight to the historical museum."
+    },
+    {
+      "title": "03 // WHERE CHRISTMAS BEGAN",
+      "prose": "With half of Pine Ridge following her lead, Clara decoded the museum's final riddle pointing to historic Evergreen Hall.<br/><br/>Beneath a red velvet cloth beside the hall's giant tree stood the Christmas Clock, polished and unharmed."
+    },
+    {
+      "title": "04 // A TRADITION REBORN",
+      "prose": "Eighty-six-year-old historian Mr. Whitaker admitted he had staged the mystery to revive an old Christmas Eve town scavenger hunt.<br/><br/>Returned to the square, the clock chimed twelve times at midnight over a delighted, reunited community."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "CLUE #01 // TOWN SQUARE",
+      "text": "'Christmas cannot begin until the clock returns.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "EVERGREEN HALL // PINE RIDGE",
+      "messages": [
+        {
+          "sender": "CLARA BENNETT",
+          "message": "Found it under the red velvet cloth! Who set up this whole scavenger hunt?",
+          "time": "16:20:10",
+          "align_right": false
+        },
+        {
+          "sender": "MR. WHITAKER",
+          "message": "I did. People used to follow clues across town every Christmas Eve—I wanted everyone to remember.",
+          "time": "16:20:45",
+          "align_right": true
+        },
+        {
+          "sender": "MAYOR PATTERSON",
+          "message": "You realize you technically stole a clock, Mr. Whitaker.",
+          "time": "16:21:12",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 26,
+  "story_id": "Christmas_26x36",
+  "file_tag": "Christmas_26-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE CASE OF THE MISSING<br/>GINGERBREAD CHAMPION",
+    "subtitle": "A Crumb-Free Table, Red Gumdrops, and an Overprotective Scavenger Hunt",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A CRUMB-FREE SCENE",
+      "prose": "At 9:12 a.m., Emily Ross's elaborate gingerbread village vanished from Dunmore's annual championship without leaving a single crumb behind.<br/><br/>Twelve-year-old sleuth Sophie Sánchez volunteered to investigate, stepping into a hall packed with fiercely competitive bakers."
+    },
+    {
+      "title": "02 // THE RED GUMDROP TRAIL",
+      "prose": "After clearing early arrival Harold Jenkins—who was merely sampling entries—Sophie spotted a stray red gumdrop beneath Emily's green-gumdrop display.<br/><br/>With Mayor Anderson and Grandma Betty following close behind, she traced the candy trail into the community-center kitchen."
+    },
+    {
+      "title": "03 // UP IN THE LOFT",
+      "prose": "On the kitchen counter rested a peppermint candy paired with a handwritten note reading 'LOOK HIGHER.'<br/><br/>Climbing a ladder to the wall's storage loft, Sophie found the missing gingerbread village sitting completely intact."
+    },
+    {
+      "title": "04 // THE SECURITY TEAM",
+      "prose": "Prompted by eight-year-old Lucy Castillo, ten-year-old Ethan Miller confessed he hid the village and left clues so no rival could ruin it.<br/><br/>Returned to the floor, Emily's village won first place—and a sign honoring its survival of 'The Great Gingerbread Heist.'"
+    }
+  ],
+  "callouts": [
+    {
+      "title": "KITCHEN CLUE // PEPPERMINT NOTE",
+      "text": "'LOOK HIGHER'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "COMMUNITY CENTER // DUNMORE",
+      "messages": [
+        {
+          "sender": "SOPHIE SÁNCHEZ",
+          "message": "I found it in the kitchen storage loft! Not a single candy cane out of place.",
+          "time": "09:42:15",
+          "align_right": false
+        },
+        {
+          "sender": "ETHAN MILLER",
+          "message": "I wasn't stealing it! I heard people say Emily was going to win, and I didn't want anybody to break it.",
+          "time": "09:42:50",
+          "align_right": true
+        },
+        {
+          "sender": "EMILY ROSS",
+          "message": "You were protecting it? Thank you—and I'd like to thank my new security team!",
+          "time": "09:43:22",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 27,
+  "story_id": "Christmas_27x36",
+  "file_tag": "Christmas_27-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE MYSTERY OF THE<br/>SILENT CAROLERS",
+    "subtitle": "Thirty Seconds of Quiet, Penciled Addresses, and a Fifty-Year-Old Promise",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // THIRTY SECONDS OF SILENCE",
+      "prose": "Carolers wearing festive scarves appeared at Brampton homes, stood silently for thirty seconds, and left cards reading 'Some promises are worth remembering.'<br/><br/>Reporter Clara Bennett noticed every recipient was a longtime resident tied to the town's past."
+    },
+    {
+      "title": "02 // THE PENCILED NUMBERS",
+      "prose": "Hidden penciled numbers inside the cards led Clara to twelve founding-family addresses.<br/><br/>In the museum archives, a December 24, 1971 article revealed a blizzard had canceled caroling for those exact twelve families."
+    },
+    {
+      "title": "03 // HEARING THE MEMORY",
+      "prose": "Resident Eleanor Brooks confirmed her late father had been one of the 1971 carolers whose vow to return went unfulfilled.<br/><br/>At the church hall, twenty youth-choir teens admitted they kept silent so people would stop and 'hear the memory.'"
+    },
+    {
+      "title": "04 // FIFTY YEARS OVERDUE",
+      "prose": "On Christmas Eve, the whole town gathered outside the church alongside descendants of the twelve missed households.<br/><br/>Ending days of quiet, the youth choir finally sang into the falling snow, keeping a fifty-year-old promise."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "CAROLER CARD // UNSIGNED MESSAGE",
+      "text": "'Some promises are worth remembering.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "CHURCH HALL // BRAMPTON",
+      "messages": [
+        {
+          "sender": "CLARA BENNETT",
+          "message": "You found the 1971 storm article! Why stand on doorsteps in complete silence though?",
+          "time": "10:15:08",
+          "align_right": false
+        },
+        {
+          "sender": "HANNAH",
+          "message": "People spend all Christmas hearing songs. We wanted them to hear the memory.",
+          "time": "10:15:42",
+          "align_right": true
+        },
+        {
+          "sender": "ELEANOR BROOKS",
+          "message": "My father would be so proud—after fifty years, the promise is finally kept.",
+          "time": "10:16:19",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 28,
+  "story_id": "Christmas_28x36",
+  "file_tag": "Christmas_28-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE CHRISTMAS<br/>ORNAMENT THIEF",
+    "subtitle": "Commemorative Keepsakes, Polite Notes, and a Grandmother's Memories",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // SENTIMENTAL VANISHINGS",
+      "prose": "Seven cherished keepsake ornaments—including Mrs. Alvarez's glass cardinal—vanished from Copperton Christmas trees.<br/><br/>In their place sat neat notes reading 'Borrowed. Not stolen' and 'Christmas memories shouldn't live in boxes.'"
+    },
+    {
+      "title": "02 // DATES ON THE KEEPSAKES",
+      "prose": "Ten-year-old Ethan Miller noticed the missing ornaments bore sequential 1970s dates celebrating town and family milestones.<br/><br/>Museum volunteer records pointed reporter Claire Bendt to seventeen-year-old exhibit assistant Maggie Turner."
+    },
+    {
+      "title": "03 // BORROWING MEMORIES",
+      "prose": "Maggie admitted she borrowed one milestone ornament each night to help her grandmother, who suffered from memory loss, recall past Christmases.<br/><br/>Claire gathered the ornament owners, who welcomed Maggie's story with warmth instead of anger."
+    },
+    {
+      "title": "04 // CHRISTMAS MEMORIES",
+      "prose": "By Christmas Eve, the Copperton Historical Museum opened 'Christmas Memories of Copperton' featuring the ornaments and their stories.<br/><br/>Maggie walked her grandmother through the exhibit each afternoon, keeping their shared history alive."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "TREE NOTE // MAYOR'S RESIDENCE",
+      "text": "'Borrowed. Not stolen.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "HISTORICAL MUSEUM // COPPERTON",
+      "messages": [
+        {
+          "sender": "CLAIRE BENDT",
+          "message": "I saw your name in the volunteer registry, Maggie. Why take the commemorative ornaments?",
+          "time": "11:05:14",
+          "align_right": false
+        },
+        {
+          "sender": "MAGGIE TURNER",
+          "message": "My grandmother forgets things now, but old ornaments bring her memories back. I was going to return every one.",
+          "time": "11:05:51",
+          "align_right": true
+        },
+        {
+          "sender": "MRS. ALVAREZ",
+          "message": "You could have borrowed my glass cardinal anytime, sweetheart.",
+          "time": "11:06:30",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 29,
+  "story_id": "Christmas_29x36",
+  "file_tag": "Christmas_29-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE MYSTERY OF THE CHRISTMAS<br/>CARD NOBODY SENT",
+    "subtitle": "Personal Holiday Memories, a 1980s Archive, and Unsigned Gifts",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // UNSIGNED MEMORIES",
+      "prose": "Over forty Cinder Creek residents received anonymous locally postmarked Christmas cards recounting accurate childhood holiday memories from decades ago.<br/><br/>Eleanor Brooks, Harold Jenkins, and Mayor Patterson each received a personal story they hadn't thought of in years."
+    },
+    {
+      "title": "02 // THE 1980S ARCHIVE",
+      "prose": "Guided by a vintage parade photo inscribed 'Remembering matters,' reporter Clara Bennett uncovered hundreds of late-1980s memory submissions at the museum.<br/><br/>Retired archivist Arthur Bell smiled knowingly and told her to check the old post office."
+    },
+    {
+      "title": "03 // A GIFT OF MEMORY",
+      "prose": "Inside the old post office storage room, Maggie Turner, Hannah, and eight fellow teen volunteers admitted they sent the cards.<br/><br/>They had researched the archived stories and left the cards unsigned so the spotlight stayed on the residents."
+    },
+    {
+      "title": "04 // REDISCOVERING HISTORY",
+      "prose": "On Christmas Eve, Evergreen Hall hosted a full gallery of the 1980s memory archive alongside photos and letters.<br/><br/>Townspeople gathered beneath twinkling lights to share forgotten stories and celebrate their shared past."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "PHOTO INSCRIPTION // MRS. ALVAREZ'S CARD",
+      "text": "'Remembering matters.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "OLD POST OFFICE // CINDER CREEK",
+      "messages": [
+        {
+          "sender": "CLARA BENNETT",
+          "message": "I found the 1980s memory archive! Why keep all the Christmas cards completely anonymous?",
+          "time": "10:40:12",
+          "align_right": false
+        },
+        {
+          "sender": "HANNAH",
+          "message": "Because the cards weren't supposed to be about us—we just wanted everyone to know their stories still mattered.",
+          "time": "10:40:48",
+          "align_right": true
+        },
+        {
+          "sender": "ELEANOR BROOKS",
+          "message": "Reading about my father carrying me through the snow was the best Christmas gift I could ask for.",
+          "time": "10:41:25",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 30,
+  "story_id": "Christmas_30x36",
+  "file_tag": "Christmas_30-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE CHRISTMAS EVE<br/>TREASURE HUNT",
+    "subtitle": "A Bell-Tower Riddle, a Frozen-Pond Key, and a 1962 Memory Chest",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // PINNED TO THE TREE",
+      "prose": "At 7:03 a.m. on Christmas Eve, an unsigned note pinned to Fairview's town-square tree invited residents to follow clues to a hidden treasure.<br/><br/>Eight-year-old Lucy Alvarez solved the bell sketch immediately, sending the crowd to St. Andrew's Church."
+    },
+    {
+      "title": "02 // BELLS, BOOKS & PHOTOS",
+      "prose": "Clues guided townspeople from the church tower to the library and historical museum.<br/><br/>At the museum, a 1961 photograph showed a wooden chest, accompanied by a riddle pointing toward the frozen skating pond."
+    },
+    {
+      "title": "03 // A KEY BY THE POND",
+      "prose": "Beneath a bench by the skating pond, searchers uncovered an envelope holding a small brass key.<br/><br/>The final clue led the crowd back to Town Hall, where a locked wooden chest sat beneath the community tree."
+    },
+    {
+      "title": "04 // THE MEMORY CHEST",
+      "prose": "Inside the unlocked chest lay vintage photos, ornaments, and a 1962 letter explaining the treasure was Fairview's shared stories.<br/><br/>Retired librarian Arthur Bell admitted reviving the tradition as residents added new keepsakes for future years."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "CHEST LETTER // DECEMBER 24, 1962",
+      "text": "'The prize was never gold or money. It was a chance to remember our shared stories.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "TOWN HALL // FAIRVIEW",
+      "messages": [
+        {
+          "sender": "MAYOR PATTERSON",
+          "message": "The brass key fits! It's a 1962 memory chest filled with old photographs and ornaments.",
+          "time": "15:18:04",
+          "align_right": false
+        },
+        {
+          "sender": "ARTHUR BELL",
+          "message": "I found references to the old treasure hunt in the archives and thought Fairview could use it again.",
+          "time": "15:18:39",
+          "align_right": true
+        },
+        {
+          "sender": "CLARA BENNETT",
+          "message": "The true treasure wasn't the chest—it was spending Christmas Eve searching for it together.",
+          "time": "15:19:15",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 31,
+  "story_id": "Christmas_31x36",
+  "file_tag": "Christmas_31-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE MYSTERY OF THE<br/>DISAPPEARING STOCKINGS",
+    "subtitle": "Flagpole Clues, a 1968 Scrapbook Photo, and a Revived Gift Drive",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // TRAVELING MANTELPIECES",
+      "prose": "Seven heirloom stockings vanished from Fairview fireplaces and turned up at Town Hall, the library, St. Andrew's Church, and an inflatable reindeer.<br/><br/>Cindy Bloche found folded notes inside each stocking hinting at a missing page in Fairview's Christmas story."
+    },
+    {
+      "title": "02 // THE MISSING PHOTO",
+      "prose": "In the library archives, Cindy found a scrapbook page missing a photo captioned 'CHRISTMAS EVE STOCKING DRIVE - 1968.'<br/><br/>A note hidden behind a church hymnbook directed her straight to Eleanor Brooks."
+    },
+    {
+      "title": "03 // STOPPED BY A BLIZZARD",
+      "prose": "Eleanor recalled how Fairview families once decorated stockings to be filled with Christmas Eve gifts for neighbors in need.<br/><br/>A severe blizzard had cut the final drive short, leaving the tradition forgotten for decades."
+    },
+    {
+      "title": "04 // A LOST ENDING FOUND",
+      "prose": "On Christmas Eve at Evergreen Hall, all seven stockings hung together brimming with gifts beside the restored 1968 photograph.<br/><br/>Maggie Turner, Hannah Reed, and the teen museum volunteers had revived the drive to help dozens of local families."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "RETURNED STOCKING // FOLDED CARD",
+      "text": "'Stockings belong where memories are shared.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "EVERGREEN HALL // FAIRVIEW",
+      "messages": [
+        {
+          "sender": "CINDY BLOCHE",
+          "message": "All seven stockings are hanging on the wall—and they're full of gifts! You found the 1968 scrapbook photo.",
+          "time": "18:10:05",
+          "align_right": false
+        },
+        {
+          "sender": "HANNAH REED",
+          "message": "We wanted people to remember the old stocking drive, so we borrowed the stockings temporarily.",
+          "time": "18:10:41",
+          "align_right": true
+        },
+        {
+          "sender": "ELEANOR BROOKS",
+          "message": "It looks just like Christmas Eve in 1968—only better.",
+          "time": "18:11:18",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 32,
+  "story_id": "Christmas_32x36",
+  "file_tag": "Christmas_32-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE SECRET OF<br/>SNOWFLAKE LANE",
+    "subtitle": "Wooden Porch Ornaments, Tiny Dates, and a Revived Street Festival",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // PORCH SNOWFLAKES",
+      "prose": "Handcrafted white-and-silver wooden snowflakes tagged 'For a neighbor' appeared overnight on twenty Coldspring doorsteps.<br/><br/>Candace Britt mapped the recipients and realized every single one had lived on Snowflake Lane."
+    },
+    {
+      "title": "02 // TINY DATES ON THE BACK",
+      "prose": "Eight-year-old Lisa Alvarez spotted tiny handwritten dates—Winter 1965, 1978, and 1981—on the backs of the ornaments.<br/><br/>Local archives revealed vintage photos of children celebrating a forgotten annual tradition on Snowflake Lane."
+    },
+    {
+      "title": "03 // THE HARPER INVITATION",
+      "prose": "Eleanor Brooks remembered the old Snowflake Festival and pointed Candace to its former organizers, the Harper family.<br/><br/>Ninety-year-old Walter Harper admitted he and his grandchildren left the snowflakes as mysterious invitations to reconnect."
+    },
+    {
+      "title": "04 // NEIGHBORS AGAIN",
+      "prose": "On Christmas Eve, current and former residents filled Snowflake Lane carrying hundreds of handmade snowflakes.<br/><br/>Beneath strings of lights and falling snow, the forgotten neighborhood festival came warmly back to life."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "PORCH ORNAMENT // HANDWRITTEN TAG",
+      "text": "'For a neighbor.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "SNOWFLAKE LANE // COLDSPRING",
+      "messages": [
+        {
+          "sender": "CANDACE BRITT",
+          "message": "We traced the dates on the ornaments back to the old Snowflake Festival, Mr. Harper!",
+          "time": "14:22:10",
+          "align_right": false
+        },
+        {
+          "sender": "WALTER HARPER",
+          "message": "My grandchildren wanted to revive it—and we figured people pay far more attention to mysteries.",
+          "time": "14:22:47",
+          "align_right": true
+        },
+        {
+          "sender": "ELEANOR BROOKS",
+          "message": "Traditions never really disappear; they just wait for someone to remember them.",
+          "time": "14:23:19",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 33,
+  "story_id": "Christmas_33x36",
+  "file_tag": "Christmas_33-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE MIDNIGHT<br/>BELL CLUE",
+    "subtitle": "Twelve Unexplained Chimes, a 1974 Snapshot, and a Fifty-Year Time Capsule",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // TWELVE CHIMES",
+      "prose": "St. Jude's broken church bell rang twelve times at midnight on Christmas Eve, baffling all of Alderwood.<br/><br/>Cora Burte found an envelope tucked behind the bell rope reading 'The first bell awakens the past.'"
+    },
+    {
+      "title": "02 // MIDNIGHT BELL SOCIETY",
+      "prose": "Clues at the train station compass and Daniel Hart's photo studio revealed a 1974 photo of seven shovel-wielding residents.<br/><br/>Museum records confirmed the Midnight Bell Society had hidden a fifty-year time capsule."
+    },
+    {
+      "title": "03 // EVERGREEN HALL CHEST",
+      "prose": "A metal box on Evergreen Hill yielded a map, a brass key, and a final clue leading to Evergreen Hall.<br/><br/>Inside a locked wooden chest lay vintage keepsakes and a letter marked 'OPEN CHRISTMAS EVE, FIFTY YEARS LATER.'"
+    },
+    {
+      "title": "04 // ARTHUR'S SYSTEM",
+      "prose": "The 1974 letter urged future residents to ring the midnight bell again and keep Alderwood's stories alive.<br/><br/>Arthur Bell confessed he had installed a temporary ringing system so the town would find the capsule."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "BELL TOWER // ENVELOPE CARD",
+      "text": "'The first bell awakens the past. The second waits where north still points the way.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "EVERGREEN HALL // ALDERWOOD",
+      "messages": [
+        {
+          "sender": "CORA BURTE",
+          "message": "We opened the 1974 time capsule! Now who actually rang the broken church bell at midnight?",
+          "time": "20:05:11",
+          "align_right": false
+        },
+        {
+          "sender": "ARTHUR BELL",
+          "message": "You found me out—I installed a temporary system because no one was looking for the capsule.",
+          "time": "20:05:49",
+          "align_right": true
+        },
+        {
+          "sender": "MAYOR PATTERSON",
+          "message": "The letter says to ring it again and start another mystery fifty years from now!",
+          "time": "20:06:22",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 34,
+  "story_id": "Christmas_34x36",
+  "file_tag": "Christmas_24-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE CASE OF THE<br/>CHRISTMAS EVE GHOST",
+    "subtitle": "Nineteen Photobombs, a Silver-Bell Pin, and a Living Archive",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // BACKGROUND STRANGER",
+      "prose": "An unrecognized man in a long dark overcoat and old-fashioned hat appeared in nineteen outdoor Christmas photos across Holloway.<br/><br/>Reporter Clara Bennett mapped the sightings and realized he was visiting every surviving holiday tradition in town."
+    },
+    {
+      "title": "02 // THE SILVER-BELL PIN",
+      "prose": "Photographer Daniel Hart zoomed in on a tiny silver-bell pin on the stranger's coat.<br/><br/>Museum archives linked the pin to the 1972 Holloway Christmas Heritage Committee—and ninety-year-old member Walter Greene."
+    },
+    {
+      "title": "03 // PRESERVING HISTORY",
+      "prose": "At Evergreen Hall, Walter's grandson Thomas Greene stepped forward in the vintage coat and admitted he wasn't a ghost.<br/><br/>He had been quietly photographing every surviving tradition to preserve his grandfather's committee legacy."
+    },
+    {
+      "title": "04 // LIVING MEMORIES",
+      "prose": "Thomas unveiled striking new photographs of the clock, snowflakes, carolers, treasure hunt, and stocking drive.<br/><br/>Displayed inside Evergreen Hall on Christmas Eve, his work turned a ghost story into living town history."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "1972 ARCHIVE PHOTO // PARADE CAPTION",
+      "text": "'HOLLOWAY CHRISTMAS HERITAGE COMMITTEE'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "EVERGREEN HALL // HOLLOWAY",
+      "messages": [
+        {
+          "sender": "CLARA BENNETT",
+          "message": "Everyone thought you were a Christmas ghost haunting the town square!",
+          "time": "19:30:10",
+          "align_right": false
+        },
+        {
+          "sender": "THOMAS GREENE",
+          "message": "Just bad timing! I wore my grandfather's coat and silver-bell pin while photographing Holloway's traditions—someone should remember them.",
+          "time": "19:30:48",
+          "align_right": true
+        },
+        {
+          "sender": "WALTER GREENE",
+          "message": "This town gets weirder every year, and I wouldn't change a thing.",
+          "time": "19:31:22",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 35,
+  "story_id": "Christmas_35x36",
+  "file_tag": "Christmas_35-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE MYSTERY OF THE<br/>FORGOTTEN GIFT",
+    "subtitle": "1989 Wrapping Paper, a Window Music Box, and a Promise Kept",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // PLEASE DELIVER ME",
+      "prose": "On Christmas Eve morning, a vintage green-and-gold package appeared under the town-square tree tagged 'Please Deliver Me.'<br/><br/>Claire Bunn found a tiny note on the back reading: 'The gift was promised. The promise was forgotten. The story is unfinished.'"
+    },
+    {
+      "title": "02 // BENSON'S STORE",
+      "prose": "A 1989 archive photo matched the paper to the long-closed Benson Department Store.<br/><br/>Eleanor Brooks recalled a grandfather around 1990 who bought a window music box for his granddaughter before passing away unexpectedly."
+    },
+    {
+      "title": "03 // THIRTY-SIX YEARS LATER",
+      "prose": "Old records identified the granddaughter as Emily Harrison, who had searched in vain for the gift decades earlier.<br/><br/>Arthur Bell admitted he had found the unlabeled package behind shelving in the abandoned store and placed it under the tree."
+    },
+    {
+      "title": "04 // A PROMISE KEPT",
+      "prose": "That evening in the snowy square, Mayor Patterson presented the package to Emily.<br/><br/>Inside rested the wooden music box, playing its delicate holiday melody thirty-six Christmases after her grandfather bought it."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "GIFT TAG // REVERSE SIDE",
+      "text": "'The gift was promised. The promise was forgotten. The story is unfinished.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "TOWN SQUARE // CHRISTMAS EVE",
+      "messages": [
+        {
+          "sender": "CLAIRE BUNN",
+          "message": "We traced the 1989 Benson's wrapping paper to Robert Calloway's music box for his granddaughter, Emily!",
+          "time": "17:45:10",
+          "align_right": false
+        },
+        {
+          "sender": "ARTHUR BELL",
+          "message": "I found it behind old shelving in the abandoned store years ago—I hoped the town could finish the story.",
+          "time": "17:45:44",
+          "align_right": true
+        },
+        {
+          "sender": "EMILY HARRISON",
+          "message": "It plays the exact same song from the window... he kept his promise.",
+          "time": "17:46:19",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+},
+{
+  "index": 36,
+  "story_id": "Christmas_36x36",
+  "file_tag": "Christmas_36-36",
+  "cover": {
+    "badge": "12 Clues of Christmas // [Set 2] VOL. 03",
+    "title": "THE MYSTERY OF<br/>THE UNLIT STAR",
+    "subtitle": "A Darkened Hilltop Beacon, a 1966 Key Tag, and a Riverfront Rescue",
+    "author": "",
+    "release": "2026 EDITION"
+  },
+  "story_grids": [
+    {
+      "title": "01 // A DARKENED CREST",
+      "prose": "At dusk on Christmas Eve, Pine Ridge's towering wrought-iron star on Observatory Hill failed to light for the first time in sixty years.<br/><br/>Reporter Clara Bennett found an envelope on the locked tower gate containing a 1966 key tag and a riddle about moving the light."
+    },
+    {
+      "title": "02 // LANTERNS & HEARTH-FIRE",
+      "prose": "Tracing clues from St. Andrew's stained-glass lantern to Miller's Hearthside Bakery, Clara uncovered a glass prism and a telescope sketch.<br/><br/>The clues pointed away from the hill and straight toward the historic riverfront gristmill."
+    },
+    {
+      "title": "03 // THE OLD GRISTMILL",
+      "prose": "Leading Mayor Patterson and a lantern-lit crowd to the gristmill's lookout balcony, Clara found the iron star wired to a generator.<br/><br/>Waiting beside it was retired electrical engineer Julian Vance with a thermos of cocoa."
+    },
+    {
+      "title": "04 // A NEW VANTAGE POINT",
+      "prose": "Julian explained that a cracked observatory roof beam made lighting the heavy star unsafe in the snowstorm.<br/><br/>At 6:00 p.m., the star blazed over the frozen river, saving Pine Ridge's sixty-year Christmas Eve tradition."
+    }
+  ],
+  "callouts": [
+    {
+      "title": "OBSERVATORY GATE // CLUE #01",
+      "text": "'The light did not fail. It was moved to where Pine Ridge keeps its warmest glow.'"
+    }
+  ],
+  "chat_threads": [
+    {
+      "title": "GRISTMILL BALCONY // PINE RIDGE",
+      "messages": [
+        {
+          "sender": "CLARA BENNETT",
+          "message": "The hilltop star is up here on the mill balcony! Julian, how did you move it down the hill?",
+          "time": "17:48:12",
+          "align_right": false
+        },
+        {
+          "sender": "JULIAN VANCE",
+          "message": "I spotted a cracked beam on the observatory roof this morning—lighting it up there wasn't safe, so I moved it here and left clues.",
+          "time": "17:48:50",
+          "align_right": true
+        },
+        {
+          "sender": "MAYOR PATTERSON",
+          "message": "Flip the switch, Julian—let's start the Christmas Eve walk right from the river!",
+          "time": "17:49:24",
+          "align_right": false
+        }
+      ]
+    }
+  ]
+}
+]

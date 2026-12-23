@@ -1,0 +1,50 @@
+{
+  "theme_mode": "defaults",
+  "layout_mode": "spread_b",
+  "meta": {
+    "title": "31 NIGHTS OF COMIC HORROR",
+    "subtitle": "A Halloween Anthology for the Modern Era",
+    "author": "Orion Voss",
+    "volume": "VOLUME I",
+    "tagline": "31 Bite-Sized Dark Comedy Tales of Blunders, Myths, and Unfortunate Souls.",
+    "hud_title": "31 NIGHTS OF COMIC HORROR",
+    "output_filename": "default_31_Nights_of_Comic_Horror_.pdf",
+    "cover_image": "",
+    "cover_style": "showcase"
+  },
+  "defaults": {
+    "primary": "#06B6D4",
+    "accent": "#EC4899"
+  },
+  "groups": {
+    "story-group-1": {
+      "about": "act 1",
+      "stories": [1, 2, 3, 4, 5, 6, 7],
+      "primary": "#D4AF37",
+      "accent": "#06B6D4"
+    },
+    "story-group-2": {
+      "about": "act 2",
+      "stories": [8, 9, 10, 11, 12, 13, 14, 15],
+      "primary": "#3B82F6",
+      "accent": "#F8FAFC"
+    },
+    "story-group-3": {
+      "about": "act 3",
+      "stories": [16, 17, 18, 19, 20, 21, 22, 23],
+      "primary": "#EF4444",
+      "accent": "#F59E0B"
+    },
+    "story-group-4": {
+      "about": "act 4",
+      "stories": [24, 25, 26, 27, 28, 29, 30],
+      "primary": "#06B6D4",
+      "accent": "#EC4899"
+    },
+    "finale": {
+      "stories": [31],
+      "primary": "#A855F7",
+      "accent": "#F43F5E"
+    }
+  }
+}

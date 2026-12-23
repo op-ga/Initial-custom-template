@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "entry_01",
+    "badge": "ENTRY 01 // MAPLE STREET",
+    "title": "The Last Ornament",
+    "subtitle": "A Grieving Widower, A Forgotten Attic Box, and A Letter Written Across Time",
+    "quote": "The greatest ornament on our tree was never hanging from a branch. It was the life we built together.",
+    "character_dialogue": [
+      {
+        "speaker": "CLAIRE",
+        "text": "How many people are coming to your house for Christmas dinner? Eight. Why?"
+      },
+      {
+        "speaker": "THOMAS",
+        "text": "Make it nine."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Quiet House on Maple Street",
+        "text": "Three years after losing his wife Eleanor, widower Thomas Whitaker plans to skip Christmas entirely until his daughter Claire arrives on a snowy December 23 with a small artificial tree, urging him simply to remember."
+      },
+      {
+        "heading": "II. Boxes from the Attic",
+        "text": "Reluctantly unpacking dusty boxes from the attic, Thomas rediscovers decades of family ornaments before uncovering a yellowed, unfamiliar package at the bottom labeled 'OPEN WHEN YOU NEED CHRISTMAS MOST' in Eleanor's handwriting."
+      },
+      {
+        "heading": "III. The Letter in the Silver Glitter",
+        "text": "Unwrapping a simple, silver-dusted glass ornament, Thomas reads an attached letter from Eleanor reminding him that people and love—not perfection—make the holiday, and urging him never to spend Christmas alone."
+      },
+      {
+        "heading": "IV. Another Seat at the Table",
+        "text": "Moved to tears and renewed warmth, Thomas hangs the ornament at the center of the tree, calls Claire to claim a ninth seat at Christmas dinner, and looks forward to Christmas morning for the first time in years."
+      }
+    ]
+  },
+  {
+    "id": "entry_02",
+    "badge": "ENTRY 02 // CEDAR CREEK",
+    "title": "Twelve Cookies for a Stranger",
+    "subtitle": "A Determined Eight-Year-Old, Twelve Frosted Bags, and A Quiet Ripple Across Town",
+    "quote": "Happiness lost its point if it stayed in the kitchen.",
+    "character_dialogue": [
+      {
+        "speaker": "SOPHIE",
+        "text": "Do you think whoever started it knows what happened?"
+      },
+      {
+        "speaker": "DAD",
+        "text": "I think they have a pretty good idea."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Quiet Mission",
+        "text": "Eight-year-old Sophie Parker bakes twelve scalloped sugar cookies with her grandmother three days before Christmas, packing each into a brown paper bag with an anonymous note of encouragement for a secret holiday mission."
+      },
+      {
+        "heading": "II. The Twelve Stops",
+        "text": "Walking through falling sleet with her father along Cedar Creek's streets, Sophie leaves the twelve cookies for strangers—including a crossing guard, an elderly widow, a librarian, a mechanic, a nurse, and a snowplow."
+      },
+      {
+        "heading": "III. The Ripple",
+        "text": "The next day, quiet acts of generosity spread across Cedar Creek—from banana bread and waived library fines to free cocoa and shoveled walkways—while Sophie keeps her role a secret so the magic stays alive."
+      },
+      {
+        "heading": "IV. The Glow in the Square",
+        "text": "At the Christmas Eve tree lighting in the town square, the mayor invites everyone to write a kind word for a stranger, and later that night Sophie writes one more note before turning out her lamp."
+      }
+    ]
+  },
+  {
+    "id": "entry_03",
+    "badge": "ENTRY 03 // REYNOLDS HOUSE",
+    "title": "The Empty Chair",
+    "subtitle": "A Unspoken Absence, Old Family Photographs, and Twelve Crayon Prompts",
+    "quote": "Then why are we acting like Grandpa's a secret?",
+    "character_dialogue": [
+      {
+        "speaker": "EMILY",
+        "text": "Did Grandpa have a good Christmas?"
+      },
+      {
+        "speaker": "MEGAN",
+        "text": "I think he would have loved it."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Polite Silence",
+        "text": "Three months after Walter Reynolds passes away, his family gathers for Christmas Eve around an empty chair at the head of the mahogany table, avoiding his name until six-year-old Emily asks why they treat him like a secret."
+      },
+      {
+        "heading": "II. The Photo Album",
+        "text": "Emily brings out an old leather photo album featuring a young Walter beside a lopsided Douglas fir, sparking laughter and fond memories as Megan and David recall his upside-down tree lights."
+      },
+      {
+        "heading": "III. Twelve Slips of Paper",
+        "text": "Before dinner, Emily hands out a basket of twelve purple-crayon slips filled with memory prompts, prompting family members to share stories, tears, and laughter that bring Walter's presence back to the table."
+      },
+      {
+        "heading": "IV. Candlelight",
+        "text": "As beeswax candles burn low in the dining room and children drift off to sleep, the twelve slips of paper become a lasting family tradition beside the empty chair every Christmas."
+      }
+    ]
+  },
+  {
+    "id": "entry_04",
+    "badge": "ENTRY 04 // OAKRIDGE",
+    "title": "One More Carol",
+    "subtitle": "Fifty-Two Concerts, A Ten-Year-Old Violinist, and A Final Verse Unfinished",
+    "quote": "They remember how the music made them feel—the heart behind it.",
+    "character_dialogue": [
+      {
+        "speaker": "LUCY",
+        "text": "So... are you really done now?"
+      },
+      {
+        "speaker": "HAROLD",
+        "text": "Ask me again next year."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Fifty-Third Winter",
+        "text": "After singing in fifty-two straight Christmas concerts with the Oakridge Community Choir, widower Harold Bennett plans to retire this December, worn down by age and the third winter since losing his wife Margaret."
+      },
+      {
+        "heading": "II. The Violin Case",
+        "text": "Ten-year-old violinist Lucy persistently questions Harold about quitting until she asks for his advice on an upcoming solo, prompting him to remind her that heart matters more than a flawless note."
+      },
+      {
+        "heading": "III. Candlelight and Rosin",
+        "text": "On Christmas Eve, Lucy trembles and wobbles on a high note during her solo, catches Harold's encouraging nod, and recovers with warmth and courage to win a standing ovation."
+      },
+      {
+        "heading": "IV. Ask Me Next Year",
+        "text": "Singing 'Silent Night' by candlelight fills Harold with renewed gratitude, and when Lucy asks if he is truly done, he tells her to ask again next year."
+      }
+    ]
+  },
+  {
+    "id": "entry_05",
+    "badge": "ENTRY 05 // MERCER FARMHOUSE",
+    "title": "The Forgotten Stocking",
+    "subtitle": "A Wool Stocking in the Attic, Decades of Wish Lists, and A Great-Uncle's Last Request",
+    "quote": "Every December ought to have at least one impossible wish come true.",
+    "character_dialogue": [
+      {
+        "speaker": "RUTH",
+        "text": "I think Martin got his wish."
+      },
+      {
+        "speaker": "BEN",
+        "text": "So did we."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Beneath the Eaves",
+        "text": "While cleaning Grandma Ruth's farmhouse attic two days before Christmas, eight-year-old Molly uncovers a red wool snowflake stocking embroidered with 'MARTIN,' belonging to Ruth's late older brother."
+      },
+      {
+        "heading": "II. The Toe of the Stocking",
+        "text": "Inside the stocking, the family discovers decades of Martin's handwritten wish slips alongside a sealed letter asking them to pick an unfulfilled wish and make it come true for one another."
+      },
+      {
+        "heading": "III. Twelve Wishes",
+        "text": "Choosing Martin's wish to deliver twelve gifts to strangers who need them most, the Mercers spend the day assembling and delivering practical parcels across rural roads before dusk."
+      },
+      {
+        "heading": "IV. A Fresh Fold of Paper",
+        "text": "On Christmas Eve, Martin's stocking hangs back on the mantle, and late that night Molly slips a folded Christmas wish of her own into its toe for next December."
+      }
+    ]
+  },
+  {
+    "id": "entry_06",
+    "badge": "ENTRY 06 // BIRCHWOOD LANE",
+    "title": "The Snow Shoveler",
+    "subtitle": "Predawn Sidewalks, Narrow Cart Tracks, and A Secret Kept for Thirty Years",
+    "quote": "At first I did. Now I do it for everyone.",
+    "character_dialogue": [
+      {
+        "speaker": "NOAH",
+        "text": "So you keep doing it for her?"
+      },
+      {
+        "speaker": "MR. CALLAHAN",
+        "text": "At first I did. Now I do it for everyone."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Six Inches Before Sunrise",
+        "text": "Residents along Birchwood Lane wake up to cleanly shoveled sidewalks before dawn after every snowfall, sparking a neighborhood mystery over who is clearing the block so early in the dark."
+      },
+      {
+        "heading": "II. Tracks in the Powder",
+        "text": "Eleven-year-old Noah Carter spots faint parallel wheel ruts from a garden cart and sets a 4:30 a.m. alarm on December 23, braving the cold until he hears metal scraping concrete two blocks away."
+      },
+      {
+        "heading": "III. Beneath the Streetlamp",
+        "text": "Noah discovers elderly neighbor Mr. Callahan clearing the walk and explains that he and his late wife began shoveling for neighbors thirty years ago—and he now does it for everyone."
+      },
+      {
+        "heading": "IV. The Ribbon of Concrete",
+        "text": "On Christmas Eve morning, neighbors across Birchwood Lane pitch in to clear the entire street together and leave warm food, drawings, and a thank-you card on Mr. Callahan's porch."
+      }
+    ]
+  },
+  {
+    "id": "entry_07",
+    "badge": "ENTRY 07 // BRIAR FALLS",
+    "title": "Twelve Blocks of Lights",
+    "subtitle": "A Budget Cut at Town Hall, A Cafeteria Poster, and A Crooked Main Street Glow",
+    "quote": "Look around. It was always the people.",
+    "character_dialogue": [
+      {
+        "speaker": "LILY",
+        "text": "See? The lights were the important part!"
+      },
+      {
+        "speaker": "ARTHUR",
+        "text": "No, Lil. Look around. It was always the people."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Darkened Downtown",
+        "text": "After emergency infrastructure repairs drain Briar Falls's budget, the mayor announces there will be no holiday lights along the usual twelve blocks of Main Street, leaving longtime lighting committee member Arthur disheartened."
+      },
+      {
+        "heading": "II. The Lighting Committee",
+        "text": "Inspired by Arthur's comment that she will miss neighbors working together in the sleet, seventeen-year-old Lily puts up a poster that rallies teachers, local businesses, retirees, and families to save the display."
+      },
+      {
+        "heading": "III. Nothing Matched, Everything Belonged",
+        "text": "Despite dead strands, shorted timers, and spinning stars, volunteers improvise and piece together lights and decorations from across town until all twelve blocks shine with homemade charm."
+      },
+      {
+        "heading": "IV. The Ceremonial Switch",
+        "text": "On Christmas Eve, a crowd fills Main Street as Arthur throws the ceremonial switch to light the twelve blocks, realizing once more that the community itself is what makes the display shine."
+      }
+    ]
+  },
+  {
+    "id": "entry_08",
+    "badge": "ENTRY 08 // GRANDMA CLARA'S PARLOR",
+    "title": "The Christmas Quilt",
+    "subtitle": "Fifty Winters of Stitches, One Blank Muslin Square, and The Man Behind the Lens",
+    "quote": "We start another quilt.",
+    "character_dialogue": [
+      {
+        "speaker": "EMMA",
+        "text": "What happens now that every single square is full?"
+      },
+      {
+        "speaker": "CLARA",
+        "text": "We start another quilt."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Unfinished Corner",
+        "text": "While looking for wrapping paper in her grandmother's attic, Emma finds a fifty-year Christmas quilt of embroidered holiday memories—except for one blank square of unbleached muslin in the corner."
+      },
+      {
+        "heading": "II. Patch by Patch",
+        "text": "Grandma Clara recounts the stories behind the quilt's squares, from ringing a snapped church bell in 1962 to surviving a blizzard and ice storm, explaining she left the corner blank after Grandpa Henry died."
+      },
+      {
+        "heading": "III. Behind the Lens",
+        "text": "Sorting old photos, Emma realizes Grandpa Henry was missing from most pictures because he was always holding his camera, so she buys embroidery floss and stitches a camera into the blank square with Clara."
+      },
+      {
+        "heading": "IV. The Next Blanket",
+        "text": "On Christmas Eve, Clara shares the story of the new square with the family, and after everyone leaves she tells Emma that with every square full, it is time to start another quilt."
+      }
+    ]
+  },
+  {
+    "id": "entry_09",
+    "badge": "ENTRY 09 // MILLBROOK",
+    "title": "The Bell",
+    "subtitle": "Seventy Years of Silence, A Hidden Bronze Foundry Mark, and A Town Reunited",
+    "quote": "The bell sounds exactly the same, sweetheart. We're the ones who changed.",
+    "character_dialogue": [
+      {
+        "speaker": "GRANDDAUGHTER",
+        "text": "Did it always sound that pretty?"
+      },
+      {
+        "speaker": "AGNES",
+        "text": "The bell sounds exactly the same, sweetheart. We're the ones who changed."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Seventy Years of Quiet",
+        "text": "Three days before Christmas, workers tearing down an old freight shed in Millbrook discover the long-missing 1894 bronze bell from St. Andrew's Church after seventy years of silence and division in town."
+      },
+      {
+        "heading": "II. The Council Floor",
+        "text": "When a town council meeting turns into a heated dispute over who owns and displays the bell, ninety-year-old Agnes Brooks speaks up to remind everyone that the bell belongs to the whole community."
+      },
+      {
+        "heading": "III. Raising the Bronze",
+        "text": "The next morning, engineers, contractors, retirees, teenagers, and estranged neighbors work side by side to hoist and secure the bell back into the church belfry before Christmas Eve."
+      },
+      {
+        "heading": "IV. The Voice Over the Rooftops",
+        "text": "At dusk on Christmas Eve, Agnes pulls the rope to send the bell's deep chime across Millbrook, bringing neighbors together on the lawn in falling snow and renewed connection."
+      }
+    ]
+  },
+  {
+    "id": "entry_10",
+    "badge": "ENTRY 10 // SYCAMORE STREET",
+    "title": "Package for Sycamore Street",
+    "subtitle": "A Nonexistent Street Number, A Snowballing Neighborhood Gift, and Room 14",
+    "quote": "Stories are gifts that last forever.",
+    "character_dialogue": [
+      {
+        "speaker": "MIRIAM",
+        "text": "What on earth am I supposed to do with all this kindness?"
+      },
+      {
+        "speaker": "LEO",
+        "text": "Pass it on."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Missing Number",
+        "text": "A parcel addressed to 'M. Gallagher, 14 Sycamore Street' arrives on December 22 even though the street has no number 14, and a taped index card invites whoever finds it to add something kind and pass it along."
+      },
+      {
+        "heading": "II. The Traveling Parcel",
+        "text": "Neighbors, shopkeepers, and friends along Sycamore Street add notes and gifts—including a bookmark, a paperback novel, gingerbread cookies, a barn painting, an oil-change voucher, seeds, and book picks—wrapping it into a bulky bundle."
+      },
+      {
+        "heading": "III. Leo's Clue",
+        "text": "On Christmas Eve morning, eleven-year-old Leo realizes 'M. Gallagher' refers to resident Miriam Gallagher at Sycamore House Assisted Living, whose original lot was absorbed into the park years earlier."
+      },
+      {
+        "heading": "IV. Room 14",
+        "text": "Leo and neighbors bring the layered parcel to Miriam, uncovering a photo from her granddaughter beneath the gifts, before Miriam and her friends pass the extra treats and cards on to the hospital."
+      }
+    ]
+  },
+  {
+    "id": "entry_11",
+    "badge": "ENTRY 11 // PINE HOLLOW",
+    "title": "The Giving Tree",
+    "subtitle": "A Storm-Split Spruce, Ninety-One Years of Memories, and A Living Scrapbook",
+    "quote": "It's about the people. The tree just helped us remember.",
+    "character_dialogue": [
+      {
+        "speaker": "JACK",
+        "text": "You were right. It isn't really about the tree."
+      },
+      {
+        "speaker": "BEATRICE",
+        "text": "No, Jack. It's about the people. The tree just helped us remember."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Crack in the Trunk",
+        "text": "A fierce winter gale splits the trunk and shears limbs off Pine Hollow's beloved century-old Giving Tree two weeks before Christmas, prompting warnings that the tree may have to be removed."
+      },
+      {
+        "heading": "II. Ninety-One Winters",
+        "text": "Seeing his ninety-one-year-old grandmother Beatrice saddened by the news, twelve-year-old Jack listens to her memories of proposals, parades, and Christmases beneath the tree's branches."
+      },
+      {
+        "heading": "III. The Living Scrapbook",
+        "text": "Jack rallies the town to submit old photos of the tree for a special newspaper insert, and after arborists say steel cabling can save it, residents quickly raise the funds needed to preserve it."
+      },
+      {
+        "heading": "IV. Scarred and Standing",
+        "text": "On Christmas Eve, neighbors circle the newly cabled spruce—surrounded by weatherproofed community photos—before it lights up in warm gold against the falling snow."
+      }
+    ]
+  },
+  {
+    "id": "entry_12",
+    "badge": "ENTRY 12 // FAIRVIEW",
+    "title": "The Greatest Gift",
+    "subtitle": "Twenty Winters of Quiet Help, A Surprise Community Supper, and A Seat at the Table",
+    "quote": "I only ever wanted people to feel loved.",
+    "character_dialogue": [
+      {
+        "speaker": "GRACE",
+        "text": "I only ever wanted people to feel loved."
+      },
+      {
+        "speaker": "PASTOR JAMES",
+        "text": "They did."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Before Sunrise",
+        "text": "For twenty years since neighbors helped her through a devastating loss, Grace Mitchell has spent every December quietly delivering food, blankets, and help around Fairview before dawn without seeking credit."
+      },
+      {
+        "heading": "II. The Packed Parking Lot",
+        "text": "When Grace arrives at the community center on Christmas Eve afternoon with a casserole, she is greeted by a surprise gathering of neighbors, friends, and townspeople she has helped over the years."
+      },
+      {
+        "heading": "III. The Heart of Fairview",
+        "text": "Townspeople share stories of Grace's quiet kindnesses and present her with a gold-embossed scrapbook titled 'THE HEART OF FAIRVIEW,' moving her to tears as Pastor James affirms how deeply she was loved."
+      },
+      {
+        "heading": "IV. Sitting at the Table",
+        "text": "For the first time in twenty years, Grace sits down to enjoy the meal and conversation rather than serving everyone else, finally receiving the warmth she has spent two decades giving away."
+      }
+    ]
+  },
+  {
+    "id": "entry_13",
+    "badge": "ENTRY 13 // HOLLY PINE INN",
+    "title": "Snowed In Together",
+    "subtitle": "A Highway Detour, A Shared Inn Room, and A Folded Note After Dawn",
+    "quote": "Next Christmas doesn't have to be spent alone.",
+    "character_dialogue": [
+      {
+        "speaker": "RYAN",
+        "text": "I almost stayed home."
+      },
+      {
+        "speaker": "EMMA",
+        "text": "I almost turned around three times."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Storm & The Holly Pine Inn",
+        "text": "Detoured by a snowstorm and a closed highway on her way to family dinner, Emma Harper finds refuge at The Holly Pine Inn and discovers the last available two-bed room belongs to fellow stranded traveler Ryan."
+      },
+      {
+        "heading": "II. Lantern Light & Unplugged Hours",
+        "text": "When the power goes out and cell signals fail, guests gather around the stone hearth by lantern light, where Emma and Ryan talk easily over games, hot chocolate, and holiday banter."
+      },
+      {
+        "heading": "III. Dying Embers & Shared Grief",
+        "text": "Beside the fading fire, Emma opens up about ending a relationship last Christmas while Ryan shares that his sister died five years ago, easing the quiet between them."
+      },
+      {
+        "heading": "IV. Sparkling Powder & The Folded Note",
+        "text": "As morning clears the snow and they part ways, Emma opens Ryan's note offering a chance not to spend next Christmas alone—and texts him right away."
+      }
+    ]
+  },
+  {
+    "id": "entry_14",
+    "badge": "ENTRY 14 // PINE RIDGE MARKET",
+    "title": "Mistletoe Mistake",
+    "subtitle": "A Wobbling Ladder, A Fake-Dating Plan, and Real Feelings Under Mistletoe",
+    "quote": "The relationship may have started as pretend. The feelings hadn't.",
+    "character_dialogue": [
+      {
+        "speaker": "NOAH",
+        "text": "We're terrible at pretending."
+      },
+      {
+        "speaker": "HOLLY",
+        "text": "We really are."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Wobbling Ladder & The Mistletoe Trap",
+        "text": "Longtime holiday-market bickerers Holly Dawson and Noah Bennett climb down from a wobbling ladder directly beneath a large sprig of mistletoe, sparking town-wide rumors that they are dating."
+      },
+      {
+        "heading": "II. The Fake-Dating Agreement",
+        "text": "To get the rumors out of everyone's system through Christmas Eve, Holly and Noah agree to pretend they are a couple—only to find themselves genuinely enjoying each other's company."
+      },
+      {
+        "heading": "III. Stringing Lights in the Falling Snow",
+        "text": "Working alone together in quiet falling snow to string lights along Market Street, their teasing gives way to a warm, unguarded connection that startles them both."
+      },
+      {
+        "heading": "IV. Real Kisses Beneath Mistletoe",
+        "text": "Gathered beneath the same mistletoe as the market closes on Christmas Eve, Holly and Noah laugh off their bad pretending and share a real kiss."
+      }
+    ]
+  },
+  {
+    "id": "entry_15",
+    "badge": "ENTRY 15 // OAK CREEK",
+    "title": "The Wrong Secret Santa",
+    "subtitle": "Swapped Exchange Gifts, Anonymous Notes, and A Christmas Eve Reveal",
+    "quote": "The best gifts are sometimes the ones we never meant to receive.",
+    "character_dialogue": [
+      {
+        "speaker": "OLIVER",
+        "text": "We spent three days trying to return each other's gifts."
+      },
+      {
+        "speaker": "MIA",
+        "text": "And?"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Misplaced Packages & Crossed Paths",
+        "text": "Bookshop owner Mia Lawson receives a copy of 'A Christmas Carol' meant for travel journalist Oliver Grant, while Oliver gets a journal meant for Mia, and matchmaker Mrs. Parker encourages them to attach notes when returning them."
+      },
+      {
+        "heading": "II. Handwritten Letters Between Strangers",
+        "text": "Over three days, Mia and Oliver trade playful, honest notes through the swapped gifts without realizing they have already briefly crossed paths at a coffee shop and in Mia's bookstore."
+      },
+      {
+        "heading": "III. Coincidental Encounters & Unspoken Longings",
+        "text": "At the Christmas Eve Secret Santa gathering at Oak Creek Community Hall, Mia and Oliver bring the exchanged items just as Mrs. Parker prepares to unveil the mystery."
+      },
+      {
+        "heading": "IV. The Unmasking & The Perfect Gifts",
+        "text": "Standing up together and recognizing each other, Mia and Oliver carry their easy rapport into the snowy square and exchange thoughtful gifts tailored to what they learned."
+      }
+    ]
+  },
+  {
+    "id": "entry_16",
+    "badge": "ENTRY 16 // MAPLEWOOD",
+    "title": "Christmas Market Hearts",
+    "subtitle": "Color-Coded Schedules, Creative Delays, and An Opening-Day Power Crisis",
+    "quote": "One of us had to ask.",
+    "character_dialogue": [
+      {
+        "speaker": "AVA",
+        "text": "I thought you were impossible."
+      },
+      {
+        "speaker": "ETHAN",
+        "text": "Thought?"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Color-Coded Schedules vs. Creative Delays",
+        "text": "Meticulous market coordinator Ava Reynolds and laid-back wood display builder Ethan Cole clash through days of holiday chaos as they prepare Maplewood's Christmas Market."
+      },
+      {
+        "heading": "II. Hot Chocolate Beneath White Lights",
+        "text": "The night before opening day, Ethan brings Ava hot chocolate in the quiet, snow-dusted market square, sharing childhood memories of Christmas Eve and easing their usual friction."
+      },
+      {
+        "heading": "III. Opening-Day Power Crisis & Shared Trust",
+        "text": "When half the market loses power on opening day, Ava trusts Ethan to handle the west-side lights while she manages the rest, and together they get the event running."
+      },
+      {
+        "heading": "IV. The Bench Under the Tree & A New Beginning",
+        "text": "Sitting beside the giant Christmas tree after the crowds leave, Ava and Ethan admit their past assumptions and agree to have dinner together the next night."
+      }
+    ]
+  },
+  {
+    "id": "entry_17",
+    "badge": "ENTRY 17 // PLEASANTVILLE",
+    "title": "Letter Number Twelve",
+    "subtitle": "Eleven Anonymous Letters, A Christmas Eve Clue, and Twelve Years of Kindness",
+    "quote": "The people we love leave fingerprints on our lives.",
+    "character_dialogue": [
+      {
+        "speaker": "DAVID",
+        "text": "Would you like to get coffee?"
+      },
+      {
+        "speaker": "HANNAH",
+        "text": "Twelve years seems like enough waiting."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Eleven Years of Anonymous Words",
+        "text": "Since age twenty-four, Hannah Brooks has received a thoughtful, anonymous Christmas letter each December offering comfort and perspective through grief, career doubt, and change."
+      },
+      {
+        "heading": "II. The Clue in the Twelfth Envelope",
+        "text": "The twelfth letter invites Hannah to meet the writer at seven o'clock on Christmas Eve by the Pleasantville Christmas Tree, bringing both excitement and nerves."
+      },
+      {
+        "heading": "III. The Meeting Under the Tree & An Old Memory",
+        "text": "Hannah spots familiar town acquaintance David Turner nervously waiting and learns he started the letters after his grandmother remembered Hannah helping her in a winter storm twelve years earlier."
+      },
+      {
+        "heading": "IV. From Letters to Love",
+        "text": "Opening the twelfth letter signed 'Love, David,' Hannah accepts his invitation to get coffee the next day and walks through the snowy square with him."
+      }
+    ]
+  },
+  {
+    "id": "entry_18",
+    "badge": "ENTRY 18 // CEDAR FALLS",
+    "title": "The Holiday Photographer",
+    "subtitle": "A Found Vintage Camera, Undeveloped Holiday Film, and Gallery Coffee",
+    "quote": "Sometimes the best picture isn't the one already taken.",
+    "character_dialogue": [
+      {
+        "speaker": "OLIVIA",
+        "text": "I thought that camera helped preserve old memories."
+      },
+      {
+        "speaker": "DANIEL",
+        "text": "Maybe it also helped create a few new ones."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Forgotten Camera in Storage",
+        "text": "Three days before Christmas, photographer Daniel Hart finds a vintage camera with an undeveloped roll of film inside a 'Found Property' box in his studio storage."
+      },
+      {
+        "heading": "II. Developing Lost Memories",
+        "text": "After having the film developed, Daniel sees warm holiday scenes ending in a self-portrait of gallery owner Olivia Reed, whom he knows professionally around Cedar Falls."
+      },
+      {
+        "heading": "III. Returning the Prints Over Café Coffee",
+        "text": "Returning the camera and prints to Olivia at her art gallery moves her deeply, leading to a long café conversation and outings to the market and holiday lights."
+      },
+      {
+        "heading": "IV. Beyond Old Photographs",
+        "text": "On Christmas Eve beside the town fountain with hot chocolate, Daniel and Olivia smile over how a lost camera has helped start new memories together."
+      }
+    ]
+  },
+  {
+    "id": "entry_19",
+    "badge": "ENTRY 19 // OAK HOLLOW",
+    "title": "One Dance at Midnight",
+    "subtitle": "Hiding by the Refreshment Table, A Matchmaking Aunt, and A Christmas Waltz",
+    "quote": "Now neither of us wants to be here.",
+    "character_dialogue": [
+      {
+        "speaker": "LIAM",
+        "text": "Dinner tomorrow?"
+      },
+      {
+        "speaker": "CLAIRE",
+        "text": "Yes."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Hiding Near the Refreshment Table",
+        "text": "At the Oak Hollow Christmas Charity Gala, Claire Bennett chats with Liam near the refreshment table, discovering they are both dodging awkward questions and the dance floor."
+      },
+      {
+        "heading": "II. Matchmaking Aunts & Forced Steps",
+        "text": "When Liam's Aunt Margaret nudges them toward the floor with matchmaking enthusiasm, Claire laughs and persuades a reluctant Liam to try one dance."
+      },
+      {
+        "heading": "III. The Gentle Christmas Waltz",
+        "text": "Moving onto the floor for a gentle waltz, Liam's stiffness gives way to laughter and ease as the night stretches on with conversation and fun."
+      },
+      {
+        "heading": "IV. Midnight Strikes & The First Invitation",
+        "text": "Dancing as the clock strikes midnight on Christmas Day, Liam asks Claire out to dinner the next evening, and she happily says yes."
+      }
+    ]
+  },
+  {
+    "id": "entry_20",
+    "badge": "ENTRY 20 // SILVER CREEK",
+    "title": "The Bakery Across Town",
+    "subtitle": "High School Sweethearts, Rival Bakeries, and Intercepted Calls",
+    "quote": "I think I came back for something else.",
+    "character_dialogue": [
+      {
+        "speaker": "LILY",
+        "text": "You never called."
+      },
+      {
+        "speaker": "BEN",
+        "text": "I did."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. High School Sweethearts & Rival Bakeries",
+        "text": "Ten years after high school and heartbreak, Lily Parker sees former flame Ben Hartwell hanging a sign for his new bakery directly across the street from hers in Silver Creek—and both get pulled into the Christmas Bake-Off."
+      },
+      {
+        "heading": "II. The Great Christmas Bake-Off",
+        "text": "Competing in the bake-off highlights Lily's strict schedules against Ben's freewheeling creativity, yet their banter and ease around each other quickly return."
+      },
+      {
+        "heading": "III. Snow on Market Street & Intercepted Calls",
+        "text": "Closing up in falling snow one evening, they discover Ben actually called three times after leaving, but Lily's overprotective mother had quietly intercepted every call for ten years."
+      },
+      {
+        "heading": "IV. A Holiday Tie & A Shared Future",
+        "text": "After the bake-off ends in a crowd-pleasing tie on Christmas Eve, Ben and Lily walk beneath the glowing town tree looking forward to a future together."
+      }
+    ]
+  },
+  {
+    "id": "entry_21",
+    "badge": "ENTRY 21 // WILLOW JUNCTION",
+    "title": "The Last Christmas Train",
+    "subtitle": "A Missed Train, A Snowy Shuttle Van, and The Final Ride Home",
+    "quote": "Some journeys end at their destination. Others begin there.",
+    "character_dialogue": [
+      {
+        "speaker": "LUKE",
+        "text": "You know, most people exchange phone numbers before surviving a snowstorm together."
+      },
+      {
+        "speaker": "OLIVIA",
+        "text": "Most people don't miss trains by twenty-three seconds."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Missed Trains & The Shuttle Van Challenge",
+        "text": "After missing the train by twenty-three seconds on Christmas Eve, Olivia Carter meets fellow stranded traveler Luke and learns they can catch the storm-delayed train at Willow Junction if they share the shuttle van."
+      },
+      {
+        "heading": "II. A Snowy Drive to Willow Junction",
+        "text": "Battling heavy snow on the drive to Willow Junction, architect Luke and designer Olivia pass the miles trading jokes and easy conversation."
+      },
+      {
+        "heading": "III. Shared Stories & The Promise to a Niece",
+        "text": "In the storm, Luke shares his promise to be there for his six-year-old niece this Christmas after missing last year, while Olivia opens up about wanting to reach her parents after a hard year."
+      },
+      {
+        "heading": "IV. Boarding Together & The Journey Home",
+        "text": "Making the train together and riding to Riverview near midnight, Luke and Olivia swap phone numbers on the snowy platform with a hopeful new beginning ahead."
+      }
+    ]
+  },
+  {
+    "id": "entry_22",
+    "badge": "ENTRY 22 // COMMUNITY CENTER",
+    "title": "Gift-Wrapped Fate",
+    "subtitle": "A Misplaced Toy Train Box, A Six-Year-Old Matchmaker, and A Handwritten Card",
+    "quote": "The best gifts aren't always the ones we expect.",
+    "character_dialogue": [
+      {
+        "speaker": "ETHAN",
+        "text": "Would you like to have dinner with me sometime?"
+      },
+      {
+        "speaker": "SOPHIE",
+        "text": "Yes."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Misplaced Package & The Accidental Rescuer",
+        "text": "Sophie Bennett ends up with a giant toy-drive box in her back seat—the very package containing a handcrafted toy train woodworker Ethan Walker built for the charity auction."
+      },
+      {
+        "heading": "II. The Six-Year-Old Matchmaker",
+        "text": "When Sophie brings the box to the community center and meets Ethan, six-year-old Chloe Martin appoints herself their matchmaker, pairing them up for cocoa, lunch, and wrapping donations."
+      },
+      {
+        "heading": "III. Hearthside Vulnerability & Unwrapped Feelings",
+        "text": "As holiday donations wrap up on Christmas Eve, Chloe slips Ethan a card telling him and Sophie they make a great team and should go on a date, leaving them laughing together."
+      },
+      {
+        "heading": "IV. The Handwritten Card & A Christmas Promise",
+        "text": "Ethan folds Chloe's card carefully and asks Sophie out to dinner, and she readily agrees as they step out into the snowy streets together."
+      }
+    ]
+  },
+  {
+    "id": "entry_23",
+    "badge": "ENTRY 23 // MEADOWBROOK PARK",
+    "title": "The Winter Proposal",
+    "subtitle": "An Eighty-Three-Proposal Planner, A Man With No Concept, and Mistletoe",
+    "quote": "The second asks someone to stop spending every Christmas alone.",
+    "character_dialogue": [
+      {
+        "speaker": "CHRISTOPHER",
+        "text": "The second asks someone to stop spending every Christmas alone."
+      },
+      {
+        "speaker": "RACHEL",
+        "text": "Christopher..."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Planner with No Concept",
+        "text": "Seasoned proposal planner Rachel Monroe is thrown off when Christopher Hayes hires her to propose to Emma without any theme, location, or grand gesture—only wanting help figuring out what matters."
+      },
+      {
+        "heading": "II. Scouting Romantic Winter Trails",
+        "text": "Talking about Emma and scouting snowy holiday spots around town, Christopher asks Rachel personal questions about her own life and traditions before they pick a quiet park path by a frozen pond."
+      },
+      {
+        "heading": "III. The Perfect Christmas Eve Proposal",
+        "text": "On Christmas Eve, Christopher's proposal to Emma goes smoothly, and afterward when Rachel returns to clear decorations, she finds Christopher waiting by a mistletoe-hung bench."
+      },
+      {
+        "heading": "IV. A Proposal Built for Two",
+        "text": "Christopher tells Rachel there is a second kind of proposal—asking someone not to spend every Christmas alone—and Rachel smiles as they discover a future of their own."
+      }
+    ]
+  },
+  {
+    "id": "entry_24",
+    "badge": "ENTRY 24 // EVERGREEN HILL",
+    "title": "Twelve Kisses Before Christmas",
+    "subtitle": "A Random Scavenger Hunt Pairing, Twelve Holiday Tasks, and A First Kiss",
+    "quote": "Perhaps we should create our own.",
+    "character_dialogue": [
+      {
+        "speaker": "JACK",
+        "text": "My favorite part was getting to spend twelve days with you."
+      },
+      {
+        "speaker": "MAYA",
+        "text": "I was hoping you'd say that."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Random Scavenger Hunt Pairing",
+        "text": "Competitive town acquaintances Maya Collins and Jack Turner are paired up as a random team for the Pine Ridge Gazette's twelve-day holiday scavenger hunt starting December thirteenth."
+      },
+      {
+        "heading": "II. Twelve Clues Across Pine Ridge",
+        "text": "Completing tasks from tree photos and carols to gingerbread houses and charity deliveries, their rivalry turns into easy enjoyment as they spend day after day together."
+      },
+      {
+        "heading": "III. Evergreen Hill & A Shared Campfire",
+        "text": "On December twenty-fourth at Evergreen Hill, Mrs. Parker hands them the final clue—naming twelve Christmas movie kisses—and Jack confesses his favorite part was spending twelve days with Maya."
+      },
+      {
+        "heading": "IV. The Final Clue & First Christmas Kiss",
+        "text": "Winning the hunt easily, Jack suggests creating their own kiss instead of just naming movie ones, and they share their first kiss under the snowy Christmas sky."
+      }
+    ]
+  },
+  {
+    "id": "entry_25",
+    "badge": "ENTRY 25 // PINE RIDGE",
+    "title": "The Cat Versus the Tree",
+    "subtitle": "A Twelve-Pound Orange Cat, A Collapsing Christmas Tree, and A Stolen Treasure Circle",
+    "quote": "Every Christmas needed a story. This one happened to involve an orange cat.",
+    "character_dialogue": [
+      {
+        "speaker": "TOM",
+        "text": "Did we just lose a fight with Christmas?"
+      },
+      {
+        "speaker": "RACHEL",
+        "text": "We absolutely did."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Orange Criminal in the Branches",
+        "text": "On December first, Tom Henderson and his wife Rachel put up a Christmas tree in Pine Ridge only for their twelve-pound orange cat, Marmalade, to climb halfway up within twenty minutes and steal an ornament."
+      },
+      {
+        "heading": "II. Escalating Tactical Warfare",
+        "text": "Marmalade claims the lower branches, hangs from the middle of the tree, and launches a stealth ambush from a bookshelf after a suspiciously quiet evening."
+      },
+      {
+        "heading": "III. The Great Timber Collapse",
+        "text": "After the tree crashes down and Operation Tree Defense fails to stop Marmalade from quietly pilfering thirty percent of the decorations, Rachel spots something unusual in the guest room on Christmas morning."
+      },
+      {
+        "heading": "IV. Ceasefire & Fishing Line Victory",
+        "text": "All the missing ornaments are arranged around Marmalade's pet bed like royal treasure as he sleeps peacefully, turning the holiday heist into a hit with Christmas dinner guests."
+      }
+    ]
+  },
+  {
+    "id": "entry_26",
+    "badge": "ENTRY 26 // STILLWATER",
+    "title": "Grandma's Viral Carol",
+    "subtitle": "A Startled Choir Singer, An Unmuted Microphone, and A Townwide Catchphrase",
+    "quote": "At least one thing works.",
+    "character_dialogue": [
+      {
+        "speaker": "BETTY",
+        "text": "And if this thing doesn't light, I'm leaving town."
+      },
+      {
+        "speaker": "MAYOR PATTERSON",
+        "text": "At least one thing works."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Respectable Holiday Concert",
+        "text": "During the Stillwater Community Christmas Concert, static from a microphone during 'Silent Night' startles seventy-eight-year-old Betty Fletcher into blurting out a candid remark into a working mic."
+      },
+      {
+        "heading": "II. Unscripted Musical Jazz",
+        "text": "Betty's unscripted commentary cracks up the auditorium and halts the choir, and a video her granddaughter Olivia shared soon reaches twenty-eight thousand people overnight."
+      },
+      {
+        "heading": "III. Millions of Online Views",
+        "text": "Betty's line—'At least one thing works'—becomes a local sensation on T-shirts and storefronts around Stillwater before the mayor invites her onto the Christmas Eve tree-lighting stage."
+      },
+      {
+        "heading": "IV. Stillwater's Holiday Rockstar",
+        "text": "Delivering a warm speech about mistakes making people smile before pulling the switch to light the giant tree, Betty seals her accidental status as a Stillwater holiday legend."
+      }
+    ]
+  },
+  {
+    "id": "entry_27",
+    "badge": "ENTRY 27 // MAPLE LANE",
+    "title": "The Inflatable Rebellion",
+    "subtitle": "Giant Yard Inflatables, A Tripped Power Grid, and One Block-Wide Display",
+    "quote": "Neither had actually wanted to win. They had wanted to participate.",
+    "character_dialogue": [
+      {
+        "speaker": "GARY",
+        "text": "My Santa was better."
+      },
+      {
+        "speaker": "FRANK",
+        "text": "Your penguin made no sense."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Front-Yard Snowman",
+        "text": "Frank Patterson sets up a nine-foot inflatable snowman on Maple Lane on December first, sparking an escalating yard-decorating arms race with neighbor Gary Fletcher across the street."
+      },
+      {
+        "heading": "II. Suburban Arms Race",
+        "text": "Oversized inflatables multiply across the block—including reindeer, penguins, a gingerbread house, polar bears, and a Santa-hat dragon—until turning them all on at once knocks out half the street's power."
+      },
+      {
+        "heading": "III. The Great Main Street Stampede",
+        "text": "At an emergency neighborhood meeting over the blackout and inflatable chaos, eight-year-old Lucy suggests combining everything into one giant display instead of competing."
+      },
+      {
+        "heading": "IV. The Inflatable Round-Up",
+        "text": "Neighbors team up to build a massive, crowd-pleasing display spanning nearly a block by Christmas Eve, with Frank and Gary smiling side by side amid the festive chaos."
+      }
+    ]
+  },
+  {
+    "id": "entry_28",
+    "badge": "ENTRY 28 // NEW HOPE",
+    "title": "Fruitcake Warfare",
+    "subtitle": "A Vanishing Holiday Dessert, A Townwide Investigation, and A Museum Plaque",
+    "quote": "Baked by Betty Witt. Survived Twenty Years. Consumed By Nobody.",
+    "character_dialogue": [
+      {
+        "speaker": "HAROLD",
+        "text": "This wasn't random."
+      },
+      {
+        "speaker": "FRANK",
+        "text": "I wanted to sound dramatic."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Reluctant Host",
+        "text": "In New Hope, a notorious regifted fruitcake makes the rounds every December—until it vanishes on December twenty-second just days before the annual regifting championship."
+      },
+      {
+        "heading": "II. Covert Regifting Operations",
+        "text": "Townspeople launch a dramatic search led by retired officer Frank Miller until eight-year-old Lucy Luffs spots a fruitcake-sized box under the church nativity display on Christmas Eve morning."
+      },
+      {
+        "heading": "III. The Raffle Basket Scheme",
+        "text": "A note taped beneath the box asks who baked the twenty-year-old fruitcake, prompting Grandma Betty Witt to step forward and confess she originally made it for a charity bake sale."
+      },
+      {
+        "heading": "IV. The Baker's Triumph",
+        "text": "The town votes to retire the inedible twenty-year fruitcake into a museum display case on Christmas Eve—until a second fruitcake appears on the mayor's porch three days later."
+      }
+    ]
+  },
+  {
+    "id": "entry_29",
+    "badge": "ENTRY 29 // HAVENWOOD MALL",
+    "title": "The Elf Union",
+    "subtitle": "Overworked Mall Elves, A Cookie Contract, and The Hot Cocoa Accord",
+    "quote": "Christmas isn't supposed to be fair. It's supposed to be nice.",
+    "character_dialogue": [
+      {
+        "speaker": "TYLER",
+        "text": "Do you think the union was a mistake?"
+      },
+      {
+        "speaker": "SANTA",
+        "text": "The important thing is that everyone remembered we're supposed to enjoy Christmas too."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Walkout at Havenwood Mall",
+        "text": "Facing endless questions, sticky hands, and holiday music by December twentieth, Havenwood Mall's twelve teenage elves form an 'Elf Union' and list their grievances."
+      },
+      {
+        "heading": "II. Escalating Demands in the Food Court",
+        "text": "The elves present demands—including twelve dozen morale cookies—to Santa, sparking mall-wide debate and an 'indoor work slowdown' when negotiations stall."
+      },
+      {
+        "heading": "III. Samantha's Peace Negotiations",
+        "text": "During a tense bargaining session in the workshop, eight-year-old Lucy Dunne observes that Christmas isn't meant to be fair, it's meant to be nice, breaking the deadlock."
+      },
+      {
+        "heading": "IV. The Hot Cocoa Accord",
+        "text": "Both sides agree to extra snack breaks, better shifts, unlimited hot chocolate, bonus cookies, and Elf Appreciation Day, bringing smooth holiday cheer on Christmas Eve."
+      }
+    ]
+  },
+  {
+    "id": "entry_30",
+    "badge": "ENTRY 30 // CEDAR GROVE",
+    "title": "Secret Santa Gone Wrong",
+    "subtitle": "Mixed-Up Assignment Sheets, Bizarre Swaps, and A Handmade Scrapbook",
+    "quote": "Work is rarely just work. It becomes friendships.",
+    "character_dialogue": [
+      {
+        "speaker": "MICHELLE",
+        "text": "You guys got gifts?"
+      },
+      {
+        "speaker": "SUSAN",
+        "text": "Good news. I know what happened."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Desk Cactus",
+        "text": "At Cedar Grove Insurance's holiday party, Karen Mitchell opens a three-foot wrapped cactus as her Secret Santa gift while coworkers find mismatched items like fishing gear, birdseed, and extra presents."
+      },
+      {
+        "heading": "II. The Regifting Chain Reaction",
+        "text": "Confusion mounts as a graphic designer gets plumbing tools, an IT worker gets a knitting kit, and a dog-free employee gets dog treats—until HR's Susan finds a second assignment sheet."
+      },
+      {
+        "heading": "III. Uncovering the Tag Mix-Up",
+        "text": "Sorting out the mix-up matches gifts to their intended recipients, while an unclaimed silver-wrapped box reveals a heartfelt photo scrapbook of office memories with an unsigned note."
+      },
+      {
+        "heading": "IV. The Ugly Gift Hall of Fame",
+        "text": "Coworkers trace the scrapbook to longtime administrator Martha and celebrate her with applause and laughter, turning a chaotic gift exchange into their favorite party yet."
+      }
+    ]
+  },
+  {
+    "id": "entry_31",
+    "badge": "ENTRY 31 // PLEASANT VALLEY",
+    "title": "Santa's Missing Reindeer",
+    "subtitle": "An Empty Pen on Christmas Eve, A Snack-Based Search, and A Parade Escort",
+    "quote": "Animals always go where the snacks are.",
+    "character_dialogue": [
+      {
+        "speaker": "MAYOR PATTERSON",
+        "text": "We did it. Christmas is saved."
+      },
+      {
+        "speaker": "SANTA",
+        "text": "Mostly saved."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Empty Pen at the Community Center",
+        "text": "Three hours before Pleasant Valley's Christmas Eve parade, all six reindeer—including one named Steve—vanish from their pen behind the community center."
+      },
+      {
+        "heading": "II. The Backyard Search Party",
+        "text": "Search parties chase false leads around town until eight-year-old Lucy Dodd suggests checking snack spots rather than where people expect reindeer to go."
+      },
+      {
+        "heading": "III. The Bakery Siege",
+        "text": "Volunteers find two reindeer with apples in Gary's garage, two snacking on greenery at the bakery, and the last two eating abandoned popcorn by the skating pond just in time."
+      },
+      {
+        "heading": "IV. Lead by Gingerbread",
+        "text": "The parade rolls out on schedule at four o'clock—even after Steve nabs a spectator's candy cane—leaving the town praising Lucy's snack theory."
+      }
+    ]
+  },
+  {
+    "id": "entry_32",
+    "badge": "ENTRY 32 // OAK VALLEY",
+    "title": "The Christmas Pageant Disaster",
+    "subtitle": "Runaway Cotton-Ball Sheep, A Wobbly Stable, and An Improvised Nativity",
+    "quote": "It's Christmas. Something always goes wrong.",
+    "character_dialogue": [
+      {
+        "speaker": "EMMA",
+        "text": "Next year, I'm definitely flying."
+      },
+      {
+        "speaker": "EVERY ADULT",
+        "text": "No."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. Rehearsal Wrangling",
+        "text": "Leading up to Oak Valley's Christmas pageant, Pastor Williams contends with runaway child-sheep, eight-year-old Emma determined to fly as an angel, and Joseph losing his script."
+      },
+      {
+        "heading": "II. Stage Props & Pulley Failures",
+        "text": "Gary's shaky stable drops a wall onto hymnals during inspection, and on Christmas Eve a sheep waves to Grandma mid-scene before Joseph improvises a trip to Bethlehem."
+      },
+      {
+        "heading": "III. Total Unscripted Comedy",
+        "text": "Emma leaps dramatically from a riser as the angel and a loose beam dangles awkwardly from the stable, sending the audience into laughter and relaxing the cast."
+      },
+      {
+        "heading": "IV. The Most Heartwarming Show",
+        "text": "The children earn a standing ovation despite every mishap, and over cookies afterward Grandma Betty reminds Pastor Williams that something always goes wrong at Christmas."
+      }
+    ]
+  },
+  {
+    "id": "entry_33",
+    "badge": "ENTRY 33 // MAPLE HOLLOW",
+    "title": "The Great Cookie Exchange Collapse",
+    "subtitle": "Twenty-Seven Unlabeled Silver Tins, A Conspiracy Chart, and A Trail of Crumbs",
+    "quote": "Twenty-seven cookie tins looked identical. Frank created a cookie conspiracy chart. Lucy solved the mystery.",
+    "character_dialogue": [
+      {
+        "speaker": "BETTY",
+        "text": "How many cookies did you eat?"
+      },
+      {
+        "speaker": "PASTOR WILLIAMS",
+        "text": "Enough to regret it."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Rigid Three Rules",
+        "text": "Maple Hollow's twelve-year streak of orderly cookie exchanges unravels in eleven minutes when twenty-seven bakers bring identical silver tins with zero labels."
+      },
+      {
+        "heading": "II. The Oven Calamity",
+        "text": "Bakers argue over identical decorations, sampling mixes things up, and Frank Miller unfolds an unsolicited chart as confusion spreads across the fellowship hall."
+      },
+      {
+        "heading": "III. Flour Flies in the Kitchen",
+        "text": "When five dozen cinnamon stars turn up missing, an investigation ensues until eight-year-old Lucy Alvarez spots the blown-away nametags beneath a table fan."
+      },
+      {
+        "heading": "IV. The Relaxed Baking Party",
+        "text": "Labels are restored and a crumb trail leads straight to a guilty Pastor Williams in the kitchen, turning the afternoon's baking mix-up into a beloved town memory."
+      }
+    ]
+  },
+  {
+    "id": "entry_34",
+    "badge": "ENTRY 34 // ALDERWOOD",
+    "title": "Christmas Lights Anonymous",
+    "subtitle": "An Over-the-Top Support Group, Tens of Thousands of Bulbs, and One Unified Display",
+    "quote": "Instead of every house trying to be the brightest. Make one big display.",
+    "character_dialogue": [
+      {
+        "speaker": "MAYOR PATTERSON",
+        "text": "The support group did help."
+      },
+      {
+        "speaker": "PASTOR WILLIAMS",
+        "text": "It caused most of this."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Support Group in the Basement",
+        "text": "Pastor Williams leads 'Christmas Lights Anonymous' in Alderwood's church basement to curb extreme yard lighting—such as displays mistaken for an airport runway."
+      },
+      {
+        "heading": "II. Technical Alliances & Extension Cords",
+        "text": "Confessions of buying twelve reindeer or thousands of bulbs backfire as members take notes and spark even bigger, stranger displays across town."
+      },
+      {
+        "heading": "III. The Neighborhood Grid Project",
+        "text": "As light counts climb into the tens of thousands and draw press and electrical concerns by December twenty-third, eight-year-old Lucy Alva suggests combining forces into one big display."
+      },
+      {
+        "heading": "IV. Visible from Space",
+        "text": "Neighbors link themes, cords, and schedules into a sprawling multi-street wonderland on Christmas Eve, bringing families together beneath the shared glow."
+      }
+    ]
+  },
+  {
+    "id": "entry_35",
+    "badge": "ENTRY 35 // OAKHAVEN",
+    "title": "The Twelve Days of Leftovers",
+    "subtitle": "A Massive Holiday Feast, A Redistribution Campaign, and A New Year's Toast",
+    "quote": "Never underestimate the Carter family's ability to overcook.",
+    "character_dialogue": [
+      {
+        "speaker": "UNCLE FRANK",
+        "text": "Next Christmas, we're hosting dinner."
+      },
+      {
+        "speaker": "CROWD",
+        "text": "NO! ABSOLUTELY NOT! HOW BIG IS THE TURKEY?"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Massive Bird",
+        "text": "After the Carter family's enormous Christmas dinner in Oakhaven—complete with a giant turkey, hams, casseroles, pies, and endless mashed potatoes—Linda opens the fridge to find shelves packed with leftovers."
+      },
+      {
+        "heading": "II. Culinary Desperation",
+        "text": "As leftovers take over the refrigerator, Uncle Frank launches a 'Leftover Redistribution Initiative' that sends containers of turkey, stuffing, and potatoes to neighbors, friends, and volunteers."
+      },
+      {
+        "heading": "III. The Refrigerator Crisis",
+        "text": "Leftovers turn a charity potluck into a turkey buffet, prompt a newspaper headline and a Frank chart, and reach offices across town until New Year's Eve finally clears the last container."
+      },
+      {
+        "heading": "IV. The Neighborhood Leftover Feast",
+        "text": "At the New Year's gathering, Mayor Patterson notes the town spent twelve days sharing food together, and Uncle Frank teases hosting next Christmas dinner to playful groans."
+      }
+    ]
+  },
+  {
+    "id": "entry_36",
+    "badge": "ENTRY 36 // PARKER HOUSE",
+    "title": "Christmas Morning, Take Two",
+    "subtitle": "A Leaking Ceiling, A Broken Oven, and Christmas Postponed by One Day",
+    "quote": "Perfect Christmases are nice. But imperfect Christmases make the best stories.",
+    "character_dialogue": [
+      {
+        "speaker": "EMILY",
+        "text": "We cancel Christmas. Temporarily."
+      },
+      {
+        "speaker": "MARK",
+        "text": "To December twenty-sixth. The official second Christmas."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "I. The Christmas Eve Leak",
+        "text": "At 5:17 a.m. on Christmas Eve, a dripping ceiling pipe wakes Emily and Mark Parker, followed by a dead oven, a crowded kitchen of repair workers, and travel delays for relatives."
+      },
+      {
+        "heading": "II. The Cleanup Operation",
+        "text": "After the Christmas tree tips over on a chaotic afternoon, the Parkers start laughing at the mounting mishaps, and at eight p.m. Emily proposes postponing Christmas to tomorrow."
+      },
+      {
+        "heading": "III. The Neighborhood Mobilizes",
+        "text": "Agreeing they make their own holiday rules, the family enjoys a relaxed, pressure-free Christmas Day before celebrating 'Christmas Morning, Take Two' on December twenty-sixth once repairs and relatives arrive."
+      },
+      {
+        "heading": "IV. The Warmest Christmas",
+        "text": "Opening gifts and sharing a toast to December twenty-sixth, the family laughs over every mishap and remembers the one-day-late holiday as one of their best."
+      }
+    ]
+  }
+]

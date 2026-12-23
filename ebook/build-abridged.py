@@ -942,8 +942,8 @@ def _render_classic_story(
             )
         )
     if idx == total_tales - 1:
-        story_list.append(Spacer(1, p.sp(12)))
-        story_list.append(build_divider(doc, accent_color, height=p.sp(6, minimum=3)))
+        story_list.append(Spacer(1, p.sp(10)))
+        story_list.append(build_divider(doc, accent_color, height=p.sp(4, minimum=2)))
         story_list.extend(
             _build_archive_closing_flowables(
                 total_tales,
@@ -1171,6 +1171,8 @@ def render_story_tale(
             accent_hex,
             node_context=node_context,
             profile=p,
+            meta=None, 
+            anthology_primary_hex=None,
         )
         return
 

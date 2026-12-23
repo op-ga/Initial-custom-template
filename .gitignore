@@ -7,60 +7,35 @@ venv/
 .env
 .DS_Store
 DEVELOPER_GUIDE.md
-set2_pipeline.log
-upscale.log
+*.log
 
-# media_core: Ignore generated panel slices & 4K/HD upscales (keep raw storyboards if desired, or ignore all heavy media)
-media_core/01_Active/*.jpg
-media_core/01_Active/*.png
-media_core/01_Active/*.json
-media_core/01_Active/_Content_Source/*
-media_core/01_Active/Xmas2_1x36/*
-media_core/01_Active/Xmas2_1x36/_Done_Masters/
-media_core/01_Active/Xmas2_1x36/*_Panels/
-media_core/01_Active/Xmas2_1x36/**/_4K/
+# Heavy Media (Images, Video, Audio) across all directories
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.tif
+*.tiff
+*.bmp
+*.psd
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.aac
+*.flac
 
-media_core/02_Completed_Sources/*.jpg
-media_core/02_Completed_Sources/*.png
-media_core/02_Completed_Sources/*.json
-media_core/02_Completed_Sources/_Content_Source/*
-media_core/02_Completed_Sources/Xmas_1x36/_Done_Masters/
-media_core/02_Completed_Sources/Xmas_1x36/*_Panels/
-media_core/02_Completed_Sources/Xmas_1x36/**/_4K/
-
-media_core/03_Backlog/*.jpg
-media_core/03_Backlog/*.png
-media_core/03_Backlog/*.json
-media_core/03_Backlog/_Content_Source/*
-media_core/03_Backlog/Xmas2_1x36/*
-media_core/03_Backlog/Xmas2_1x36/_Done_Masters/
-media_core/03_Backlog/Xmas2_1x36/*_Panels/
-media_core/03_Backlog/Xmas2_1x36/**/_4K/
-
-media_core/Pending_OCT26/*.jpg
-media_core/Pending_OCT26/*.png
-media_core/Pending_OCT26/_Content_Source/*
-media_core/Pending_OCT26/_Done_Masters/
-media_core/Pending_OCT26/*_Panels/
-media_core/Pending_OCT26/**/_4K/
-
-# epub perimeter: Ignore rendered PDFs & cropped temp banners
-epub/configs/*
-epub/output/*
-epub/.temp_banners/
-
-# ebook perimeter: Ignore rendered PDFs & cropped temp banners
-ebook/configs/*
-ebook/output/*
+# Rendered Books & Temporary Build Artifacts
+*.pdf
+*.epub
 !ebook/output/.gitkeep
-ebook/.temp_banners/
-
-# vbook perimeter: Ignore rendered video books & temp renders
-vbook/output/*
 !vbook/output/.gitkeep
-vbook/temp/
-
-# video perimeter: Ignore rendered 4K masters & temp renders
-video/output/*
 !video/output/.gitkeep
+epub/.temp_banners/
+ebook/.temp_banners/
+vbook/temp/
 video/temp/

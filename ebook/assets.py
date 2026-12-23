@@ -231,10 +231,11 @@ def _default_meta_for_prefix(prefix):
     if not prefix or prefix == "Halloween_1x31":
         title = "31 NIGHTS OF COMIC HORROR"
         return {
-            "title": title,
-            "subtitle": "A Halloween Anthology for the Modern Era",
+            "title": "Anon Ymous",
+            "subtitle": "A Remarkable Anthology for the Modern Era",
             "author": "",
             "volume": "VOLUME I",
+            "closing_note": "",
             "tagline": "31 Bite-Sized Dark Comedy Tales of Blunders, Myths, and Unfortunate Souls.",
             "hud_title": title,
             "output_filename": "31_Nights_of_Comic_Horror.pdf",
@@ -348,11 +349,13 @@ def get_anthology_meta(prefix=None):
         "subtitle": meta.get("subtitle") or defaults["subtitle"],
         "author": meta.get("author") or defaults["author"],
         "volume": meta.get("volume") or defaults["volume"],
+        "closing_note": meta.get("closing_note") or defaults["closing_note"],
         "tagline": meta.get("tagline") or defaults["tagline"],
         "hud_title": meta.get("hud_title") or title,
         "output_filename": meta.get("output_filename") or defaults["output_filename"],
         "cover_image": meta.get("cover_image") or defaults["cover_image"],
         "cover_style": meta.get("cover_style") or defaults["cover_style"],
+        "imprint": meta.get("imprint") or defaults.get("imprint"),
         "cover_seed": meta.get("cover_seed"),
     }
 
